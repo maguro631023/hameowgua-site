@@ -323,3 +323,9 @@ button.ver-badge:hover{background:var(--frog);color:#062417}
 .split-img .crop{position:relative;width:100%;aspect-ratio:333/371;overflow:hidden}
 .split-img .crop img{position:absolute;top:0;left:-117.1%;width:217.1%;max-width:none;max-height:none;height:auto;filter:drop-shadow(0 16px 24px rgba(0,0,0,.4))}
 @media (max-width:980px){.split{grid-template-columns:1fr}.split-img{max-width:340px}}
+
+/* v1.8 */
+.split-img{padding:0}
+.split-img .crop img{filter:none}
+.proof[data-cat="monthly"] .thumb{aspect-ratio:3/4}
+.proof .thumb img{color:var(--muted);font-size:.85rem}

@@ -1,4 +1,4 @@
-# 哈喵呱 HAMEOWGUA 官網 v1.7
+# 哈喵呱 HAMEOWGUA 官網 v1.8
 
 純靜態網站（HTML/CSS/JS），可直接部署到 GitHub Pages、Netlify、Vercel 或 Railway。
 
@@ -27,8 +27,11 @@
 4. 未填寫時，右下角會顯示備用的聯絡小視窗（Discord / IG / Email）。
 
 ## 3. 圖片
-頁面預設讀 `assets/img/`，若檔案不存在會自動改讀 Google Drive 公開連結。
-建議在 PowerShell 執行 `./download-images.ps1` 把圖片放到本地，避免 Drive 流量限制；之後換圖只需覆蓋同名檔案。
+所有圖片都放在 `assets/img/`、`assets/icons/`，不再讀取 Google Drive。換圖時覆蓋同名檔案並升版即可。
+- 首頁首屏：`brand-2-cutout.png`（白貓貓去背表情特寫，樣式見 `assets/hero-photo.css`）
+- 頁首、頁尾、客服頭像：`brand-1.png`；教學介紹：`brand-3.png`（右側裁切）
+- 哈喵呱的日常：`visual-4/5/6.png`；首頁邀請區：`welcome-sign.webp`（樣式見 `assets/welcome-sign.css`）
+- 出金證書與月度紀錄一律使用 `*-redacted.webp`（已遮蔽姓名與證書 QR Code）。**未遮蔽的原圖不可放進這個 repo。**
 
 ## 4. 合規提醒
 - 已移除合約中的身分證字號、住址與銀行帳號，**請勿放到網站上**。

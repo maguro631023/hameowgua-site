@@ -1,0 +1,35 @@
+.cta-band.cta-welcome {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) clamp(180px, 24vw, 270px);
+  gap: clamp(20px, 4vw, 60px);
+  align-items: center;
+  padding: clamp(24px, 3.5vw, 48px) clamp(26px, 5vw, 64px);
+}
+
+.cta-welcome .hero-ctas {
+  margin-top: 20px;
+}
+
+.cta-welcome .welcome-sign {
+  display: block;
+  width: 100%;
+  height: auto;
+  justify-self: center;
+}
+
+@media (max-width: 700px) {
+  .cta-band.cta-welcome {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+    padding: 22px;
+  }
+
+  .cta-welcome .welcome-sign {
+    grid-row: 1;
+    width: min(100%, 232px);
+  }
+
+  .cta-welcome .hero-ctas {
+    margin-top: 16px;
+  }
+}

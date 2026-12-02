@@ -1,8 +1,9 @@
-/* 哈喵呱 Service Worker — 版本 1.7 */
-const VERSION = '1.7';
+/* 哈喵呱 Service Worker — 版本 1.8 */
+const VERSION = '1.8';
 const CACHE = 'hameowgua-' + VERSION;
 const CORE = ['./', 'index.html', 'courses.html', 'contact.html', 'manifest.webmanifest',
   'assets/style.css?v=' + VERSION, 'assets/site.js?v=' + VERSION, 'config.js?v=' + VERSION,
+  'assets/hero-photo.css?v=' + VERSION, 'assets/welcome-sign.css?v=' + VERSION,
   'assets/img/qr.svg', 'assets/icons/icon-192.png', 'assets/icons/icon-512.png'];
 
 self.addEventListener('install', e => {
