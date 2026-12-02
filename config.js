@@ -33,6 +33,15 @@ window.HMG_CONFIG = {
     measurementId: 'G-JNJEQCQR6T'   // 哈喵呱 HAMEOWGUA 官網（資源 561579389）
   },
 
+  /* ---------- 累計訪客人數（頁首）----------
+     使用免費的 Abacus 計數服務（abacus.jasoncameron.dev）；每個瀏覽器只計一次。
+     enabled 設為 false 即隱藏。 */
+  counter: {
+    enabled: true,
+    namespace: 'hameowgua-site',
+    key: 'visitors'
+  },
+
   /* ---------- 聯絡資訊 ---------- */
   contact: {
     email:     'hyhsu950103@gmail.com',

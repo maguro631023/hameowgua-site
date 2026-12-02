@@ -1,4 +1,4 @@
-# 哈喵呱 HAMEOWGUA 官網 v1.8
+# 哈喵呱 HAMEOWGUA 官網 v1.9
 
 純靜態網站（HTML/CSS/JS），可直接部署到 GitHub Pages、Netlify、Vercel 或 Railway。
 
@@ -52,3 +52,8 @@
 - 自動記錄：網頁瀏覽、捲動、外連點擊（GA4 加強型評估），並附 `display_mode`（browser／pwa）與 `site_version`。
 - 自訂事件：`generate_lead`（送出諮詢表單）、`enroll_click`（課程報名）、`add_to_cart`（Shopify 加入購物車）、`cta_click`、`sns_click`、`contact_email_click`、`chat_open`（AI 客服）、`faq_open`、`proof_filter`、`image_zoom`、`qr_open`、`pwa_install_click`、`pwa_installed`、`version_check`。
 - 建議到 GA4「管理 → 事件」把 `generate_lead`、`enroll_click` 標成「關鍵事件」，就能看報名轉換率。
+
+## 8. 累計訪客人數
+- 頁首 QR Code 右邊顯示累計訪客（`config.js` → `counter`），使用免費的 Abacus 計數服務，每個瀏覽器只計一次（localStorage 記錄）。
+- 服務無法連線時徽章自動隱藏，不影響網站。設定 `enabled: false` 可關閉。
+- 計數器的管理金鑰（可重設或設定起始值）不放在 repo，請另外保存。

@@ -128,6 +128,27 @@
   }
   function toastLater(msg) { if (typeof toast === 'function') toast(msg); }
 
+  /* ---- 累計訪客人數（每個瀏覽器只計一次）---- */
+  (function visitCounter() {
+    const CT = CFG.counter || {};
+    const badges = document.querySelectorAll('.visit-badge');
+    if (!CT.enabled || !CT.namespace || !CT.key || !badges.length) return;
+    const FLAG = 'hmg_visit_counted_' + CT.key;
+    let counted = false;
+    try { counted = localStorage.getItem(FLAG) === '1'; } catch (e) {}
+    const base = 'https://abacus.jasoncameron.dev/';
+    const path = encodeURIComponent(CT.namespace) + '/' + encodeURIComponent(CT.key);
+    fetch(base + (counted ? 'get/' : 'hit/') + path, { cache: 'no-store' })
+      .then(r => r.ok ? r.json() : Promise.reject(r.status))
+      .then(d => {
+        if (typeof d.value !== 'number') return;
+        if (!counted) { try { localStorage.setItem(FLAG, '1'); } catch (e) {} }
+        const n = d.value.toLocaleString('zh-TW');
+        badges.forEach(b => { b.querySelector('.vb-num').textContent = n; b.hidden = false; });
+      })
+      .catch(() => { /* 計數服務無法連線時不顯示 */ });
+  })();
+
   /* ---- 網站 QR Code ---- */
   const qrBtn = document.querySelector('.qr-btn');
   if (qrBtn) {

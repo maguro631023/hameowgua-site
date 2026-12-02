@@ -329,3 +329,13 @@ button.ver-badge:hover{background:var(--frog);color:#062417}
 .split-img .crop img{filter:none}
 .proof[data-cat="monthly"] .thumb{aspect-ratio:3/4}
 .proof .thumb img{color:var(--muted);font-size:.85rem}
+
+/* v1.9 visitor counter */
+.visit-badge{display:inline-flex;align-items:center;gap:6px;margin:0 auto 0 12px;padding:6px 12px;border-radius:999px;border:1px solid var(--line);background:var(--panel);color:var(--muted);font-size:.8rem;line-height:1;white-space:nowrap}
+.visit-badge[hidden]{display:none}
+.visit-badge svg{width:15px;height:15px;color:var(--frog);flex:none}
+.visit-badge .vb-num{color:var(--text);font-family:"JetBrains Mono",ui-monospace,monospace;font-weight:700;font-size:.85rem}
+.qr-btn{margin-right:0}
+.qr-btn:has(+ .visit-badge[hidden]){margin-right:auto}
+@media (max-width:720px){.visit-badge{margin-left:8px;padding:5px 9px;gap:5px}.visit-badge .vb-label{display:none}}
+@media (max-width:400px){.visit-badge{padding:4px 7px}.visit-badge svg{width:13px;height:13px}}
