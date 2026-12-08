@@ -27,6 +27,8 @@
     if (t.matches('[data-link]')) {
       const k = t.dataset.link;
       track(k === 'email' ? 'contact_email_click' : 'sns_click', { platform: k, location: t.closest('header,footer,main') ? t.closest('header,footer,main').tagName.toLowerCase() : '' });
+    } else if (t.closest('.course-preview') && t.matches('a')) {
+      track('preview_video_click', { video: 'Propfirm的獲利方程式', location: t.classList.contains('cp-btn') ? 'button' : 'title' });
     } else if (t.closest('.buy-slot')) {
       track('enroll_click', { course: t.closest('.buy-slot').dataset.name, method: 'contact' });
     } else if (t.matches('.hero-ctas a, .cta-band a')) {
@@ -39,6 +41,8 @@
       track('version_check');
     } else if (t.matches('.tab[data-filter]')) {
       track('proof_filter', { filter: t.dataset.filter });
+    } else if (t.matches('.cert-link')) {
+      track('cert_open_original', { cert: t.closest('figure').querySelector('b').textContent });
     } else if (t.matches('[data-zoom]')) {
       const img = t.querySelector('img');
       track('image_zoom', { image: img ? img.alt : '' });
@@ -82,7 +86,8 @@
   const closeLb = () => lb.classList.remove('open');
   lb.addEventListener('click', e => { if (e.target !== lbImg) closeLb(); });
   document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLb(); });
-  document.querySelectorAll('[data-zoom]').forEach(el => el.addEventListener('click', () => {
+  document.querySelectorAll('[data-zoom]').forEach(el => el.addEventListener('click', e => {
+    if (e.target.closest('a')) return;
     const img = el.querySelector('img');
     if (!img) return;
     lbImg.src = img.currentSrc || img.src; lbImg.alt = img.alt;

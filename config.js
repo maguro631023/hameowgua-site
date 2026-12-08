@@ -47,6 +47,6 @@ window.HMG_CONFIG = {
     email:     'hyhsu950103@gmail.com',
     instagram: 'https://www.instagram.com/hameowgua',
     youtube:   'https://youtube.com/@hameowgua',
-    discord:   'https://discord.gg/zCb7uzqgd'
+    discord:   'https://discord.gg/Mp2H7KW2za'
   }
 };
