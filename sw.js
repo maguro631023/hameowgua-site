@@ -1,10 +1,10 @@
-/* 哈喵呱 Service Worker — 版本 2.0 */
-const VERSION = '2.0';
+/* 哈喵呱 Service Worker — 版本 2.1 */
+const VERSION = '2.1';
 const CACHE = 'hameowgua-' + VERSION;
 const CORE = ['./', 'index.html', 'courses.html', 'contact.html', 'manifest.webmanifest',
   'assets/style.css?v=' + VERSION, 'assets/site.js?v=' + VERSION, 'config.js?v=' + VERSION,
   'assets/hero-photo.css?v=' + VERSION, 'assets/welcome-sign.css?v=' + VERSION,
-  'assets/img/qr.svg', 'assets/icons/icon-192.png', 'assets/icons/icon-512.png'];
+  'assets/img/brand-1.png?v=' + VERSION, 'assets/img/qr.svg', 'assets/icons/icon-192.png', 'assets/icons/icon-512.png'];
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(CORE.map(u => new Request(u, { cache: 'reload' })))).catch(() => {}));

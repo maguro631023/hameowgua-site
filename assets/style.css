@@ -368,13 +368,6 @@ button.ver-badge:hover{background:var(--frog);color:#062417}
 .cert-img img{width:100%;height:100%;object-fit:contain;color:var(--muted);font-size:.85rem}
 .cert-link{padding:10px 18px;font-size:.85rem;color:var(--muted);border-top:1px solid var(--line);cursor:pointer}
 .cert-link:hover{color:var(--frog)}
-.course-preview{margin:0 0 18px;padding:18px;border-radius:16px;border:1px solid rgba(255,0,51,.35);background:linear-gradient(135deg,rgba(255,0,51,.10),rgba(255,255,255,.02))}
-.course-preview .cp-tag{display:inline-block;font-size:.78rem;font-weight:800;color:#ff6b81;letter-spacing:.08em}
-.course-preview h4{font-size:1.08rem;margin:6px 0 6px;line-height:1.4}
-.course-preview h4 a:hover{color:var(--frog);text-decoration:underline}
-.course-preview p{color:var(--muted);font-size:.92rem;margin-bottom:14px}
-.course-preview .cp-btn{border-color:rgba(255,0,51,.55);white-space:normal;text-align:center;line-height:1.4}
-.course-preview .cp-btn:hover{color:#fff;background:rgba(255,0,51,.25);border-color:#ff0033}
 @media (max-width:720px){.certs{grid-template-columns:1fr}.payout-table th,.payout-table td{padding:12px 14px}.payout-table-wrap{max-width:none}}
 @media (max-width:460px){.stats.stats-pillars{grid-template-columns:1fr 1fr}.stats-pillars .stat{padding:18px 14px}.stats-pillars .num{font-size:1.32rem}.stats-pillars .stat-title{font-size:1.02rem}.stats-pillars .label{font-size:.84rem}}
 @media (max-width:340px){.stats.stats-pillars{grid-template-columns:1fr}}

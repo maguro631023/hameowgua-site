@@ -27,8 +27,6 @@
     if (t.matches('[data-link]')) {
       const k = t.dataset.link;
       track(k === 'email' ? 'contact_email_click' : 'sns_click', { platform: k, location: t.closest('header,footer,main') ? t.closest('header,footer,main').tagName.toLowerCase() : '' });
-    } else if (t.closest('.course-preview') && t.matches('a')) {
-      track('preview_video_click', { video: 'Propfirm的獲利方程式', location: t.classList.contains('cp-btn') ? 'button' : 'title' });
     } else if (t.closest('.buy-slot')) {
       track('enroll_click', { course: t.closest('.buy-slot').dataset.name, method: 'contact' });
     } else if (t.matches('.hero-ctas a, .cta-band a')) {
@@ -343,7 +341,7 @@
     const panel = document.createElement('div');
     panel.className = 'chat-panel';
     panel.innerHTML = `
-      <header><img src="assets/img/brand-1.png?v=1.8" alt="哈喵呱小幫手"><div><b>哈喵呱小幫手</b><span>通常於 24 小時內回覆</span></div></header>
+      <header><img src="assets/img/brand-1.png?v=${CUR}" alt="哈喵呱小幫手"><div><b>哈喵呱小幫手</b><span>通常於 24 小時內回覆</span></div></header>
       <div class="chat-body">
         <div class="bubble">嗨！我是哈喵呱 🐸🐱 想了解課程、出金實績或預約諮詢嗎？選一個最方便的方式找我們：</div>
         <div class="quick">
