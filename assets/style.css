@@ -29,6 +29,7 @@ a{color:inherit;text-decoration:none}
 
 /* ---------- header ---------- */
 .site-header{position:sticky;top:0;z-index:50;background:rgba(12,16,22,.82);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+#proof,#certs,#contact-form{scroll-margin-top:calc(84px + env(safe-area-inset-top,0px))}
 .nav{display:flex;align-items:center;justify-content:space-between;height:68px}
 .brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:1.25rem}
 .brand-logo{width:40px;height:40px;border-radius:12px;background:var(--panel);object-fit:contain;border:1px solid var(--line)}
@@ -211,8 +212,13 @@ section{padding:96px 0}
 .ic.yt{background:#ff0033}
 .ic.dc{background:#5865f2}
 .ic.ml{background:var(--frog);color:#062417}
-.form{display:grid;gap:14px}
-.form label{font-weight:600;font-size:.92rem;display:grid;gap:6px}
+.form{display:grid;gap:14px;min-width:0}
+.form:focus{outline:2px solid var(--frog-d);outline-offset:2px}
+.form label{font-weight:600;font-size:.92rem;display:grid;gap:6px;min-width:0}
+#course-fee:not([hidden]){display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;background:rgba(61,220,151,.07);padding:10px 14px;border-radius:12px;font-size:.92rem}
+#course-fee b{color:var(--frog);font-size:1.2rem;white-space:nowrap}
+.contact-options{font-size:.9rem;color:var(--muted)}
+.contact-options a{color:var(--frog);text-decoration:underline;text-underline-offset:3px}
 .form input,.form select,.form textarea{width:100%;background:var(--ink);border:1px solid var(--line);color:var(--text);border-radius:12px;padding:12px 14px;font:inherit}
 .form input:focus,.form select:focus,.form textarea:focus{outline:2px solid var(--frog);outline-offset:1px;border-color:transparent}
 .form textarea{min-height:130px;resize:vertical}
@@ -255,6 +261,10 @@ section{padding:96px 0}
 @media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
 
 /* ---------- responsive ---------- */
+@media (max-width:1260px){
+  /* 課程與表單按鈕滑到畫面底部時，右側留給浮動客服。 */
+  .buy-slot .btn-block,.form .btn-block{width:calc(100% - 56px);padding-inline:10px}
+}
 @media (max-width:980px){
   .hero-grid,.split{grid-template-columns:1fr}
   .hero-art{max-width:360px;order:-1}
@@ -264,13 +274,14 @@ section{padding:96px 0}
   .courses{grid-template-columns:1fr}
   .steps{grid-template-columns:1fr 1fr}
   .split-img{aspect-ratio:auto;max-height:420px}
+  .nav-toggle{display:block}
+  .nav-links{position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;background:var(--ink);border-bottom:1px solid var(--line);padding:12px 16px 18px;display:none;max-height:calc(100dvh - 69px - env(safe-area-inset-top,0px));overflow:auto}
+  .nav-links.open{display:flex}
+  .nav-links a{padding:12px 16px}
 }
 @media (max-width:720px){
   section{padding:68px 0}
-  .nav-toggle{display:block}
-  .nav-links{position:absolute;top:68px;left:0;right:0;flex-direction:column;align-items:stretch;background:var(--ink);border-bottom:1px solid var(--line);padding:12px 16px 18px;display:none}
-  .nav-links.open{display:flex}
-  .nav-links a{padding:12px 16px}
+  .form input,.form select,.form textarea{font-size:1rem;min-width:0}
   .wrap{padding:0 16px}
   .g2,.g3,.visuals,.tiers{grid-template-columns:1fr}
   .proof.wide{grid-column:span 2}
@@ -280,6 +291,7 @@ section{padding:96px 0}
   .chip.c1{left:0}.chip.c2{right:0}
 }
 @media (max-width:460px){
+  .form{padding:18px}
   .stats,.sns,.proofs,.steps{grid-template-columns:1fr}
   .proof.wide{grid-column:auto}
 }
@@ -343,6 +355,15 @@ button.ver-badge:hover{background:var(--frog);color:#062417}
 .qr-btn:has(+ .visit-badge[hidden]){margin-right:auto}
 @media (max-width:720px){.visit-badge{margin-left:8px;padding:5px 9px;gap:5px}.visit-badge .vb-label{display:none}}
 @media (max-width:400px){.visit-badge{padding:4px 7px}.visit-badge svg{width:13px;height:13px}}
+@media (max-width:400px){
+  .nav{padding-inline:10px}
+  .brand{gap:6px;font-size:1.05rem}
+  .brand small{font-size:.57rem;letter-spacing:.08em}
+  .nav .ver-badge,.nav .qr-btn,.nav .visit-badge{margin-left:6px;flex:none}
+  .nav-toggle{margin-left:6px;flex:none}
+  .nav .ver-badge{padding-inline:5px}
+}
+@media (max-width:370px){.nav .brand span{display:none}}
 
 /* v2.0 */
 .stats-pillars .stat{display:flex;flex-direction:column;justify-content:flex-start}
