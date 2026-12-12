@@ -2,6 +2,7 @@
 (function () {
   const CFG = window.HMG_CONFIG || {};
   const C = CFG.contact || {};
+  const SITE = 'https://maguro631023.github.io/hameowgua-site/';
 
   /* ---- Google Analytics 4 ---- */
   const GA_ID = ((CFG.ga4 || {}).measurementId || '').trim();
@@ -155,7 +156,6 @@
   /* ---- 網站 QR Code ---- */
   const qrBtn = document.querySelector('.qr-btn');
   if (qrBtn) {
-    const SITE = 'https://maguro631023.github.io/hameowgua-site/';
     const m = document.createElement('div');
     m.className = 'qr-modal';
     m.innerHTML = '<div class="qr-card" role="dialog" aria-label="網站 QR Code">' +
@@ -204,7 +204,7 @@
     if (!shopifyReady || !id) {
       // fallback：未設定 Shopify 時，導向聯絡頁
       slot.innerHTML = '<a class="btn btn-frog btn-block" href="contact.html?course=' +
-        encodeURIComponent(slot.dataset.name || '') + '">私訊報名 / 預約諮詢</a>';
+        encodeURIComponent(slot.dataset.name || '') + '#contact-form">私訊報名 / 預約諮詢</a>';
     }
   });
   if (shopifyReady && slots.length) {
@@ -244,8 +244,22 @@
 
   /* ---- prefill contact form from ?course= ---- */
   const sel = document.querySelector('#f-topic');
-  const q = new URLSearchParams(location.search).get('course');
-  if (sel && q) { [...sel.options].forEach(o => { if (o.value === q) sel.value = q; }); }
+  if (sel) {
+    const fee = document.querySelector('#course-fee');
+    const course = new URLSearchParams(location.search).get('course');
+    const match = [...sel.options].find(o => o.dataset.price && o.value === course);
+    if (match) sel.value = match.value;
+    function showFee() {
+      const price = sel.selectedOptions[0]?.dataset.price;
+      fee.querySelector('b').textContent = price || '';
+      fee.hidden = !price;
+    }
+    showFee();
+    sel.addEventListener('change', showFee);
+    window.addEventListener('pageshow', showFee);
+    // 舊版報名網址沒有錨點，也要讓訪客直接看到已選方案。
+    if (match && !location.hash) sel.form.scrollIntoView({ behavior: 'instant' });
+  }
 
   /* ---- mailto form ---- */
   const form = document.querySelector('#contact-form');
@@ -327,8 +341,18 @@
   /* ---- Botpress webchat (AI 客服) ---- */
   const BP = CFG.botpress || {};
   if (BP.injectUrl && BP.configUrl) {
-    loadScript(BP.injectUrl).then(() => loadScript(BP.configUrl))
-      .then(() => { try { window.botpress.on('webchat:opened', () => track('chat_open', { type: 'botpress' })); } catch (e) {} })
+    loadScript(BP.injectUrl).then(() => {
+      const bp = window.botpress;
+      // 只修正雲端舊設定中的網域根目錄，保留其他客服設定。
+      bp.on('webchat:initialized', () => {
+        const website = bp.configuration?.website;
+        if (website?.link === new URL(SITE).origin + '/') {
+          bp.config({ configuration: { website: { ...website, link: SITE } } });
+        }
+      });
+      bp.on('webchat:opened', () => track('chat_open', { type: 'botpress' }));
+      return loadScript(BP.configUrl);
+    })
       .catch(() => { console.warn('Botpress 載入失敗，改用備用聯絡視窗'); fallbackChat(); });
   } else {
     fallbackChat();
