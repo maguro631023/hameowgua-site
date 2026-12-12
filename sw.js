@@ -1,5 +1,5 @@
-/* 哈喵呱 Service Worker — 版本 2.2 */
-const VERSION = '2.2';
+/* 哈喵呱 Service Worker — 版本 2.3 */
+const VERSION = '2.3';
 const CACHE = 'hameowgua-' + VERSION;
 const CORE = ['./', 'index.html', 'courses.html', 'contact.html', 'manifest.webmanifest',
   'assets/style.css?v=' + VERSION, 'assets/site.js?v=' + VERSION, 'config.js?v=' + VERSION,

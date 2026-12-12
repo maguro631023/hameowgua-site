@@ -12,7 +12,9 @@ window.HMG_CONFIG = {
     storefrontAccessToken: '',  // 例：'a1b2c3d4e5...'
     products: {
       hedge:    '',             // 一對一對沖指導課程（NT$64,000）的商品 id，例：'8123456789012'
-      advanced: ''              // 高階交易培訓一對一課程（NT$96,000）的商品 id
+      advanced: '',             // 高階交易培訓一對一課程（NT$96,000）的商品 id
+      hedgeVideo: '',           // 對沖指導課程（影片版，NT$32,000）
+      advancedVideo: ''         // 高階交易培訓課程（影片版，NT$48,000）
     },
     buttonText: '立即報名'
   },
