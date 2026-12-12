@@ -1,4 +1,4 @@
-# 哈喵呱 HAMEOWGUA 官網 v2.3
+# 哈喵呱 HAMEOWGUA 官網 v2.4
 
 純靜態網站（HTML/CSS/JS），可直接部署到 GitHub Pages、Netlify、Vercel 或 Railway。
 
@@ -27,6 +27,8 @@
 4. 未填寫時，右下角會顯示備用的聯絡小視窗（Discord / IG / Email）。
 
 ## 3. 圖片
+
+三頁的社群分享圖為 `assets/img/hameowgua-share.png`。換圖時請同步調整預覽圖尺寸及替代文字。
 所有圖片都放在 `assets/img/`、`assets/icons/`，不再讀取 Google Drive。換圖時覆蓋同名檔案並升版即可。
 - 首頁首屏：`brand-2-cutout.png`（白貓貓去背表情特寫，樣式見 `assets/hero-photo.css`）
 - 頁首、頁尾、客服頭像：`brand-1.png`；教學介紹：`brand-3.png`（右側裁切）
