@@ -148,13 +148,17 @@ section{padding:96px 0}
 .note{color:var(--muted);font-size:.85rem;margin-top:18px}
 
 /* ---------- courses ---------- */
-.courses{display:grid;grid-template-columns:repeat(2,1fr);gap:26px;align-items:stretch}
+.course-links{display:flex;justify-content:center;flex-wrap:wrap;gap:12px;margin-top:24px}
+.course-links .btn{padding:9px 18px;background:var(--panel)}
+.courses{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px;align-items:stretch;scroll-margin-top:100px}
+.courses + .courses{margin-top:32px}
 .course{position:relative;display:flex;flex-direction:column;background:var(--panel);border:1px solid var(--line);border-radius:24px;padding:34px}
 .course.featured{border-color:rgba(255,181,71,.55);box-shadow:0 0 0 1px rgba(255,181,71,.25),var(--shadow)}
 .course .ribbon{position:absolute;top:-13px;right:26px;background:var(--cat);color:#2b1700;font-weight:800;font-size:.8rem;padding:4px 14px;border-radius:999px}
 .course h3{font-size:1.45rem;margin:12px 0 6px}
 .course .sub{color:var(--muted);font-size:.95rem}
-.price{display:flex;align-items:baseline;gap:6px;margin:22px 0 4px}
+.course .tag{align-self:flex-start}
+.price{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px;margin:22px 0 4px}
 .price b{font-size:2.4rem;font-weight:800;line-height:1}
 .price span{color:var(--muted)}
 .course ul{list-style:none;display:grid;gap:10px;margin:20px 0 26px;flex:1}
