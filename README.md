@@ -1,4 +1,4 @@
-# 哈喵呱 HAMEOWGUA 官網 v2.2
+# 哈喵呱 HAMEOWGUA 官網 v2.3
 
 純靜態網站（HTML/CSS/JS），可直接部署到 GitHub Pages、Netlify、Vercel 或 Railway。
 
@@ -6,14 +6,14 @@
 | 檔案 | 用途 |
 |---|---|
 | `index.html` | 首頁：品牌介紹、教學模組、品牌視覺 |
-| `courses.html` | 出金實績（可篩選＋放大）、兩門課程、資金門檻、流程、FAQ、免責聲明 |
+| `courses.html` | 出金實績、對沖與高階培訓共四個方案、資金門檻、流程、FAQ、免責聲明 |
 | `contact.html` | IG / YouTube / Discord / Email 與諮詢表單（mailto） |
 | `config.js` | **唯一需要修改的設定檔**：Shopify、Botpress、聯絡資訊 |
 | `assets/` | 樣式、程式、圖片 |
 | `download-images.ps1` | 把 Drive 圖片下載到 `assets/img`（可選） |
 
 ## 1. 串接 Shopify（課程購買）
-1. Shopify 後台建立兩個商品（數位服務、不需運送）：一對一對沖指導課程 NT$64,000、高階交易培訓 NT$96,000。
+1. 對沖指導與高階交易培訓各有兩種上課方式。若使用 Shopify，請分別建立四個數位商品。一對一為 NT$64,000 與 NT$96,000，影片版為 NT$32,000 與 NT$48,000。
 2. 安裝 **Buy Button** 銷售管道 → 為商品建立 Buy Button → 產生程式碼。
 3. 從程式碼中複製 `domain`、`storefrontAccessToken`、商品 `id`，填入 `config.js` 的 `shopify`。
 4. 未填寫時，課程卡片會自動改為「私訊報名」按鈕導向聯絡頁。
