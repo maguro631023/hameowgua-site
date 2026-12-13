@@ -1,4 +1,4 @@
-# 哈喵呱 HAMEOWGUA 官網 v2.5
+# 哈喵呱 HAMEOWGUA 官網 v2.6
 
 純靜態網站（HTML/CSS/JS），可直接部署到 GitHub Pages、Netlify、Vercel 或 Railway。
 
@@ -32,7 +32,7 @@
 所有圖片都放在 `assets/img/`、`assets/icons/`，不再讀取 Google Drive。換圖時覆蓋同名檔案並升版即可。
 - 首頁首屏：`brand-2-cutout.png`（白貓貓去背表情特寫，樣式見 `assets/hero-photo.css`）
 - 頁首、頁尾、客服頭像：`brand-1.png`；教學介紹：`brand-3.png`（右側裁切）
-- 哈喵呱的日常：`visual-4/5/6.png`；首頁邀請區：`welcome-sign.webp`（樣式見 `assets/welcome-sign.css`）
+- 哈喵呱的日常（`#daily`）使用 `assets/previews/daily-mnq.mp4` 和 `daily-mv.mp4`，封面為同名 WebP，Instagram 主頁沿用 `config.js` 內的 `contact.instagram`；首頁邀請區：`welcome-sign.webp`（樣式見 `assets/welcome-sign.css`）
 - 出金證書一律使用 `cert-*-redacted.webp`（已遮蔽姓名與證書 QR Code）；月度出金改為 courses.html 內的文字表格。**未遮蔽的原圖不可放進這個 repo。**
 
 ## 4. 合規提醒
