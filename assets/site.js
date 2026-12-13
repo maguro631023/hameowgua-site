@@ -93,6 +93,53 @@
     lb.classList.add('open');
   }));
 
+  /* ---- 日常影片：保留 MP4 直連，點擊時才載入播放器 ---- */
+  const daily = document.getElementById('daily-player');
+  if (daily && daily.showModal) {
+    const screen = daily.querySelector('.daily-screen');
+    const error = daily.querySelector('[role="alert"]');
+    let opener;
+    document.querySelectorAll('#daily a[data-daily]').forEach(link => {
+      link.setAttribute('aria-haspopup', 'dialog');
+      link.addEventListener('click', e => {
+        if (e.defaultPrevented || e.button || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+        e.preventDefault();
+        opener = link;
+        daily.dataset.daily = link.dataset.daily;
+        daily.querySelector('#daily-now').textContent = link.querySelector('strong').textContent;
+        error.hidden = true;
+        error.querySelector('a').href = link.href;
+        const video = document.createElement('video');
+        video.controls = true;
+        video.playsInline = true;
+        video.setAttribute('aria-labelledby', 'daily-now');
+        video.poster = link.querySelector('img').src;
+        video.onerror = () => {
+          video.hidden = true;
+          error.hidden = false;
+        };
+        screen.replaceChildren(video);
+        daily.showModal();
+        video.src = link.href;
+        video.play().catch(() => { /* 原生控制列可手動播放 */ });
+      });
+    });
+    daily.querySelector('button').addEventListener('click', () => daily.close());
+    daily.addEventListener('click', e => { if (e.target === daily) daily.close(); });
+    daily.addEventListener('close', () => {
+      const video = screen.querySelector('video');
+      if (video) {
+        video.onerror = null;
+        video.pause();
+        video.removeAttribute('src');
+        video.load();
+        video.remove();
+      }
+      opener?.focus({ preventScroll: true });
+    });
+    window.addEventListener('pagehide', () => { if (daily.open) daily.close(); });
+  }
+
   /* ---- PWA：Service Worker 與安裝 App ---- */
   let swReg = null;
   if ('serviceWorker' in navigator) {
