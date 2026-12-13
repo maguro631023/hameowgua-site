@@ -192,6 +192,10 @@ html:has(#daily-player[open]){overflow:hidden}
 .note{color:var(--muted);font-size:.85rem;margin-top:18px}
 
 /* ---------- courses ---------- */
+.student-count{display:flex;align-items:center;justify-content:center;gap:9px;line-height:1.35;margin:0 auto 16px;font-weight:600}
+.student-count::before,.student-count::after{content:"";width:clamp(24px,5vw,60px);height:1px;background:var(--line);margin:0 5px}
+.student-count svg,.student-count strong{color:var(--frog)}
+.student-count strong{font-size:1.4rem;vertical-align:-.06em}
 .course-links{display:flex;justify-content:center;flex-wrap:wrap;gap:12px;margin-top:24px}
 .course-links .btn{padding:9px 18px;background:var(--panel)}
 .courses{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px;align-items:stretch;scroll-margin-top:100px}
