@@ -1,8 +1,8 @@
-/* 哈喵呱 Service Worker — 版本 2.4 */
-const VERSION = '2.4';
+/* 哈喵呱 Service Worker — 版本 2.5 */
+const VERSION = '2.5';
 const CACHE = 'hameowgua-' + VERSION;
 const CORE = ['./', 'index.html', 'courses.html', 'contact.html', 'manifest.webmanifest',
-  'assets/style.css?v=' + VERSION, 'assets/site.js?v=' + VERSION, 'config.js?v=' + VERSION,
+  'assets/style.css?v=' + VERSION, 'assets/site.js?v=' + VERSION, 'config.js?v=' + VERSION, 'assets/preview.js?v=' + VERSION,
   'assets/hero-photo.css?v=' + VERSION, 'assets/welcome-sign.css?v=' + VERSION,
   'assets/img/brand-1.png?v=' + VERSION, 'assets/img/qr.svg',
   ...['favicon-32.png', 'apple-touch-icon.png', 'icon-192.png', 'icon-512.png', 'maskable-512.png']
@@ -21,6 +21,8 @@ self.addEventListener('fetch', e => {
   if (req.method !== 'GET') return;
   const url = new URL(req.url);
   if (url.origin !== location.origin) return;               // 外部資源（Botpress、Drive、字型）不攔截
+  // Keep native Range requests and partial video responses out of the offline shell.
+  if (req.headers.has('range') || req.destination === 'video' || url.pathname.endsWith('.mp4')) return;
   const isPage = req.mode === 'navigate' || url.pathname.endsWith('.html');
   const isVersion = url.pathname.endsWith('version.json');
   if (isVersion) return;                                     // 版本檔一律走網路

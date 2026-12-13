@@ -1,4 +1,4 @@
-# 哈喵呱 HAMEOWGUA 官網 v2.4
+# 哈喵呱 HAMEOWGUA 官網 v2.5
 
 純靜態網站（HTML/CSS/JS），可直接部署到 GitHub Pages、Netlify、Vercel 或 Railway。
 
@@ -59,3 +59,9 @@
 - 頁首 QR Code 右邊顯示累計訪客（`config.js` → `counter`），使用免費的 Abacus 計數服務，每個瀏覽器只計一次（localStorage 記錄）。
 - 服務無法連線時徽章自動隱藏，不影響網站。設定 `enabled: false` 可關閉。
 - 計數器的管理金鑰（可重設或設定起始值）不放在 repo，請另外保存。
+
+## 9. 影片版試看
+- 站內入口 courses.html#preview，單片分享 courses.html#preview-po3 與 courses.html#preview-om。外部連結進站後由訪客自行按播放。
+- 僅 assets/previews 中的兩段短片、繁中字幕與兩張封面屬於試看。勿放入完整版、付費講義或私人登入資料。播放需連線。
+- GA4 沿用官網設定。preview_start 代表實際開始播放，preview_complete 代表播放器抵達片尾，preview_contact 代表點擊播放器內的諮詢，preview_plan 代表查看課程方案。依 clip 和 course 分組。諮詢與郵件草稿都不能直接當作成交。
+- 已購課學員從導覽列的「學員登入」進入自習室，以購課信箱驗證。
