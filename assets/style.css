@@ -205,6 +205,9 @@ html:has(#daily-player[open]){overflow:hidden}
 .price{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px;margin:22px 0 4px}
 .price b{font-size:2.4rem;font-weight:800;line-height:1}
 .price span{color:var(--muted)}
+.course-availability{margin-top:8px;font-size:.97rem;font-weight:700;line-height:1.6;color:var(--frog)}
+.course-availability.is-full{color:#ff9a95}
+.course-availability::before{content:"";display:inline-block;vertical-align:.13em;width:8px;height:8px;margin-right:9px;border-radius:50%;background:currentColor}
 .course ul{list-style:none;display:grid;gap:10px;margin:20px 0 26px;flex:1}
 .course li{display:flex;gap:10px;align-items:flex-start;font-size:.97rem}
 .course li::before{content:"";flex:none;width:8px;height:8px;border-radius:2px;background:var(--frog);margin-top:10px;transform:rotate(45deg)}
