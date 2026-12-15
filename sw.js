@@ -1,8 +1,9 @@
-/* 哈喵呱 Service Worker — 版本 2.8 */
-const VERSION = '2.8';
+/* 哈喵呱 Service Worker — 版本 2.9 */
+const VERSION = '2.9';
 const CACHE = 'hameowgua-' + VERSION;
-const CORE = ['./', 'index.html', 'courses.html', 'contact.html', 'manifest.webmanifest',
+const CORE = ['./', 'index.html', 'propfirm.html', 'courses.html', 'contact.html', 'manifest.webmanifest',
   'assets/style.css?v=' + VERSION, 'assets/site.js?v=' + VERSION, 'config.js?v=' + VERSION, 'assets/preview.js?v=' + VERSION,
+  'assets/propfirm.css?v=' + VERSION, 'assets/propfirm.js?v=' + VERSION,
   'assets/hero-photo.css?v=' + VERSION, 'assets/welcome-sign.css?v=' + VERSION,
   'assets/img/brand-1.png?v=' + VERSION, 'assets/img/qr.svg',
   ...['favicon-32.png', 'apple-touch-icon.png', 'icon-192.png', 'icon-512.png', 'maskable-512.png']

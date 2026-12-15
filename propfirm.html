@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prop Firm 新手指南｜四個平台的考核、回撤與出金｜哈喵呱</title>
+<meta name="description" content="用 50K 帳戶看懂回撤和一致性，比較 Tradeify Futures、Tradeify Perps、Blue Guardian 與 FuturesElite 的考核和出金條件，附官方規則與哈喵呱邀請碼。">
+<meta property="og:title" content="Prop Firm 新手指南｜四個平台的考核、回撤與出金｜哈喵呱">
+<meta property="og:description" content="用 50K 帳戶看懂回撤和一致性，比較 Tradeify Futures、Tradeify Perps、Blue Guardian 與 FuturesElite 的考核和出金條件，附官方規則與哈喵呱邀請碼。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://maguro631023.github.io/hameowgua-site/propfirm.html">
+<meta property="og:site_name" content="哈喵呱 HAMEOWGUA">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:image" content="https://maguro631023.github.io/hameowgua-site/assets/img/hameowgua-share.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1672">
+<meta property="og:image:height" content="941">
+<meta property="og:image:alt" content="白貓貓與藍色蝴蝶，背景是滿月與 Hameowgua 字樣">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://maguro631023.github.io/hameowgua-site/assets/img/hameowgua-share.png">
+<meta name="twitter:image:alt" content="白貓貓與藍色蝴蝶，背景是滿月與 Hameowgua 字樣">
+<meta name="theme-color" content="#0c1016">
+<meta name="site-version" content="2.9">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32.png?v=2.9">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png?v=2.9">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="哈喵呱">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Noto+Sans+TC:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css?v=2.9">
+<link rel="stylesheet" href="assets/propfirm.css?v=2.9">
+<link rel="canonical" href="https://maguro631023.github.io/hameowgua-site/propfirm.html">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="brand display" href="index.html"><img class="brand-logo" src="assets/img/brand-1.png?v=2.9" width="40" height="40" alt="哈喵呱 logo" loading="lazy"><span>哈喵呱<small>HAMEOWGUA</small></span></a>
+    <button type="button" class="ver-badge" title="點一下檢查並更新到最新版本">v2.9</button>
+    <button type="button" class="qr-btn" aria-label="顯示網站 QR Code" title="掃描 QR Code 開啟網站"><img src="assets/img/qr.svg" alt="網站 QR Code" width="40" height="40"></button>
+    <span class="visit-badge" hidden title="累計訪客人數（每個瀏覽器計一次）" aria-label="累計訪客人數"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M1.5 12S5.5 4.5 12 4.5 22.5 12 22.5 12 18.5 19.5 12 19.5 1.5 12 1.5 12Z" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="3.2" fill="currentColor"/></svg><span class="vb-label">累計訪客</span><b class="vb-num">—</b></span>
+    <button class="nav-toggle" aria-label="選單" aria-expanded="false">☰</button>
+    <nav class="nav-links"><a href="index.html">首頁</a><a href="propfirm.html" class="active" aria-current="page">PF 指南</a><a href="courses.html">實績與課程</a><a href="contact.html">聯絡我們</a><a class="student-signin" href="https://hameowgua-academy.tape-duel-arena.workers.dev/student/login" rel="noreferrer">學員登入</a><button type="button" class="btn btn-ghost install-btn" hidden style="padding:9px 16px">⬇ 安裝 App</button><a class="btn btn-frog" style="padding:9px 18px;margin-left:6px" data-link="discord" target="_blank" rel="noopener">加入 Discord</a></nav>
+  </div>
+</header>
+
+
+<main id="pf-guide">
+<section class="pf-intro" aria-labelledby="pf-title">
+  <div class="wrap pf-split">
+    <div>
+      <span class="eyebrow">HAMEOWGUA · 新手指南</span>
+      <h1 id="pf-title" class="display"><span>Prop Firm</span> 是什麼？</h1>
+      <p>Prop Firm 是自營交易公司（Proprietary Trading Firm）的簡稱。這裡談的是常見的<strong>線上考核模式</strong>。你付費參加模擬交易，在規定的虧損範圍內完成目標，通過後再依合約條件申請分潤。</p>
+      <p>看到「50K」，我會先找最大回撤。50K 代表帳戶的名目規模，你能承受的虧損可能只有 2,000 美元，起始餘額也不能領走。</p>
+      <div class="pf-actions">
+        <a class="btn btn-frog" href="#platforms">平台比較與邀請碼 <span aria-hidden="true">↓</span></a>
+        <a class="btn btn-ghost" href="#process">考核流程</a>
+      </div>
+      <small>規則核對日期 <time datetime="2026-12-15">2026 年 12 月 15 日</time>　·　金額以美元表示</small>
+    </div>
+    <figure id="example" class="pf-chart" aria-labelledby="pf-chart-title">
+      <figcaption id="pf-chart-title">50K 考核帳戶的日終追蹤回撤</figcaption>
+      <div class="pf-plot">
+        <svg viewBox="0 0 400 166" role="img" aria-label="起始淨值五萬，第一天收盤五萬零七百，第二天盤中四萬九千五百。虧損底線由四萬八千上移至四萬八千七百。">
+          <defs><linearGradient id="pf-fill" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#3ddc97" stop-opacity=".2"/><stop offset="1" stop-color="#3ddc97" stop-opacity="0"/></linearGradient></defs>
+          <path d="M50 10V160M200 10V160M350 10V160M0 47H400M0 87H400M0 127H400" stroke="#2a384a" stroke-dasharray="3 4"/>
+          <path d="M50 57L200 29L350 77V156H50Z" fill="url(#pf-fill)"/>
+          <path d="M50 57L200 29L350 77" stroke="#3ddc97" fill="none" stroke-width="3"/>
+          <path d="M50 137H200V109H350" fill="none" stroke="#ff9992" stroke-width="2.5" stroke-dasharray="6 4"/>
+          <g fill="#3ddc97"><circle cx="50" cy="57" r="4"/><circle cx="200" cy="29" r="4"/><circle cx="350" cy="77" r="4"/></g>
+          <g fill="#ff9992"><circle cx="50" cy="137" r="3"/><circle cx="200" cy="109" r="3"/><circle cx="350" cy="109" r="3"/></g>
+          <g text-anchor="middle" font-size="15" font-weight="700" fill="#8af0bf"><text x="50" y="40">$50,000</text><text x="200" y="15">$50,700</text><text x="350" y="61">$49,500</text></g>
+          <g text-anchor="middle" font-size="15" fill="#ffb5ae"><text x="50" y="157">$48,000</text><text x="200" y="94">$48,700</text><text x="350" y="130">$48,700</text></g>
+          <circle id="pf-point" cx="350" cy="77" r="8" fill="none" stroke="#86f8c1" stroke-width="2"/>
+        </svg>
+      </div>
+      <div class="pf-key"><span>帳戶淨值</span><span>虧損底線</span></div>
+      <div class="pf-switch" role="group" aria-label="切換時間點">
+        <button class="pf-step" type="button" aria-pressed="false">起始</button>
+        <button class="pf-step" type="button" aria-pressed="false">首日收盤</button>
+        <button class="pf-step" type="button" aria-pressed="true">次日盤中</button>
+      </div>
+      <div aria-live="polite" aria-atomic="true">
+        <div class="pf-delta">距離虧損底線 <strong id="pf-room">$800</strong></div>
+        <p id="pf-explain">盤中淨值回落至 $49,500，底線仍在 $48,700。就算還沒平倉，碰線也會失敗。</p>
+      </div>
+      <small>以 <a href="https://help.tradeify.co/en/articles/12268167-essential-trading-rules-overview" target="_blank" rel="noopener noreferrer">Tradeify 的日終回撤規則</a>為例，圖中損益為假設值。</small>
+    </figure>
+  </div>
+</section>
+<section id="process" class="alt">
+  <div class="wrap">
+    <span class="eyebrow">從報名到出金</span>
+    <h2 class="h2">通過考核後，還有哪些條件？</h2>
+    <ol class="pf-flow">
+      <li><h3>先算實際支出</h3><p>把考核費、續費、重置費、開通費和行情費分開列出，確認哪些會自動續扣。如果每次考核花 $80，重考兩次就累計花了 $240，還沒算其他費用。</p></li>
+      <li><h3>完成模擬考核</h3><p>先查獲利目標、交易天數和虧損底線。即使總獲利達標，若單日獲利占比過高，仍可能需要更多交易日。免考核方案也有風控條件。</p></li>
+      <li><h3>確認 Funded 規則</h3><p>取得 Funded 資格後，交易可能仍在模擬環境。先確認是否要驗證身分、重簽協議，以及新帳戶的口數、持倉和回撤限制。轉入實盤（Live）另有條件。</p></li>
+      <li><h3>申請並核對入帳</h3><p>逐項確認合格獲利日、最低金額、出金上限與分潤比例。申請後還有審核。記帳時把實際入帳扣掉歷次費用，才看得出自己的淨結果。</p></li>
+    </ol>
+    <div class="pf-math">
+      <div>
+        <h3>一致性怎麼算？</h3>
+        <p>假設累計淨利剛達到 $3,000 的考核目標，其中 $1,500 來自最好的一天，占了 50%。若方案規定單日獲利占比不得超過 40%，還差 $750 才符合比例。</p>
+      </div>
+      <div><strong>$1,500 ÷ 40% = $3,750</strong><p>最佳單日獲利不變時，需要的累計淨利。</p><a href="courses.html#preview">看哈喵呱的試算教學 →</a></div>
+    </div>
+  </div>
+</section>
+<section id="platforms">
+  <div class="wrap">
+    <span class="eyebrow">平台比較與邀請碼</span>
+    <h2 class="h2">四個平台，先看哪條規則？</h2>
+    <p class="pf-muted">各選一組常見方案說明。下列條件只適用於標出的產品、帳戶大小與階段。付款前請看官方最新條款和結帳明細。</p>
+    <nav class="pf-index" aria-label="前往各平台介紹">
+      <a href="#tradeify-futures">Tradeify Futures <span aria-hidden="true">↓</span></a>
+      <a href="#tradeify-perps">Tradeify Perps <span aria-hidden="true">↓</span></a>
+      <a href="#blue-guardian">Blue Guardian <span aria-hidden="true">↓</span></a>
+      <a href="#futureselite">FuturesElite <span aria-hidden="true">↓</span></a>
+    </nav>
+    <aside class="pf-notice"><strong>合作說明</strong>　四個平台的邀請碼都能在下方複製，使用與否由你決定。用我的邀請碼購買符合條件的 Tradeify 期貨考核，Tradeify 會支付我推薦佣金。其他合作方案也可能產生佣金。是否有折扣、能否和活動併用，請在付款前確認。</aside>
+    <div class="pf-list">
+      <article class="pf-firm" id="tradeify-futures" aria-labelledby="tradeify-futures-title">
+        <header><span>期貨 · Select / Growth</span><h3 class="display" id="tradeify-futures-title">Tradeify Futures</h3></header>
+        <h4>每天有虧損限制，還是看獲利分布？</h4>
+        <p>標準 Select 和 Growth 的 50K 考核都以 $3,000 為目標，日終追蹤回撤為 $2,000。Select 考核沒有單日虧損限制，但要符合 40% 一致性。Growth 考核不看一致性，單日虧損達 $1,250 會暫停當天交易。</p>
+        <p>Select 通過後須在 Flex 與 Daily 之間擇一，同一帳戶選定後不能更改。兩者的申請頻率和出金上限不同。</p>
+        <div class="pf-links"><a href="https://help.tradeify.co/en/articles/13252431-select-vs-growth-choosing-your-evaluation-type" target="_blank" rel="noopener noreferrer">考核差異 ↗</a><a href="https://help.tradeify.co/en/articles/12268167-essential-trading-rules-overview" target="_blank" rel="noopener noreferrer">交易與出金 ↗</a><a href="https://tradeify.co/terms-of-use" target="_blank" rel="noopener noreferrer">服務條款 ↗</a></div>
+        <div class="pf-referral">
+          <div class="pf-code"><span>邀請碼 <code>Hameowgua</code></span><button class="pf-copy" type="button" aria-label="複製 Tradeify Futures 邀請碼" hidden>複製</button></div>
+          <div class="pf-refer-row"><small>使用此碼購買適用方案，Tradeify 會付我佣金。</small><a href="https://tradeify.co/" target="_blank" rel="sponsored noopener noreferrer" aria-label="前往 Tradeify Futures 官網">前往官網 ↗</a></div>
+          <span role="status" class="pf-feedback"></span>
+        </div>
+      </article>
+      <article class="pf-firm" id="tradeify-perps" aria-labelledby="tradeify-perps-title">
+        <header><span>永續合約 · Limitless</span><h3 class="display" id="tradeify-perps-title">Tradeify Perps</h3></header>
+        <h4>浮動獲利和浮動虧損怎麼算？</h4>
+        <p>這裡模擬交易加密貨幣、指數等標的的永續合約。Limitless 考核的 10% 獲利目標只計已平倉損益，5% 固定最大虧損則即時看淨值，包含未平倉損益。</p>
+        <p>以 $10,000 帳戶為例，獲利目標是 $1,000，虧損底線固定為 $9,500。通過後的模擬 Funded 階段，核准出金總額的 80% 分給交易者，另有 10% 記入不能直接提領的 Live Fund，其餘 10% 歸平台。</p>
+        <div class="pf-links"><a href="https://help.tradeifyperps.co/en/articles/18320034-the-limitless-plan-guide" target="_blank" rel="noopener noreferrer">考核與風控 ↗</a><a href="https://help.tradeifyperps.co/en/articles/18320690-payouts-and-rewards" target="_blank" rel="noopener noreferrer">分潤辦法 ↗</a><a href="https://www.tradeifyperps.co/terms" target="_blank" rel="noopener noreferrer">服務條款 ↗</a></div>
+        <div class="pf-referral">
+          <div class="pf-code"><span>邀請碼 <code>Hameowgua</code></span><button class="pf-copy" type="button" aria-label="複製 Tradeify Perps 邀請碼" hidden>複製</button></div>
+          <div class="pf-refer-row"><small>符合條件的購買可能讓我獲得佣金。</small><a href="https://www.tradeifyperps.co/" target="_blank" rel="sponsored noopener noreferrer" aria-label="前往 Tradeify Perps 官網">前往官網 ↗</a></div>
+          <span role="status" class="pf-feedback"></span>
+        </div>
+      </article>
+      <article class="pf-firm" id="blue-guardian" aria-labelledby="blue-guardian-title">
+        <header><span>期貨 · Reserve</span><h3 class="display" id="blue-guardian-title">Blue Guardian</h3></header>
+        <h4>連續五天賺錢才能申請嗎？</h4>
+        <p>先選 Futures，避免套用 CFD 的規則。Reserve 50K 是單階段期貨考核，獲利目標 $3,000，日終追蹤回撤 $2,000。結帳時要看清楚一致性比例和日損選項。</p>
+        <p>進入 Funded 後，首次申請至少要有 5 個各賺滿 $150 的交易日，日期可以不連續。每次最多申請總獲利的一半，50K 的單次上限為 $2,000。第二至第五次還要核對該週期的淨利門檻。</p>
+        <div class="pf-links"><a href="https://blueguardian.com/faq/articles/18426633-how-blue-guardian-works" target="_blank" rel="noopener noreferrer">期貨與 CFD 分類 ↗</a><a href="https://blueguardian.com/faq/articles/18426756-reserve-account-rules" target="_blank" rel="noopener noreferrer">Reserve 規則 ↗</a></div>
+        <div class="pf-referral">
+          <div class="pf-code"><span>邀請碼 <code>Hameowgua</code></span><button class="pf-copy" type="button" aria-label="複製 Blue Guardian 邀請碼" hidden>複製</button></div>
+          <div class="pf-refer-row"><small>符合條件的購買可能讓我獲得佣金。</small><a href="https://blueguardian.com/?market=futures" target="_blank" rel="sponsored noopener noreferrer" aria-label="前往 Blue Guardian 官網">前往官網 ↗</a></div>
+          <span role="status" class="pf-feedback"></span>
+        </div>
+      </article>
+      <article class="pf-firm" id="futureselite" aria-labelledby="futureselite-title">
+        <header><span>期貨 · Elite</span><h3 class="display" id="futureselite-title">FuturesElite</h3></header>
+        <h4>獲利天數達標，為什麼還不能出金？</h4>
+        <p>Elite 50K 的考核目標為 $3,000，日終追蹤回撤 $2,000。一致性可以選 40% 或 50%。到了 Funded 階段，要分別檢查合格天數和可申請金額。</p>
+        <p>假設一個週期裡有 6 天各賺 $160，已超過每天 $150 的門檻。若帳上只剩這 $960 的獲利，可申請的一半是 $480，仍低於最低申請額 $500。申請前也要完成身分驗證。</p>
+        <div class="pf-links"><a href="https://faq.futureselite.com/en/articles/17584185-elite-rules-at-a-glance" target="_blank" rel="noopener noreferrer">方案數字 ↗</a><a href="https://faq.futureselite.com/en/articles/17584256-elite-checkout-options" target="_blank" rel="noopener noreferrer">考核選項 ↗</a><a href="https://faq.futureselite.com/en/articles/17584271-elite-payouts" target="_blank" rel="noopener noreferrer">出金條件 ↗</a></div>
+        <div class="pf-referral">
+          <div class="pf-code"><span>邀請碼 <code>Hameowgua</code></span><button class="pf-copy" type="button" aria-label="複製 FuturesElite 邀請碼" hidden>複製</button></div>
+          <div class="pf-refer-row"><small>符合條件的購買可能讓我獲得佣金。</small><a href="https://futureselite.com/" target="_blank" rel="sponsored noopener noreferrer" aria-label="前往 FuturesElite 官網">前往官網 ↗</a></div>
+          <span role="status" class="pf-feedback"></span>
+        </div>
+      </article>
+    </div>
+    <p class="pf-footnote">使用方式　先複製邀請碼，再前往對應官網。選定方案後，在結帳頁輸入邀請碼，確認系統已套用且最終金額符合預期，再決定是否付款。</p>
+  </div>
+</section>
+<section class="alt" id="pf-questions">
+  <div class="wrap">
+    <div class="section-head center">
+      <span class="eyebrow">報名前的問題</span>
+      <h2 class="h2">先把這幾件事確認清楚</h2>
+    </div>
+    <div class="faq">
+      <details open>
+        <summary>有教對沖，代表平台允許不同帳戶做反向單嗎？</summary>
+        <p>課程討論的概念不能取代平台規則。這四個平台都限制反向持倉，範圍可能涵蓋同一帳戶、不同帳戶、關聯商品，甚至其他公司。例如 Tradeify Perps 把同時做多 BTC、做空 ETH 視為同商品群對沖，FuturesElite 也明文禁止跨公司對沖。違規可能導致帳戶關閉或拒絕出金。</p>
+        <p class="pf-policy">各平台的對沖規定　<a href="https://help.tradeify.co/en/articles/10495868-rules-hedging-correlated-products" target="_blank" rel="noopener noreferrer">Tradeify Futures</a>　<a href="https://help.tradeifyperps.co/en/articles/18320112-hedging-and-product-groups" target="_blank" rel="noopener noreferrer">Tradeify Perps</a>　<a href="https://blueguardian.com/faq/articles/18426719-prohibited-trading-strategies" target="_blank" rel="noopener noreferrer">Blue Guardian</a>　<a href="https://faq.futureselite.com/en/articles/17584655-hedging-policy" target="_blank" rel="noopener noreferrer">FuturesElite</a></p>
+      </details>
+      <details>
+        <summary>Futures 跟 Perps 差在哪裡？</summary>
+        <p>一般交易所期貨（Futures）有到期日，交易前要核對合約月份和平台的平倉時限。永續合約（Perps）沒有固定到期日，持有部位仍有成本。例如 Tradeify Perps 按成交收手續費，另按小時計算持倉費用。<a href="https://www.cmegroup.com/education/courses/introduction-to-futures/understanding-futures-expiration-contract-roll" target="_blank" rel="noopener noreferrer">CME 期貨到期說明</a>　<a href="https://help.tradeifyperps.co/en/articles/18320341-commissions-and-swap" target="_blank" rel="noopener noreferrer">Perps 費用說明</a></p>
+      </details>
+      <details>
+        <summary>日損、固定回撤和追蹤回撤有什麼差別？</summary>
+        <p>日損限制管的是單一交易日，觸及後的處置依方案而異。固定回撤的虧損底線保持不動。追蹤回撤的底線會跟著帳戶高點上移，有的平台看日終餘額，有的盤中就更新。還要查底線何時停止上移、未平倉虧損算不算，以及出金後底線怎麼變。<a href="#example">回到回撤圖解</a></p>
+      </details>
+      <details>
+        <summary>在台灣參加，要先查哪些限制？</summary>
+        <p>先查年齡、居住地限制、證件與收款方式，並確認帳戶姓名和證件一致。例如台灣居民使用 <a href="https://help.tradeify.co/en/articles/11384149-kyc-and-aml-policy" target="_blank" rel="noopener noreferrer">Tradeify Futures</a> 或 <a href="https://help.tradeifyperps.co/en/articles/18320746-restricted-countries-and-verification-by-country" target="_blank" rel="noopener noreferrer">Tradeify Perps</a>，取得 Funded 帳戶前就要完成身分驗證（KYC）。請透過官方流程提交文件。</p>
+      </details>
+      <details>
+        <summary>平常的交易方式可以直接沿用嗎？</summary>
+        <p>先核對商品、最大口數、每日平倉時間、假日提早收盤、重大消息前後能否交易，以及隔夜持倉、自動程式和複製交易限制。美東時間會受夏令時間影響。建議先拿過去一週的交易紀錄逐筆比對，再評估是否適合。</p>
+      </details>
+      <details>
+        <summary>通過考核，就能把獲利全部領出嗎？</summary>
+        <p>考核的模擬獲利通常用來判定資格。進入 Funded 後，仍要按合約累積合格獲利、符合風控規則並通過出金審核。平台可能只允許申請部分利潤，之後還要按比例分潤。保留付款收據和購買當天的規則，確認出金後帳戶還剩多少回撤空間。</p>
+      </details>
+    </div>
+    <div class="pf-end">
+      <p><strong>風險提醒</strong>　考核費、重置費等是真實支出，可能全部損失。模擬績效不等於實際收入，平台的審核、條款變更與履約能力也會影響出金。請先設定可承擔的總支出，別用生活費反覆購買考核。</p>
+      <p>延伸閱讀　<a href="https://www.fsma.be/en/warnings/fsma-warns-consumers-against-shadow-investment-game" target="_blank" rel="noopener noreferrer">比利時金融監管機構 FSMA 的風險提醒 ↗</a>　<a href="https://homedadpro.com/what-is-prop-firm/" target="_blank" rel="noopener noreferrer">全職奶爸的 Prop Firm 入門文章 ↗</a></p>
+      <a class="btn btn-frog" href="courses.html#preview">免費試看課程 →</a>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <a class="brand display" href="index.html"><img class="brand-logo" src="assets/img/brand-1.png?v=2.9" width="40" height="40" alt="" loading="lazy"><span>哈喵呱<small>HAMEOWGUA</small></span></a>
+        <p>Prop Firm 期貨交易教學，提供一對一指導與影片版課程。用系統化模型與嚴格風控，陪你把交易變成可以複製的流程。</p>
+      </div>
+      <div>
+        <div class="foot-sns">
+          <a data-link="instagram" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
+          <a data-link="youtube" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M22 8.2a3 3 0 0 0-2.1-2.1C18 5.6 12 5.6 12 5.6s-6 0-7.9.5A3 3 0 0 0 2 8.2 31 31 0 0 0 1.6 12 31 31 0 0 0 2 15.8a3 3 0 0 0 2.1 2.1c1.9.5 7.9.5 7.9.5s6 0 7.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .4-3.8 31 31 0 0 0-.4-3.8zM10 15V9l5.2 3z"/></svg></a>
+          <a data-link="discord" target="_blank" rel="noopener" aria-label="Discord"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.3 5.3A17 17 0 0 0 15 4l-.5 1a15.6 15.6 0 0 0-5 0L9 4a17 17 0 0 0-4.3 1.3C2 9.4 1.3 13.3 1.6 17.2A17 17 0 0 0 6.9 20l1.1-1.8a11 11 0 0 1-1.7-.8l.4-.3a12 12 0 0 0 10.6 0l.4.3-1.7.8L17.1 20a17 17 0 0 0 5.3-2.8c.4-4.5-.7-8.4-3.1-11.9zM8.5 14.8c-1 0-1.9-1-1.9-2.2s.8-2.2 1.9-2.2 1.9 1 1.9 2.2-.8 2.2-1.9 2.2zm7 0c-1 0-1.9-1-1.9-2.2s.8-2.2 1.9-2.2 1.9 1 1.9 2.2-.8 2.2-1.9 2.2z"/></svg></a>
+          <a data-link="email" aria-label="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></a>
+        </div>
+        <p style="margin-top:14px">聯絡信箱：<a data-link="email" data-text="email">hyhsu950103@gmail.com</a></p>
+      </div>
+    </div>
+    <div class="copy">© <span class="year">2026</span> 哈喵呱 HAMEOWGUA. 本站所有內容僅供教育與學術探討，不構成任何投資建議、交易點位呼喊或代操保證。金融商品交易具高度風險，可能損失部分或全部本金；歷史出金與回測績效不代表未來收益。</div>
+  </div>
+</footer>
+<script src="config.js?v=2.9"></script>
+<script src="assets/site.js?v=2.9"></script>
+<script src="assets/propfirm.js?v=2.9"></script>
+</body>
+</html>
