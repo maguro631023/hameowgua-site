@@ -1,4 +1,4 @@
-# 哈喵呱 HAMEOWGUA 官網 v2.8
+# 哈喵呱 HAMEOWGUA 官網 v2.9
 
 純靜態網站（HTML/CSS/JS），可直接部署到 GitHub Pages、Netlify、Vercel 或 Railway。
 
@@ -6,6 +6,7 @@
 | 檔案 | 用途 |
 |---|---|
 | `index.html` | 首頁：品牌介紹、教學模組、品牌視覺 |
+| `propfirm.html` | Prop Firm 入門、回撤示例、四個平台的官方來源及合作邀請碼。規則異動時同步核對示例和資料日期。 |
 | `courses.html` | 出金實績、對沖與高階培訓共四個方案、資金門檻、流程、FAQ、免責聲明 |
 | `contact.html` | IG / YouTube / Discord / Email 與諮詢表單（mailto） |
 | `config.js` | **唯一需要修改的設定檔**：Shopify、Botpress、聯絡資訊 |
