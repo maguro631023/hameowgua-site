@@ -387,6 +387,15 @@
 
   /* ---- Botpress webchat (AI 客服) ---- */
   const BP = CFG.botpress || {};
+  // 窄螢幕閱讀完整聲明時收起浮動按鈕，維持已開啟的對話。
+  const disclosure = document.getElementById('disclaimer');
+  if (disclosure && 'IntersectionObserver' in window) {
+    const observer = new IntersectionObserver(([entry]) => {
+      const reading = entry.isIntersecting && window.botpress?.state !== 'opened';
+      document.body.classList.toggle('reading-disclosure', reading);
+    });
+    observer.observe(disclosure);
+  }
   // The mobile PF guide has a dedicated help button outside the reading column.
   const guideHelp = document.querySelector('#pf-guide .pf-help');
   function enableGuideHelp(open) {
