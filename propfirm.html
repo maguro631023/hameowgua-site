@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Prop Firm 新手指南｜四個平台的考核、回撤與出金｜哈喵呱</title>
-<meta name="description" content="用 50K 帳戶看懂回撤和一致性，比較 Tradeify Futures、Tradeify Perps、Blue Guardian 與 FuturesElite 的考核和出金條件，附官方規則與哈喵呱邀請碼。">
-<meta property="og:title" content="Prop Firm 新手指南｜四個平台的考核、回撤與出金｜哈喵呱">
-<meta property="og:description" content="用 50K 帳戶看懂回撤和一致性，比較 Tradeify Futures、Tradeify Perps、Blue Guardian 與 FuturesElite 的考核和出金條件，附官方規則與哈喵呱邀請碼。">
+<title>Prop Firm 完整指南｜期貨考核、出金試算與三家規格手冊｜哈喵呱</title>
+<meta name="description" content="從第一筆期貨模擬單到領取分潤，逐步看懂回撤、一致性與出金。查詢 Tradeify Futures、Blue Guardian Futures 和 FuturesElite 的各模式、帳戶規格、費用及邀請碼。">
+<meta property="og:title" content="Prop Firm 完整指南｜期貨考核、出金試算與三家規格手冊｜哈喵呱">
+<meta property="og:description" content="從第一筆期貨模擬單到領取分潤，逐步看懂回撤、一致性與出金。查詢 Tradeify Futures、Blue Guardian Futures 和 FuturesElite 的各模式、帳戶規格、費用及邀請碼。">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://maguro631023.github.io/hameowgua-site/propfirm.html">
 <meta property="og:site_name" content="哈喵呱 HAMEOWGUA">
@@ -20,10 +20,10 @@
 <meta name="twitter:image" content="https://maguro631023.github.io/hameowgua-site/assets/img/hameowgua-share.png">
 <meta name="twitter:image:alt" content="白貓貓與藍色蝴蝶，背景是滿月與 Hameowgua 字樣">
 <meta name="theme-color" content="#0c1016">
-<meta name="site-version" content="2.9">
-<link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32.png?v=2.9">
+<meta name="site-version" content="2.10">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32.png?v=2.10">
 <link rel="manifest" href="manifest.webmanifest">
-<link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png?v=2.9">
+<link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png?v=2.10">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="哈喵呱">
@@ -31,15 +31,15 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Noto+Sans+TC:wght@400;500;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css?v=2.9">
-<link rel="stylesheet" href="assets/propfirm.css?v=2.9">
+<link rel="stylesheet" href="assets/style.css?v=2.10">
+<link rel="stylesheet" href="assets/propfirm.css?v=2.10">
 <link rel="canonical" href="https://maguro631023.github.io/hameowgua-site/propfirm.html">
 </head>
 <body>
 <header class="site-header">
   <div class="wrap nav">
-    <a class="brand display" href="index.html"><img class="brand-logo" src="assets/img/brand-1.png?v=2.9" width="40" height="40" alt="哈喵呱 logo" loading="lazy"><span>哈喵呱<small>HAMEOWGUA</small></span></a>
-    <button type="button" class="ver-badge" title="點一下檢查並更新到最新版本">v2.9</button>
+    <a class="brand display" href="index.html"><img class="brand-logo" src="assets/img/brand-1.png?v=2.10" width="40" height="40" alt="哈喵呱 logo" loading="lazy"><span>哈喵呱<small>HAMEOWGUA</small></span></a>
+    <button type="button" class="ver-badge" title="點一下檢查並更新到最新版本">v2.10</button>
     <button type="button" class="qr-btn" aria-label="顯示網站 QR Code" title="掃描 QR Code 開啟網站"><img src="assets/img/qr.svg" alt="網站 QR Code" width="40" height="40"></button>
     <span class="visit-badge" hidden title="累計訪客人數（每個瀏覽器計一次）" aria-label="累計訪客人數"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M1.5 12S5.5 4.5 12 4.5 22.5 12 22.5 12 18.5 19.5 12 19.5 1.5 12 1.5 12Z" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="3.2" fill="currentColor"/></svg><span class="vb-label">累計訪客</span><b class="vb-num">—</b></span>
     <button class="nav-toggle" aria-label="選單" aria-expanded="false">☰</button>
@@ -49,18 +49,28 @@
 
 
 <main id="pf-guide">
-<section class="pf-intro" aria-labelledby="pf-title">
+  <div class="shelf"><div class="wrap">
+    <nav aria-label="指南快速連結"><a href="#intro">入門教學</a><a href="#manual-tradeify">Tradeify</a><a href="#manual-blue">Blue Guardian</a><a href="#manual-elite">FuturesElite</a></nav>
+    <button class="find-btn" type="button" hidden><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 7 7"/></svg>搜尋指南</button>
+  </div></div>
+  <dialog id="finder" aria-labelledby="find-title">
+    <div><h2 id="find-title">搜尋教學與三家規格</h2><button type="button" class="find-close" aria-label="關閉搜尋">×</button></div>
+    <label for="find" class="sr-only">輸入關鍵字</label>
+    <input type="search" id="find" autocomplete="off" placeholder="例如 100K、重置、Daily、出金">
+    <p id="hit-count" role="status"></p><div id="hits"></div>
+  </dialog>
+<section class="pf-intro" id="intro" aria-labelledby="pf-title">
   <div class="wrap pf-split">
     <div>
-      <span class="eyebrow">HAMEOWGUA · 新手指南</span>
+      <span class="eyebrow">HAMEOWGUA　/　期貨考核完整指南</span>
       <h1 id="pf-title" class="display"><span>Prop Firm</span> 是什麼？</h1>
-      <p>Prop Firm 是自營交易公司（Proprietary Trading Firm）的簡稱。這裡談的是常見的<strong>線上考核模式</strong>。你付費參加模擬交易，在規定的虧損範圍內完成目標，通過後再依合約條件申請分潤。</p>
-      <p>看到「50K」，我會先找最大回撤。50K 代表帳戶的名目規模，你能承受的虧損可能只有 2,000 美元，起始餘額也不能領走。</p>
+      <p>Prop Firm 是自營交易公司（Proprietary Trading Firm）的簡稱。線上期貨考核讓你付費參加模擬交易，通過後再依合約條件申請分潤。</p>
+      <p><strong>一個標著 50K 的帳戶，怎麼只剩 $800 可以虧？</strong>從這張圖開始，跟著一位新手算到第一次出金。想查其他規格，可以從上方選擇平台，依模式查閱各種額度。</p>
       <div class="pf-actions">
-        <a class="btn btn-frog" href="#platforms">平台比較與邀請碼 <span aria-hidden="true">↓</span></a>
-        <a class="btn btn-ghost" href="#process">考核流程</a>
+        <a class="btn btn-frog" href="#process">從第一章開始 ↓</a>
+        <a class="btn btn-ghost" href="#platforms">規格比較與邀請碼</a>
       </div>
-      <small>規則核對日期 <time datetime="2026-12-15">2026 年 12 月 15 日</time>　·　金額以美元表示</small>
+      <small>規則核對日 <time datetime="2026-12-15">2026 年 12 月 15 日</time>　·　金額以美元表示</small>
     </div>
     <figure id="example" class="pf-chart" aria-labelledby="pf-chart-title">
       <figcaption id="pf-chart-title">50K 考核帳戶的日終追蹤回撤</figcaption>
@@ -92,136 +102,1191 @@
     </figure>
   </div>
 </section>
-<section id="process" class="alt">
-  <div class="wrap">
-    <span class="eyebrow">從報名到出金</span>
-    <h2 class="h2">通過考核後，還有哪些條件？</h2>
-    <ol class="pf-flow">
-      <li><h3>先算實際支出</h3><p>把考核費、續費、重置費、開通費和行情費分開列出，確認哪些會自動續扣。如果每次考核花 $80，重考兩次就累計花了 $240，還沒算其他費用。</p></li>
-      <li><h3>完成模擬考核</h3><p>先查獲利目標、交易天數和虧損底線。即使總獲利達標，若單日獲利占比過高，仍可能需要更多交易日。免考核方案也有風控條件。</p></li>
-      <li><h3>確認 Funded 規則</h3><p>取得 Funded 資格後，交易可能仍在模擬環境。先確認是否要驗證身分、重簽協議，以及新帳戶的口數、持倉和回撤限制。轉入實盤（Live）另有條件。</p></li>
-      <li><h3>申請並核對入帳</h3><p>逐項確認合格獲利日、最低金額、出金上限與分潤比例。申請後還有審核。記帳時把實際入帳扣掉歷次費用，才看得出自己的淨結果。</p></li>
-    </ol>
-    <div class="pf-math">
-      <div>
-        <h3>一致性怎麼算？</h3>
-        <p>假設累計淨利剛達到 $3,000 的考核目標，其中 $1,500 來自最好的一天，占了 50%。若方案規定單日獲利占比不得超過 40%，還差 $750 才符合比例。</p>
-      </div>
-      <div><strong>$1,500 ÷ 40% = $3,750</strong><p>最佳單日獲利不變時，需要的累計淨利。</p><a href="courses.html#preview">看哈喵呱的試算教學 →</a></div>
-    </div>
-  </div>
-</section>
-<section id="platforms">
-  <div class="wrap">
-    <span class="eyebrow">平台比較與邀請碼</span>
-    <h2 class="h2">四個平台，先看哪條規則？</h2>
-    <p class="pf-muted">各選一組常見方案說明。下列條件只適用於標出的產品、帳戶大小與階段。付款前請看官方最新條款和結帳明細。</p>
-    <nav class="pf-index" aria-label="前往各平台介紹">
-      <a href="#tradeify-futures">Tradeify Futures <span aria-hidden="true">↓</span></a>
-      <a href="#tradeify-perps">Tradeify Perps <span aria-hidden="true">↓</span></a>
-      <a href="#blue-guardian">Blue Guardian <span aria-hidden="true">↓</span></a>
-      <a href="#futureselite">FuturesElite <span aria-hidden="true">↓</span></a>
-    </nav>
-    <aside class="pf-notice"><strong>合作說明</strong>　四個平台的邀請碼都能在下方複製，使用與否由你決定。用我的邀請碼購買符合條件的 Tradeify 期貨考核，Tradeify 會支付我推薦佣金。其他合作方案也可能產生佣金。是否有折扣、能否和活動併用，請在付款前確認。</aside>
-    <div class="pf-list">
-      <article class="pf-firm" id="tradeify-futures" aria-labelledby="tradeify-futures-title">
-        <header><span>期貨 · Select / Growth</span><h3 class="display" id="tradeify-futures-title">Tradeify Futures</h3></header>
-        <h4>每天有虧損限制，還是看獲利分布？</h4>
-        <p>標準 Select 和 Growth 的 50K 考核都以 $3,000 為目標，日終追蹤回撤為 $2,000。Select 考核沒有單日虧損限制，但要符合 40% 一致性。Growth 考核不看一致性，單日虧損達 $1,250 會暫停當天交易。</p>
-        <p>Select 通過後須在 Flex 與 Daily 之間擇一，同一帳戶選定後不能更改。兩者的申請頻率和出金上限不同。</p>
-        <div class="pf-links"><a href="https://help.tradeify.co/en/articles/13252431-select-vs-growth-choosing-your-evaluation-type" target="_blank" rel="noopener noreferrer">考核差異 ↗</a><a href="https://help.tradeify.co/en/articles/12268167-essential-trading-rules-overview" target="_blank" rel="noopener noreferrer">交易與出金 ↗</a><a href="https://tradeify.co/terms-of-use" target="_blank" rel="noopener noreferrer">服務條款 ↗</a></div>
-        <div class="pf-referral">
+<div class="wrap reading">
+<div class="rail"><button type="button" class="toc-toggle" aria-controls="contents" aria-expanded="false" hidden>章節目錄</button>
+<nav id="contents" aria-label="指南目錄"><div class="contents-title">章節目錄</div>
+<details open><summary>從零開始</summary><a href="#process"><span>01</span>認識帳戶與資金</a><a href="#signup"><span>02</span>選方案與開通</a><a href="#trade"><span>03</span>第一筆模擬單</a><a href="#limits"><span>04</span>回撤與日損</a><a href="#exam"><span>05</span>考核與一致性</a><a href="#payout"><span>06</span>第一次出金</a><a href="#platforms"><span>07</span>三家比較與邀請碼</a><a href="#check"><span>08</span>報名前自測</a><a href="#pf-questions"><span>09</span>常見問題與查詞</a></details><details><summary>Tradeify</summary><a href="#tradeify-spec-tf-choose"><span>01</span>怎麼選</a><a href="#tradeify-spec-tf-risk"><span>02</span>損益計算</a><a href="#tradeify-spec-tf-select"><span>03</span>Select 考核</a><a href="#tradeify-spec-tf-select-payout"><span>04</span>Flex 與 Daily</a><a href="#tradeify-spec-tf-select-large"><span>05</span>Select 300K</a><a href="#tradeify-spec-tf-growth"><span>06</span>Growth</a><a href="#tradeify-spec-tf-lightning"><span>07</span>Lightning</a><a href="#tradeify-spec-tf-challenge"><span>08</span>限量四輪制</a><a href="#tradeify-spec-tf-miami"><span>09</span>限量 Miami</a><a href="#tradeify-spec-tf-level-up"><span>10</span>限量闖關</a><a href="#tradeify-spec-tf-operations"><span>11</span>開通與交易</a><a href="#tradeify-spec-tf-session"><span>12</span>時段與禁令</a><a href="#tradeify-spec-tf-withdraw"><span>13</span>送審與重設</a><a href="#tradeify-spec-tf-elite"><span>14</span>Elite 實盤</a><a href="#tradeify-spec-tf-legacy"><span>15</span>舊帳戶核對</a></details><details><summary>Blue Guardian</summary><a href="#blue-spec-bg-start"><span>01</span>選方案</a><a href="#blue-spec-bg-reserve"><span>02</span>Reserve</a><a href="#blue-spec-bg-elite"><span>03</span>Elite</a><a href="#blue-spec-bg-zero"><span>04</span>Zero</a><a href="#blue-spec-bg-direct"><span>05</span>Direct</a><a href="#blue-spec-bg-instant-reserve"><span>06</span>Instant Reserve</a><a href="#blue-spec-bg-express"><span>07</span>Express 舊戶</a><a href="#blue-spec-bg-trading"><span>08</span>持倉與時段</a><a href="#blue-spec-bg-policy"><span>09</span>交易限制</a><a href="#blue-spec-bg-fees"><span>10</span>購買與重啟</a><a href="#blue-spec-bg-payout"><span>11</span>申請出金</a><a href="#blue-spec-bg-live"><span>12</span>轉實盤</a></details><details><summary>FuturesElite</summary><a href="#elite-spec-fe-start"><span>01</span>選擇方案</a><a href="#elite-spec-fe-elite"><span>02</span>Elite</a><a href="#elite-spec-fe-prime"><span>03</span>Prime</a><a href="#elite-spec-fe-nitro"><span>04</span>Nitro</a><a href="#elite-spec-fe-instant"><span>05</span>新版 Instant</a><a href="#elite-spec-fe-legacy"><span>06</span>舊版與特殊帳戶</a><a href="#elite-spec-fe-costs"><span>07</span>重置與成本</a><a href="#elite-spec-fe-rules"><span>08</span>交易規則</a><a href="#elite-spec-fe-payment"><span>09</span>出金流程</a><a href="#elite-spec-fe-live"><span>10</span>轉入實盤</a></details><a href="#platforms">比較與邀請碼</a><button class="find-btn" hidden type="button">搜尋全文</button></nav></div>
+<div class="chapters"><section id="process" class="chapter" data-label="認識帳戶與資金" data-group="從零開始">
+        <span class="eyebrow">從零開始　/　01</span><h2 class="h2">付了考核費，我買到了什麼？</h2>
+        <p>假設你第一次打開報名頁，看到「50K、目標 3K、回撤 2K」。K 代表千。翻成白話，就是用一個起始顯示 5 萬美元的模擬帳戶，在不碰虧損底線的前提下，累積 3,000 美元淨利。開局離底線只有 2,000 美元。這三個數字都不會從你的信用卡扣款。</p>
+<h3>先分清楚誰出錢，誰承擔損失</h3>
+<p>傳統自營交易公司用公司的資本做交易，可能聘僱或培訓交易員。這篇談的是可以在網路上付費報考的期貨 PF。你付的是參與評估的服務費，考核通過後，能否取得報酬要看雙方的協議。拿到帳號不代表受僱，也沒有固定薪水。</p>
+<table class="study "><caption>同樣是下單，錢的意義不同</caption><thead><tr><th scope="col">帳戶</th><th scope="col">你付出什麼</th><th scope="col">交易結果怎麼處理</th></tr></thead><tbody><tr><th scope="row">自己的期貨帳戶</th><td data-key="你付出什麼">存入自己的資金，按券商及交易所要求留足保證金。</td><td data-key="交易結果怎麼處理">實盤損益直接影響自己的資金。槓桿可能讓損失超過原先投入。</td></tr>
+<tr><th scope="row">PF 考核</th><td data-key="你付出什麼">付考試費，可能另付重考、軟體或行情費。</td><td data-key="交易結果怎麼處理">模擬損益決定通過或失敗。考試賺的 $3,000 不會匯給你。</td></tr>
+<tr><th scope="row">模擬出金帳戶</th><td data-key="你付出什麼">依方案簽約，部分另收開通費。</td><td data-key="交易結果怎麼處理">用模擬成交衡量表現，達到條件並經審核後，可按約取得真實報酬。</td></tr>
+<tr><th scope="row">實盤帳戶</th><td data-key="你付出什麼">須獲公司核准，重新確認合約。</td><td data-key="交易結果怎麼處理">公司安排真實市場交易，資金、分潤和部位上限可能全部重訂。</td></tr></tbody></table>
+<h3>模擬交易，為什麼會有真的錢可以領？</h3>
+<p>想像一下，你在模擬帳戶買進一口合約，系統依行情計算成交價。螢幕上的獲利是一筆績效紀錄。平台依合約把其中符合條件的部分換算成報酬，經審核後由平台付款。這也解釋了為什麼成交紀錄、獲利數字、核准金額和銀行入帳會是四個不同的數字。</p>
+<p>業者可以收取報名、重置和其他服務費，也可能把部分交易帶進真實市場。各家的資金運用方式不同，光看一張出金證書無法判斷公司的財務狀況。若平台停止營運或雙方對交易規則有爭議，你可能拿不到原本預期的款項。</p>
+<aside class="takeaway"><strong>先記住這條路徑</strong><p>考核（Evaluation）→ 通過審核、驗證身分 → 模擬出金帳戶（Sim Funded）→ 符合請款條件 → 審核及收款。實盤（Live）是另一條可能的升級路徑，首次請款通常不必等它。</p></aside>
+<div class="pf-links"><b>查閱原文</b><a href="https://faq.futureselite.com/en/articles/17583611-how-futureselite-works" target="_blank" rel="noopener noreferrer">FuturesElite 帳戶流程 ↗</a><a href="https://www.fsma.be/en/warnings/fsma-warns-consumers-against-shadow-investment-game" target="_blank" rel="noopener noreferrer">比利時 FSMA 風險提醒 ↗</a></div>
+        <a class="up" href="#intro">回指南首頁 ↑</a></section>
+<section id="signup" class="chapter" data-label="選方案與開通" data-group="從零開始">
+        <span class="eyebrow">從零開始　/　02</span><h2 class="h2">付款前，先把每一筆成本寫下來</h2>
+        <p>接下來跟著虛構學員小安，從第一次選帳戶一路算到第一次出金。她使用 <strong>Tradeify Futures 標準 Select 50K、40% 一致性</strong>，通過後選 Flex。這是 2026 年 9 月 1 日後新購版本的教學案例，損益都是為了示範計算而設計的。</p>
+<h3>報名頁上，哪個選項會改變考試？</h3>
+<ol class="learn">
+<li><strong>先核對資格。</strong>查年齡、居住地、能用的證件和收款地區。以台灣居民使用 Tradeify 為例，領到 Funded 帳戶前就要完成 KYC（身分驗證）。註冊姓名、證件、付款人和收款人都用本人資料。收款服務商可能再驗一次。</li>
+<li><strong>確認商品和階段。</strong>期貨方案要看 Futures。單階考核只過一關，多階考核每關的目標可能不同。免考核方案省去考試，後續仍可能有獲利目標、一致性和出金上限。先把通過後的規則讀完，再選第一關。</li>
+<li><strong>展開結帳選項。</strong>同一個 50K，較低的價格可能附帶較嚴的一致性或多一道日損限制。小安把方案全名、結帳選項、購買日、續費日及退款條款存成一份紀錄，避免日後拿新版規則去算舊帳戶。</li>
+<li><strong>選好交易軟體再付款。</strong>確認設備支援、行情來源、能否接既有看盤工具及是否另付費。官網會員、下單端、收款端的登入資料可能各不相同。收到信後從官網後台確認帳號所屬的連線環境。</li>
+</ol>
+<table class="study "><caption>小安的費用簿 · 先假設沒有折扣</caption><thead><tr><th scope="col">項目</th><th scope="col">怎麼算</th><th scope="col">真實支出</th></tr></thead><tbody><tr><th scope="row">第一次報名</th><td data-key="怎麼算">標準 Select 50K，一次付費。</td><td data-key="真實支出">$174</td></tr>
+<tr><th scope="row">第一次失敗</th><td data-key="怎麼算">付費重置（Reset），原考核進度歸零，再考一次。</td><td data-key="真實支出">$119</td></tr>
+<tr><th scope="row">第二次通過</th><td data-key="怎麼算">本方案免啟用費，假設符合免費行情條件，沒加購其他服務。</td><td data-key="真實支出">$0</td></tr>
+<tr><th scope="row">合計</th><td data-key="怎麼算">目前尚未收到任何出金。</td><td data-key="真實支出">$293</td></tr></tbody></table>
+<p>若第二次也失敗，再重置一次，累計支出就是 $412。假設她事先只準備 $300，第二次失敗就該先停下來。每次重置都會花掉真的錢，之前繳的報名費不會跟著帳戶歸零。</p>
+<h3>還有哪些費用容易漏掉？</h3>
+<p>月繳型要看下次扣款日，以及失敗、通過或停止使用時是否必須手動取消。行情可能分基本報價和付費深度，另有交易軟體、平台開通、匯兌及收款處理費。成交手續費通常已扣在交易淨利裡，若報表顯示的是 Net P&amp;L，就別再扣一次。</p>
+<div class="pf-links"><b>查閱原文</b><a href="https://help.tradeify.co/en/articles/14369021-tradeify-pricing-reference" target="_blank" rel="noopener noreferrer">方案價格及重置 ↗</a><a href="https://help.tradeify.co/en/articles/11384149-kyc-and-aml-policy" target="_blank" rel="noopener noreferrer">台灣身分驗證 ↗</a><a href="https://help.tradeify.co/en/articles/12853921-select-evaluation-accounts" target="_blank" rel="noopener noreferrer">Select 考核 ↗</a></div>
+        <a class="up" href="#intro">回指南首頁 ↑</a></section>
+<section id="trade" class="chapter" data-label="第一筆模擬單" data-group="從零開始">
+        <span class="eyebrow">從零開始　/　03</span><h2 class="h2">從登入到平倉，走完一個交易日</h2>
+        <h3>看盤前，先認出三個畫面</h3>
+<p><strong>官網後台（Dashboard）</strong>看考核進度、限額、合格天數和請款狀態。<strong>下單平台</strong>看報價、成交及部位。<strong>收款服務</strong>處理通過審核的款項。三者可能不同步。小安先在下單平台比對帳號尾碼和環境，確認選到剛重置的考核帳號，才開始記錄。</p>
+<p>她在商品清單找到 MNQ，也就是微型那斯達克 100 指數期貨。每一份合約叫一「口」。代號旁的月份和年份決定合約何時到期。同一個指數可以同時有不同月份的合約，連續走勢圖也可能只是看盤用的代號。下單前先對照平台允許的合約月份及成交量，換月時一併檢查舊單。</p>
+<h3>看懂 Tick，就能把圖上的點數換成美元</h3>
+<p>一跳（Tick）是價格最小變動。MNQ 每跳 0.25 點，每口一跳 $0.50，所以 1 點有 4 跳，價值 $2。同一個指數的小型合約 NQ 每點 $20。只差一個字母，部位承受的波動就差十倍。</p>
+<table class="study compact"><caption>同樣變動 10 點，未計手續費的損益</caption><thead><tr><th scope="col">部位</th><th scope="col">走對方向</th><th scope="col">走反方向</th></tr></thead><tbody><tr><th scope="row">1 口 MNQ</th><td data-key="走對方向">+$20</td><td data-key="走反方向">−$20</td></tr>
+<tr><th scope="row">2 口 MNQ</th><td data-key="走對方向">+$40</td><td data-key="走反方向">−$40</td></tr>
+<tr><th scope="row">1 口 NQ</th><td data-key="走對方向">+$200</td><td data-key="走反方向">−$200</td></tr></tbody></table>
+<h3>試著核對一筆成交回報</h3>
+<p>小安模擬買進 2 口 MNQ，成交價 20,000。價格往上時多單獲利，往下時虧損，做空則相反。她在 20,010 全部賣出，價差 10 點。兩個價格都用實際成交價計算。</p>
+<aside class="takeaway"><strong>成交毛利 $40，淨利 $36.36</strong><p>10 點 × 每點 $2 × 2 口 ＝ $40。按 Tradeify 每口 MNQ 來回 $1.82，兩口扣 $3.64。若反方向虧 10 點才平倉，淨損是 $43.64。這一筆小例子包含在當日損益內。</p></aside>
+<p>市價單希望盡快成交，價格可能跟按下按鈕時有落差，這叫滑價。限價單限定願意接受的價格，但可能排不到。停損單觸發後也可能滑價，停損限價單甚至可能沒成交。因此用預定停損估算虧損時，還要留下成本和成交落差的空間。</p>
+<h3>台灣過了午夜，平台換日了嗎？</h3>
+<p>以下看一般完整交易日的模擬期貨帳戶。美東時間（ET）18:00 開始的交易時段，換成台灣時間是隔天早上美國夏令 06:00、冬令 07:00。台灣週一晚上和週二凌晨的交易，可能仍算同一個交易日。</p>
+<table class="study "><caption>例行平倉時間 · 台灣欄為美東收盤日的隔天清晨</caption><thead><tr><th scope="col">平台</th><th scope="col">美東</th><th scope="col">台灣夏令對應</th><th scope="col">台灣冬令對應</th></tr></thead><tbody><tr><th scope="row">Tradeify</th><td data-key="美東">16:45</td><td data-key="台灣夏令對應">04:45</td><td data-key="台灣冬令對應">05:45</td></tr>
+<tr><th scope="row">Blue Guardian</th><td data-key="美東">16:10</td><td data-key="台灣夏令對應">04:10</td><td data-key="台灣冬令對應">05:10</td></tr>
+<tr><th scope="row">FuturesElite</th><td data-key="美東">16:55</td><td data-key="台灣夏令對應">04:55</td><td data-key="台灣冬令對應">05:55</td></tr></tbody></table>
+<p>美國有夏令時間，台灣沒有。遇到假期提早收盤、商品特殊時段或平台維護，請看當日公告。到平台截止時間前，先確認 <strong>Positions 部位為 0</strong>，再檢查 <strong>Working Orders 未成交委託為 0</strong>。只關掉圖表可能還留著掛單。</p>
+<div class="pf-links"><b>查閱原文</b><a href="https://www.cmegroup.com/markets/equities/sp-500-and-nasdaq-100-futures" target="_blank" rel="noopener noreferrer">CME 合約點值 ↗</a><a href="https://help.tradeify.co/en/articles/10468315-trading-commission-fees" target="_blank" rel="noopener noreferrer">每口成本 ↗</a><a href="https://help.tradeify.co/en/articles/10495876-rules-permitted-times-to-trade" target="_blank" rel="noopener noreferrer">Tradeify 交易時段 ↗</a><a href="https://blueguardian.com/faq/articles/18426727-trading-hours-and-the-trading-day" target="_blank" rel="noopener noreferrer">Blue Guardian 時段 ↗</a><a href="https://faq.futureselite.com/en/articles/17584810-trading-hours-and-the-2-price-limit-rule" target="_blank" rel="noopener noreferrer">FuturesElite 時段 ↗</a><a href="https://www.cmegroup.com/education/courses/things-to-know-before-trading-cme-futures/futures-order-types" target="_blank" rel="noopener noreferrer">CME 委託類型 ↗</a><a href="https://www.cmegroup.com/education/courses/introduction-to-futures/understanding-futures-expiration-contract-roll" target="_blank" rel="noopener noreferrer">CME 合約換月 ↗</a></div>
+        <a class="up" href="#intro">回指南首頁 ↑</a></section>
+<section id="limits" class="chapter" data-label="回撤與日損" data-group="從零開始">
+        <span class="eyebrow">從零開始　/　04</span><h2 class="h2">明明還有餘額，為什麼會失敗？</h2>
+        <p>把後台的 <strong>Balance（餘額）</strong>想成已經結算的成績，<strong>Equity（淨值）</strong>還包括手上沒平倉的浮動損益。餘額 $50,700，未平倉虧 $1,200，淨值就只有 $49,500。若平台盯的是盤中淨值，光看餘額會高估自己還能虧多少。</p>
+<h3>同一條走勢，三種底線</h3>
+<p>沿用頁首的<a href="#example">回撤圖</a>，再補上一個盤中細節。假設第一天一度漲到 $51,600，後來回落，最後收在 $50,700。三種帳戶起始都給 $2,000 回撤額，暫不考慮鎖定。第二天盤中淨值降到 $49,500 時會怎樣？</p>
+<table class="study "><caption>虧損底線更新的時間，會改變同一筆交易的結果</caption><thead><tr><th scope="col">計算方式</th><th scope="col">第二天的底線</th><th scope="col">淨值 $49,500 時</th></tr></thead><tbody><tr><th scope="row">固定 Static</th><td data-key="第二天的底線">始終是 $50,000 − $2,000 ＝ $48,000。</td><td data-key="淨值 $49,500 時">還有 $1,500。</td></tr>
+<tr><th scope="row">日終追蹤 EOD</th><td data-key="第二天的底線">看最高日終餘額，$50,700 − $2,000 ＝ $48,700。</td><td data-key="淨值 $49,500 時">還有 $800。</td></tr>
+<tr><th scope="row">含浮盈的盤中追蹤 Intraday</th><td data-key="第二天的底線">最高淨值曾到 $51,600，底線已升到 $49,600。</td><td data-key="淨值 $49,500 時">如果碰線即失敗，在跌到 $49,500 之前就已出局。</td></tr></tbody></table>
+<p>追蹤線會隨新高往上，虧損時通常不會跟著往下。小安的 Select 考核只用日終餘額更新底線，<strong>盤中卻隨時檢查是否碰線</strong>。如果淨值一度到 $48,700，之後拉回到 $50,000 也無法挽回。頁首和這裡的壓力測試是獨立情境，後面會另列她通關的逐日帳本。</p>
+<h3>單日虧損限額和總回撤要分開算</h3>
+<p>假設另一個方案把單日虧損上限定為 $1,000，今天從 $50,700 起算，日損線就在 $49,700。同時總回撤線仍是 $48,700。淨值來到 $49,900，離總底線還有 $1,200，離今日停交易卻只差 $200。兩條線一起存在時，先看距離較短的那一條。</p>
+<aside class="takeaway"><strong>看到「鎖單」，先確認是哪一種</strong><p>Soft breach 表示暫時限制下單，依規則等到換日或滿指定時數。Hard breach 表示這個帳戶已失敗。日損線觸發哪一種、是否含浮損、以哪個時間點為基準，都要看該方案條款。</p></aside>
+<p>還有一個常見字眼是 Lock。以 Select 50K 為例，考核中的回撤線會繼續上移。進入模擬出金階段後，當日終餘額達 $52,100，或第一次申請出金，先發生的那一項會讓底線固定在 $50,100。此後領錢會降低餘額，底線卻不跟著降。</p>
+<div class="pf-links"><b>查閱原文</b><a href="https://help.tradeify.co/en/articles/10495897-rules-trailing-max-drawdowns" target="_blank" rel="noopener noreferrer">回撤與底線鎖定 ↗</a><a href="https://help.tradeify.co/en/articles/10468321-rules-daily-loss-limit" target="_blank" rel="noopener noreferrer">單日虧損 ↗</a><a href="https://blueguardian.com/faq/articles/18446026-zero-account-rules" target="_blank" rel="noopener noreferrer">盤中追蹤實例 ↗</a></div>
+        <a class="up" href="#intro">回指南首頁 ↑</a></section>
+<section id="exam" class="chapter" data-label="考核與一致性" data-group="從零開始">
+        <span class="eyebrow">從零開始　/　05</span><h2 class="h2">累計賺到 $3,000，還差多少？</h2>
+        <p>小安的考核有兩道數字門檻。淨利要達 $3,000，獲利最好的一天占累計淨利的比例也要在 40% 以內。這個比例叫<strong>一致性（Consistency）</strong>。它看獲利集中在哪一天，跟勝率、交易筆數或連續獲利天數是不同的事。</p>
+<table class="study compact"><caption>第二次考核紀錄 · 假設全程沒有觸線或其他違規</caption><thead><tr><th scope="col">交易日</th><th scope="col">當日淨利</th><th scope="col">累計淨利</th><th scope="col">最佳日占比</th></tr></thead><tbody><tr><th scope="row">第 1 天</th><td data-key="當日淨利">+$1,500</td><td data-key="累計淨利">$1,500</td><td data-key="最佳日占比">100%</td></tr>
+<tr><th scope="row">第 2 天</th><td data-key="當日淨利">+$900</td><td data-key="累計淨利">$2,400</td><td data-key="最佳日占比">62.5%</td></tr>
+<tr><th scope="row">第 3 天</th><td data-key="當日淨利">+$600</td><td data-key="累計淨利">$3,000</td><td data-key="最佳日占比">50%</td></tr>
+<tr><th scope="row">第 4 天</th><td data-key="當日淨利">+$750</td><td data-key="累計淨利">$3,750</td><td data-key="最佳日占比">40%</td></tr></tbody></table>
+<p>第三天收盤時，最佳日 $1,500 ÷ 累計 $3,000 ＝ 50%。小安已經達到淨利目標，一致性仍超標。用 $1,500 ÷ 0.4 反推，累計至少要有 $3,750。第四天再賺 $750，比例才剛好降到 40%。她可以等平台確認其餘條件。</p>
+<div class="lab" id="consistency" hidden>
+  <span class="eyebrow">試算 01 · 一致性</span>
+  <h3>換成你的每日淨損益</h3>
+  <label for="days">每天一個數字，虧損加負號</label>
+  <input type="text" id="days" autocomplete="off" spellcheck="false" maxlength="900" value="1500, 900, 600" aria-describedby="day-hint">
+  <small id="day-hint">以逗號或空格分隔，金額請勿加千分位。最多 90 天，每天最多兩位小數。</small>
+  <div class="presets"><button data-series="1500, 900, 600" type="button">第三天</button><button data-series="1500, 900, 600, 750" type="button">第四天達標</button><button data-series="1500, 900, 600, -300" type="button">遇到虧損日</button><button data-series="1500, 900, 600, 2400" type="button">刷新最佳日</button></div>
+  <label for="goal">獲利目標（美元）</label><input id="goal" type="number" inputmode="decimal" value="3000" min="0.01" max="9999999" step=".01"><label for="ratio">一致性上限</label>
+  <select id="ratio"><option value="20">20%</option><option value="25">25%</option><option value="30">30%</option><option value="35">35%</option><option value="40" selected>40%</option><option value="50">50%</option></select>
+  <div class="summary" aria-live="polite" aria-atomic="true" id="exam-result"></div>
+  <small>按「不超過」計算，只算淨利目標與比例，不檢查盤中違規、當日是否結算或其他審核條件。兩個試算都只在這一頁運算。</small>
+</div>
+<h3>為什麼再賺一大筆，反而還沒過？</h3>
+<p>如果第四天賺的是 $2,400，最佳日就從原先的 $1,500 被換成 $2,400。新的累計淨利雖達 $5,400，占比卻約 44.44%，要累計到 $6,000 才符合 40%。若第四天虧 $300，最佳日保持不變，分母降成 $2,700，差額會從 $750 擴大為 $1,050。</p>
+<aside class="takeaway"><strong>檢查自己的算法</strong><p>先把同一平台交易日內所有成交合併，扣完手續費，連虧損日也算進總和。再取最高單日淨利，除以這段期間的累計淨利。累計為零或負數時，百分比沒有判斷意義。差額是數學門檻，並非下一筆應冒的風險。</p></aside>
+<div class="pf-links"><b>查閱原文</b><a href="https://help.tradeify.co/en/articles/10468320-rules-consistency-rule" target="_blank" rel="noopener noreferrer">一致性公式 ↗</a><a href="https://help.tradeify.co/en/articles/12853921-select-evaluation-accounts" target="_blank" rel="noopener noreferrer">考核版本與最少天數 ↗</a></div>
+        <a class="up" href="#intro">回指南首頁 ↑</a></section>
+<section id="payout" class="chapter" data-label="第一次出金" data-group="從零開始">
+        <span class="eyebrow">從零開始　/　06</span><h2 class="h2">從帳面獲利算到實際收支</h2>
+        <p>小安的考核結束在 $53,750。驗證身分、通過審核並選擇 Flex 後，新的模擬出金帳戶從 <strong>$50,000</strong> 重新開始。她先確認新帳戶的口數上限和回撤線，再開始記第二本帳。以下假設每筆交易符合平台政策。</p>
+<h3>五個獲利日、可請款額、分潤，分三步算</h3>
+<ol class="learn">
+<li><strong>先數合格日。</strong>小安有五天分別淨賺 $300、$500、$400、$600、$1,000。標準 Flex 50K 每天至少要有 $150 才算一個合格日。五天都算，合計 $2,800。若有一天只賺 $90，那天的錢仍列入損益，天數卻少一個。</li>
+<li><strong>再看能請多少。</strong>餘額 $52,800 減起始 $50,000，帳上留存利潤為 $2,800。一半是 $1,400，低於本版本每次上限 $2,500，所以最多可申請 $1,400。</li>
+<li><strong>最後才分潤。</strong>假設整筆核准，交易者拿 90%，也就是 $1,260。帳戶扣掉申請總額 $1,400，餘額變 $51,400，離已鎖定的 $50,100 底線只剩 $1,300。</li>
+</ol>
+<div class="lab" id="withdrawal" hidden>
+  <span class="eyebrow">試算 02 · 小安的第一次請款</span>
+  <h3>少領一些，帳戶能多留多少空間？</h3>
+  <label for="request">本次申請總額 <output for="request" id="request-usd">$1,400</output></label>
+  <input id="request" type="range" min="500" max="1400" step="50" value="1400">
+  <small>練習區間 $500 到 $1,400，固定使用上例的 $52,800 餘額與 90% 分潤。</small>
+  <label for="paid">前面已付的報名、重置及其他費用（美元）</label>
+  <input id="paid" type="number" value="293" min="0" step="0.01" max="999999.99" inputmode="decimal">
+  <div class="summary" aria-live="polite" aria-atomic="true" id="pay-result"></div>
+  <small>假設這筆申請已核准，未另扣匯費、匯差、收款手續費和稅費。實際以收款紀錄為準。</small>
+</div>
+<aside class="takeaway"><strong>回到自己的錢包</strong><p>按上例，$1,260 分潤減掉第一次報名 $174 和一次重置 $119，暫計剩 $967，尚未扣金流及稅費。若兩次都沒考過，小安這次的現金收支就是負 $293。模擬帳戶剩下的 $51,400 不能加進這本帳。</p></aside>
+<h3>從送出申請到看見入帳</h3>
+<p>先把部位和掛單處理完，對照後台的本期起算日、可領金額及違規紀錄。確認付款資料與身分驗證完成，在官方後台選 Payout 或 Request Payout，核對金額及收款方式後才送出。截圖保留申請編號、時間及申請前餘額。依平台規定確認審核期間能否繼續交易和何時扣款。</p>
+<p>看到 Pending 代表處理中，Approved 代表核准。部分平台還要從站內額度轉到收款服務，再由收款服務轉到自己的銀行。等到真正入帳，才用銀行明細替換試算數字。如果你記的是台幣帳，信用卡請款和出金都用實際台幣金額，免得把匯差當成交易獲利。</p>
+<h3>下一輪從哪裡算？</h3>
+<p>Flex 下一筆要重新累積五個合格日，前一次款項須處理完，本輪淨利也得為正。假設上次扣款後剩 $51,400，新一輪先虧 $900，後來五天各賺 $160。雖然已有五天達標，這輪仍淨虧 $100。即使帳上高於 $50,000，仍不符合本輪正獲利的要求。</p>
+<div class="pf-links"><b>查閱原文</b><a href="https://help.tradeify.co/en/articles/12853966-select-flex-and-select-daily-payout-policies" target="_blank" rel="noopener noreferrer">Flex 與 Daily 請款辦法 ↗</a><a href="https://help.tradeify.co/en/articles/10495897-rules-trailing-max-drawdowns" target="_blank" rel="noopener noreferrer">請款後回撤 ↗</a><a href="https://faq.futureselite.com/en/articles/17585075-how-payouts-are-processed" target="_blank" rel="noopener noreferrer">站內額度與收款流程示例 ↗</a></div>
+        <a class="up" href="#intro">回指南首頁 ↑</a></section>
+<section id="platforms" class="chapter" data-label="三家比較與邀請碼" data-group="從零開始">
+        <span class="eyebrow">從零開始　/　07</span><h2 class="h2">先選模式，再對照三家的差異</h2>
+        <p>想挑符合自己習慣的方案，可以先從三件事開始。你需要考核還是直接進模擬出金階段？風控是用收盤或盤中高點？獲利大多集中在一天，還是分散在一週？下面可以直接跳到每家各規格的完整說明。</p>
+<nav class="bookmarks" aria-label="前往各家規格手冊"><a href="#manual-tradeify"><b>Tradeify <span aria-hidden="true">↓</span></b><small>Select · Growth · Lightning</small></a><a href="#manual-blue"><b>Blue Guardian <span aria-hidden="true">↓</span></b><small>Reserve · Elite · Zero · Direct</small></a><a href="#manual-elite"><b>FuturesElite <span aria-hidden="true">↓</span></b><small>Elite · Prime · Nitro · Instant</small></a></nav>
+<h3>先用相同的 50K 規格比較</h3><p>先對齊比較基準。以下三個方案都是單階期貨考核，起始 $50,000、目標 $3,000、日終追蹤回撤額 $2,000。表格前兩列看考核，後三列看通過後的第一次請款。比較採下方標示的新購版本，舊帳戶請先查購買日期。</p>
+<nav class="pf-index" aria-label="直接看各方案與邀請碼"><a href="#tradeify-futures">Tradeify <span>↓</span></a><a href="#blue-guardian">Blue Guardian <span>↓</span></a><a href="#futureselite">FuturesElite <span>↓</span></a></nav>
+<table class="study "><caption>50K 單階考核與第一次請款 · 美元</caption><thead><tr><th scope="col">條件</th><th scope="col">Tradeify Select → Flex</th><th scope="col">Blue Guardian Reserve</th><th scope="col">FuturesElite Elite</th></tr></thead><tbody><tr><th scope="row">考核一致性</th><td data-key="Tradeify Select → Flex">標準 40%，可選 30% 或 50%。</td><td data-key="Blue Guardian Reserve">標準 50%，可改 40%。</td><td data-key="FuturesElite Elite">40% 或 50%。</td></tr>
+<tr><th scope="row">考核單日限額</th><td data-key="Tradeify Select → Flex">無。</td><td data-key="Blue Guardian Reserve">無或 $1,200。</td><td data-key="FuturesElite Elite">無或 $1,200。</td></tr>
+<tr><th scope="row">合格獲利日</th><td data-key="Tradeify Select → Flex">5 天，每天至少 $150。</td><td data-key="Blue Guardian Reserve">5 天，每天至少 $150。</td><td data-key="FuturesElite Elite">6 天，日門檻 $150，示例用超過 $150。</td></tr>
+<tr><th scope="row">可申請總額</th><td data-key="Tradeify Select → Flex">帳上利潤一半，標準版最多 $2,500。</td><td data-key="Blue Guardian Reserve">帳上利潤一半，最多 $2,000，最低 $500。</td><td data-key="FuturesElite Elite">合格留存利潤一半，最多 $2,000，最低 $500。</td></tr>
+<tr><th scope="row">標準分潤</th><td data-key="Tradeify Select → Flex">交易者 90%。</td><td data-key="Blue Guardian Reserve">交易者 90%，另有處理費。</td><td data-key="FuturesElite Elite">交易者 90%，另有處理費。</td></tr></tbody></table>
+<aside class="takeaway"><strong>拿完全相同的一份日記去比較</strong><p>假設五天各淨賺 $300，帳上共 $1,500，沒有其他限制。Flex 和 Reserve 的天數都夠，按比例各可算出 $750 申請額。Elite 還缺第六天。相同的盈虧曲線，可能要等到不同日期才能請款。</p></aside>
+<aside class="pf-notice"><strong>合作說明</strong>　你可以自行決定是否使用邀請碼。使用我的代碼購買符合條件的 Tradeify 期貨考核，Tradeify 會支付我佣金，其他兩家也可能提供推薦報酬。請在對應官網選好方案，於結帳頁輸入代碼，核對是否套用、折扣能否併用及最後應付金額，再決定是否付款。</aside>
+<article class="pf-firm" id="tradeify-futures" aria-labelledby="tradeify-futures-title">
+<header><span>01　期貨考核 · Select 50K</span><h3 class="display" id="tradeify-futures-title">Tradeify Futures</h3></header>
+<h4>考核時選一致性，過關後選請款方式</h4>
+<p>標準 40% 考核費 $174，重置 $119，最快 3 個交易日。改成 30% 是 $145，至少 4 天。50% 加購版共 $216，最快 2 天，但 Flex 單次上限降到 $2,000。這些都是未套優惠的參考價。三種版本都要達標且不碰回撤線。</p>
+<p>考核部位上限為 4 口小型或 40 口微型。通過後先從 2 口小型或 20 口微型開始，依日終利潤達 $1,500、$2,000 分段升到 3、4 口小型的額度。上限表示能同時持有多少，實際每筆交易的風險還得看點值和距離。</p>
+<table class="study "><caption>通過後二選一 · 同一帳戶選定後無法更換</caption><thead><tr><th scope="col">比較</th><th scope="col">Flex</th><th scope="col">Daily</th></tr></thead><tbody><tr><th scope="row">申請頻率</th><td data-key="Flex">每輪 5 個合格獲利日。</td><td data-key="Daily">有資格時每天可申請。</td></tr>
+<tr><th scope="row">單日虧損限額</th><td data-key="Flex">無，仍受總回撤限制。</td><td data-key="Daily">$1,000。</td></tr>
+<tr><th scope="row">緩衝與上限</th><td data-key="Flex">無額外緩衝門檻，標準版按帳上利潤一半，最多 $2,500。</td><td data-key="Daily">保留 $52,100，最多申請本輪淨利的兩倍，並受單次 $1,250 上限限制。</td></tr></tbody></table>
+<p><strong>Daily 算例。</strong>假設上次扣款後有 $52,700，這輪又賺 $300，現在 $53,000。高出緩衝 $900、本輪獲利兩倍 $600、單次上限 $1,250，取最小值 $600。若本輪只賺 $100，兩倍只有 $200，就低於 Daily 的最低申請額 $250。Flex 的完整例子在<a href="#payout">第六章</a>。</p>
+<h4>換成 Growth 或 Lightning 會怎樣？</h4>
+<p>Growth 50K 考核沒有一致性，最快一天可過，單日虧損限額 $1,250。到了模擬出金階段另有 35% 一致性，至少五天每日淨賺超過 $150，首次申請還要餘額達 $53,000。Lightning 50K 免考核，第一次請款前仍要達到 $3,000 目標和 20% 一致性。</p>
+<p><strong>特別留意短單。</strong>模擬出金階段，持倉超過 10 秒的交易，筆數與獲利占比各自都要過半。即使 100 筆中有 80 筆超過 10 秒，若這 80 筆只貢獻 40% 獲利，仍會卡在獲利占比。考核與模擬出金帳戶也各有每週至少交易一次的活躍要求。</p>
+<div class="pf-links"><b>查閱原文</b><a href="https://help.tradeify.co/en/articles/14369021-tradeify-pricing-reference" target="_blank" rel="noopener noreferrer">費用 ↗</a><a href="https://help.tradeify.co/en/articles/12853921-select-evaluation-accounts" target="_blank" rel="noopener noreferrer">Select 版本 ↗</a><a href="https://help.tradeify.co/en/articles/12853966-select-flex-and-select-daily-payout-policies" target="_blank" rel="noopener noreferrer">請款與口數 ↗</a><a href="https://help.tradeify.co/en/articles/12268167-essential-trading-rules-overview" target="_blank" rel="noopener noreferrer">時限及交易限制 ↗</a><a href="https://help.tradeify.co/en/articles/11083796-growth-funded-account-payout-policy" target="_blank" rel="noopener noreferrer">Growth 出金 ↗</a><a href="https://help.tradeify.co/en/articles/10495932-lightning-funded-account-payout-policy" target="_blank" rel="noopener noreferrer">Lightning 出金 ↗</a><a href="https://tradeify.co/terms-of-use" target="_blank" rel="noopener noreferrer">條款 ↗</a></div>
+<a class="further" href="#manual-tradeify">查 Tradeify 全部模式與額度 →</a><div class="pf-referral" id="invite-tradeify">
           <div class="pf-code"><span>邀請碼 <code>Hameowgua</code></span><button class="pf-copy" type="button" aria-label="複製 Tradeify Futures 邀請碼" hidden>複製</button></div>
           <div class="pf-refer-row"><small>使用此碼購買適用方案，Tradeify 會付我佣金。</small><a href="https://tradeify.co/" target="_blank" rel="sponsored noopener noreferrer" aria-label="前往 Tradeify Futures 官網">前往官網 ↗</a></div>
           <span role="status" class="pf-feedback"></span>
         </div>
       </article>
-      <article class="pf-firm" id="tradeify-perps" aria-labelledby="tradeify-perps-title">
-        <header><span>永續合約 · Limitless</span><h3 class="display" id="tradeify-perps-title">Tradeify Perps</h3></header>
-        <h4>浮動獲利和浮動虧損怎麼算？</h4>
-        <p>這裡模擬交易加密貨幣、指數等標的的永續合約。Limitless 考核的 10% 獲利目標只計已平倉損益，5% 固定最大虧損則即時看淨值，包含未平倉損益。</p>
-        <p>以 $10,000 帳戶為例，獲利目標是 $1,000，虧損底線固定為 $9,500。通過後的模擬 Funded 階段，核准出金總額的 80% 分給交易者，另有 10% 記入不能直接提領的 Live Fund，其餘 10% 歸平台。</p>
-        <div class="pf-links"><a href="https://help.tradeifyperps.co/en/articles/18320034-the-limitless-plan-guide" target="_blank" rel="noopener noreferrer">考核與風控 ↗</a><a href="https://help.tradeifyperps.co/en/articles/18320690-payouts-and-rewards" target="_blank" rel="noopener noreferrer">分潤辦法 ↗</a><a href="https://www.tradeifyperps.co/terms" target="_blank" rel="noopener noreferrer">服務條款 ↗</a></div>
-        <div class="pf-referral">
-          <div class="pf-code"><span>邀請碼 <code>Hameowgua</code></span><button class="pf-copy" type="button" aria-label="複製 Tradeify Perps 邀請碼" hidden>複製</button></div>
-          <div class="pf-refer-row"><small>符合條件的購買可能讓我獲得佣金。</small><a href="https://www.tradeifyperps.co/" target="_blank" rel="sponsored noopener noreferrer" aria-label="前往 Tradeify Perps 官網">前往官網 ↗</a></div>
-          <span role="status" class="pf-feedback"></span>
-        </div>
-      </article>
-      <article class="pf-firm" id="blue-guardian" aria-labelledby="blue-guardian-title">
-        <header><span>期貨 · Reserve</span><h3 class="display" id="blue-guardian-title">Blue Guardian</h3></header>
-        <h4>連續五天賺錢才能申請嗎？</h4>
-        <p>先選 Futures，避免套用 CFD 的規則。Reserve 50K 是單階段期貨考核，獲利目標 $3,000，日終追蹤回撤 $2,000。結帳時要看清楚一致性比例和日損選項。</p>
-        <p>進入 Funded 後，首次申請至少要有 5 個各賺滿 $150 的交易日，日期可以不連續。每次最多申請總獲利的一半，50K 的單次上限為 $2,000。第二至第五次還要核對該週期的淨利門檻。</p>
-        <div class="pf-links"><a href="https://blueguardian.com/faq/articles/18426633-how-blue-guardian-works" target="_blank" rel="noopener noreferrer">期貨與 CFD 分類 ↗</a><a href="https://blueguardian.com/faq/articles/18426756-reserve-account-rules" target="_blank" rel="noopener noreferrer">Reserve 規則 ↗</a></div>
-        <div class="pf-referral">
+<article class="pf-firm" id="blue-guardian" aria-labelledby="blue-guardian-title">
+<header><span>02　期貨考核 · Reserve 50K</span><h3 class="display" id="blue-guardian-title">Blue Guardian Futures</h3></header>
+<h4>先認清 Reserve 和 Instant Reserve</h4>
+<p>官網有 Futures 和 CFD 兩個類別。這裡看期貨的 Reserve，需完成一階段考核。Instant Reserve 是另一種免考方案，不能套用下面五天的規則。一般 Reserve 一次付費，沒有月費或啟用費。若考核失敗，重置費按原本折後實付價的 90% 算。假設付了 $100，重置費就是 $90。</p>
+<p>標準考核一致性 50%，官方對這個版本另給 1 個百分點的容差。以總利潤 $3,000 算，最佳日可到 $1,530。若結帳改選 40%，就不能把標準版的容差直接套過去。另可選 $1,200 日損限制，觸及後鎖到紐約 17:00 換日。若碰的是總回撤線，就屬於考核失敗。</p>
+<p>考核上限 4 口小型或 40 口微型。通過後從 2 口小型或 20 口微型起，日終利潤達 $1,500、$2,000 可分階升到 3、4 口小型，回落時可能降級。日終餘額達 $52,100 或核准出金後，底線鎖在 $50,100。</p>
+<h4>五天可以不連續，但要跨過最低申請額</h4>
+<p>通過後沒有考核的一致性限制。若五天各賺 $150，其餘日都沒損益，總利潤 $750，一半只有 $375，仍低於 $500。若五個合格日合計 $3,200，最多可申請 $1,600，核准後 90% 分潤為 $1,440，另有 3% 處理費。超過 $1,000 的申請要先設好 Rise 收款。</p>
+<p><strong>第二至第五筆要多看一欄。</strong>每次核准後重算五個合格日，這一輪還要淨增至少 $750。假設五天各賺 $200，另有一天虧 $300，本輪只有 $700，天數達標卻還差 $50。首次申請前記得完成身分驗證。</p>
+<div class="pf-links"><b>查閱原文</b><a href="https://blueguardian.com/faq/articles/18426756-reserve-account-rules" target="_blank" rel="noopener noreferrer">Reserve 條件 ↗</a><a href="https://blueguardian.com/faq/articles/18426605-how-payouts-work" target="_blank" rel="noopener noreferrer">請款與金流 ↗</a><a href="https://blueguardian.com/faq/articles/18426742-futures-contract-limits-and-funded-scaling" target="_blank" rel="noopener noreferrer">部位分級 ↗</a><a href="https://blueguardian.com/faq/articles/18426598-kyc-verification-what-you-need-and-when" target="_blank" rel="noopener noreferrer">身分驗證 ↗</a><a href="https://blueguardian.com/faq/articles/18426719-prohibited-trading-strategies" target="_blank" rel="noopener noreferrer">禁止策略 ↗</a><a href="https://blueguardian.com/faq/articles/18426633-how-blue-guardian-works" target="_blank" rel="noopener noreferrer">其他方案 ↗</a></div>
+<a class="further" href="#manual-blue">查 Blue Guardian 全部模式與額度 →</a><div class="pf-referral" id="invite-blue">
           <div class="pf-code"><span>邀請碼 <code>Hameowgua</code></span><button class="pf-copy" type="button" aria-label="複製 Blue Guardian 邀請碼" hidden>複製</button></div>
-          <div class="pf-refer-row"><small>符合條件的購買可能讓我獲得佣金。</small><a href="https://blueguardian.com/?market=futures" target="_blank" rel="sponsored noopener noreferrer" aria-label="前往 Blue Guardian 官網">前往官網 ↗</a></div>
+          <div class="pf-refer-row"><small>符合條件的購買可能讓我獲得佣金。Instant Reserve 不適用折扣碼。</small><a href="https://blueguardian.com/?market=futures" target="_blank" rel="sponsored noopener noreferrer" aria-label="前往 Blue Guardian 官網">前往官網 ↗</a></div>
           <span role="status" class="pf-feedback"></span>
         </div>
       </article>
-      <article class="pf-firm" id="futureselite" aria-labelledby="futureselite-title">
-        <header><span>期貨 · Elite</span><h3 class="display" id="futureselite-title">FuturesElite</h3></header>
-        <h4>獲利天數達標，為什麼還不能出金？</h4>
-        <p>Elite 50K 的考核目標為 $3,000，日終追蹤回撤 $2,000。一致性可以選 40% 或 50%。到了 Funded 階段，要分別檢查合格天數和可申請金額。</p>
-        <p>假設一個週期裡有 6 天各賺 $160，已超過每天 $150 的門檻。若帳上只剩這 $960 的獲利，可申請的一半是 $480，仍低於最低申請額 $500。申請前也要完成身分驗證。</p>
-        <div class="pf-links"><a href="https://faq.futureselite.com/en/articles/17584185-elite-rules-at-a-glance" target="_blank" rel="noopener noreferrer">方案數字 ↗</a><a href="https://faq.futureselite.com/en/articles/17584256-elite-checkout-options" target="_blank" rel="noopener noreferrer">考核選項 ↗</a><a href="https://faq.futureselite.com/en/articles/17584271-elite-payouts" target="_blank" rel="noopener noreferrer">出金條件 ↗</a></div>
-        <div class="pf-referral">
+<article class="pf-firm" id="futureselite" aria-labelledby="futureselite-title">
+<header><span>03　期貨考核 · Elite 50K</span><h3 class="display" id="futureselite-title">FuturesElite</h3></header>
+<h4>結帳的日損選項會帶到下一階段</h4>
+<p>請先看交易經驗及年齡資格。Elite 是一次付費的單階考核，通過免開通費。考核重置 $89。選 40% 一致性，最快 3 個獲利日，選 50% 最快 2 天。預設無每日虧損限額，若加選 $1,200 日損，考核和通過後都適用。用前一日收盤餘額及淨值較高者起算，碰到後鎖 24 小時。</p>
+<p>最大虧損線以最高日終已平倉餘額減 $2,000 計算，最高鎖在 $50,100。官方列明日終餘額等於或低於底線就失敗。考核最多 4 口，通過後從 2 口開始，帳上利潤達 $2,500 可到 3 口，達 $3,499 可到 4 口。不同商品同時持有也要合併計算。</p>
+<h4>同樣六個獲利日，結果差多少？</h4>
+<p>以 2026 年 6 月 25 日新制後購買的帳戶為例。完成身分驗證、當期至少六個合格獲利日且週期淨利至少 $1，還要看帳上有多少合格利潤。舊制按當期利潤計算。日門檻 $150，以下例子都高於門檻，並假設沒有被剔除的獲利。</p>
+<table class="study "><caption>第一次申請 · 最低 $500，單次最多 $2,000</caption><thead><tr><th scope="col">六天紀錄</th><th scope="col">一半利潤</th><th scope="col">能否申請</th></tr></thead><tbody><tr><th scope="row">每天 $160</th><td data-key="一半利潤">$960 ÷ 2 ＝ $480</td><td data-key="能否申請">低於最低額，還缺 $40 合格利潤。</td></tr>
+<tr><th scope="row">每天 $200</th><td data-key="一半利潤">$1,200 ÷ 2 ＝ $600</td><td data-key="能否申請">可申請 $600。若核准，餘額回到 $50,600。</td></tr></tbody></table>
+<p>第二種情況按 90% 標準分潤算是 $540，若整筆再扣 3% 處理費，約為 $523.80，尚未計入匯差等成本。通過審核後先看 Credits 和付款通知，部分款項可能退回原付款方式。</p>
+<p><strong>為什麼有交易獲利，系統卻不認列？</strong>持倉不超過 10 秒，或每口淨利不超過 $20（微型 $2），都可能歸為極短線。考核中這類獲利若超過目標一半，會進人工審核。通過後這類獲利會從可申請金額排除。重大消息的限制時段也可能剔除獲利，虧損仍照算。</p>
+<div class="pf-links"><b>查閱原文</b><a href="https://faq.futureselite.com/en/articles/17584185-elite-rules-at-a-glance" target="_blank" rel="noopener noreferrer">Elite 數字 ↗</a><a href="https://faq.futureselite.com/en/articles/17584256-elite-checkout-options" target="_blank" rel="noopener noreferrer">選項 ↗</a><a href="https://faq.futureselite.com/en/articles/17584216-elite-drawdown-daily-loss-limit-and-contracts" target="_blank" rel="noopener noreferrer">虧損線及口數 ↗</a><a href="https://faq.futureselite.com/en/articles/17585246-reset-prices" target="_blank" rel="noopener noreferrer">重置費 ↗</a><a href="https://faq.futureselite.com/en/articles/17584271-elite-payouts" target="_blank" rel="noopener noreferrer">請款條件 ↗</a><a href="https://faq.futureselite.com/en/articles/17585075-how-payouts-are-processed" target="_blank" rel="noopener noreferrer">金流 ↗</a><a href="https://faq.futureselite.com/en/articles/17584702-scalping-rules" target="_blank" rel="noopener noreferrer">短線規定 ↗</a><a href="https://faq.futureselite.com/en/articles/17584717-news-trading" target="_blank" rel="noopener noreferrer">消息時段 ↗</a><a href="https://futureselite.com/terms-and-conditions" target="_blank" rel="noopener noreferrer">服務條款 ↗</a></div>
+<a class="further" href="#manual-elite">查 FuturesElite 全部模式與額度 →</a><div class="pf-referral" id="invite-elite">
           <div class="pf-code"><span>邀請碼 <code>Hameowgua</code></span><button class="pf-copy" type="button" aria-label="複製 FuturesElite 邀請碼" hidden>複製</button></div>
           <div class="pf-refer-row"><small>符合條件的購買可能讓我獲得佣金。</small><a href="https://futureselite.com/" target="_blank" rel="sponsored noopener noreferrer" aria-label="前往 FuturesElite 官網">前往官網 ↗</a></div>
           <span role="status" class="pf-feedback"></span>
         </div>
       </article>
-    </div>
-    <p class="pf-footnote">使用方式　先複製邀請碼，再前往對應官網。選定方案後，在結帳頁輸入邀請碼，確認系統已套用且最終金額符合預期，再決定是否付款。</p>
-  </div>
-</section>
-<section class="alt" id="pf-questions">
-  <div class="wrap">
-    <div class="section-head center">
-      <span class="eyebrow">報名前的問題</span>
-      <h2 class="h2">先把這幾件事確認清楚</h2>
-    </div>
-    <div class="faq">
-      <details open>
-        <summary>有教對沖，代表平台允許不同帳戶做反向單嗎？</summary>
-        <p>課程討論的概念不能取代平台規則。這四個平台都限制反向持倉，範圍可能涵蓋同一帳戶、不同帳戶、關聯商品，甚至其他公司。例如 Tradeify Perps 把同時做多 BTC、做空 ETH 視為同商品群對沖，FuturesElite 也明文禁止跨公司對沖。違規可能導致帳戶關閉或拒絕出金。</p>
-        <p class="pf-policy">各平台的對沖規定　<a href="https://help.tradeify.co/en/articles/10495868-rules-hedging-correlated-products" target="_blank" rel="noopener noreferrer">Tradeify Futures</a>　<a href="https://help.tradeifyperps.co/en/articles/18320112-hedging-and-product-groups" target="_blank" rel="noopener noreferrer">Tradeify Perps</a>　<a href="https://blueguardian.com/faq/articles/18426719-prohibited-trading-strategies" target="_blank" rel="noopener noreferrer">Blue Guardian</a>　<a href="https://faq.futureselite.com/en/articles/17584655-hedging-policy" target="_blank" rel="noopener noreferrer">FuturesElite</a></p>
-      </details>
-      <details>
-        <summary>Futures 跟 Perps 差在哪裡？</summary>
-        <p>一般交易所期貨（Futures）有到期日，交易前要核對合約月份和平台的平倉時限。永續合約（Perps）沒有固定到期日，持有部位仍有成本。例如 Tradeify Perps 按成交收手續費，另按小時計算持倉費用。<a href="https://www.cmegroup.com/education/courses/introduction-to-futures/understanding-futures-expiration-contract-roll" target="_blank" rel="noopener noreferrer">CME 期貨到期說明</a>　<a href="https://help.tradeifyperps.co/en/articles/18320341-commissions-and-swap" target="_blank" rel="noopener noreferrer">Perps 費用說明</a></p>
-      </details>
-      <details>
-        <summary>日損、固定回撤和追蹤回撤有什麼差別？</summary>
-        <p>日損限制管的是單一交易日，觸及後的處置依方案而異。固定回撤的虧損底線保持不動。追蹤回撤的底線會跟著帳戶高點上移，有的平台看日終餘額，有的盤中就更新。還要查底線何時停止上移、未平倉虧損算不算，以及出金後底線怎麼變。<a href="#example">回到回撤圖解</a></p>
-      </details>
-      <details>
-        <summary>在台灣參加，要先查哪些限制？</summary>
-        <p>先查年齡、居住地限制、證件與收款方式，並確認帳戶姓名和證件一致。例如台灣居民使用 <a href="https://help.tradeify.co/en/articles/11384149-kyc-and-aml-policy" target="_blank" rel="noopener noreferrer">Tradeify Futures</a> 或 <a href="https://help.tradeifyperps.co/en/articles/18320746-restricted-countries-and-verification-by-country" target="_blank" rel="noopener noreferrer">Tradeify Perps</a>，取得 Funded 帳戶前就要完成身分驗證（KYC）。請透過官方流程提交文件。</p>
-      </details>
-      <details>
-        <summary>平常的交易方式可以直接沿用嗎？</summary>
-        <p>先核對商品、最大口數、每日平倉時間、假日提早收盤、重大消息前後能否交易，以及隔夜持倉、自動程式和複製交易限制。美東時間會受夏令時間影響。建議先拿過去一週的交易紀錄逐筆比對，再評估是否適合。</p>
-      </details>
-      <details>
-        <summary>通過考核，就能把獲利全部領出嗎？</summary>
-        <p>考核的模擬獲利通常用來判定資格。進入 Funded 後，仍要按合約累積合格獲利、符合風控規則並通過出金審核。平台可能只允許申請部分利潤，之後還要按比例分潤。保留付款收據和購買當天的規則，確認出金後帳戶還剩多少回撤空間。</p>
-      </details>
-    </div>
-    <div class="pf-end">
-      <p><strong>風險提醒</strong>　考核費、重置費等是真實支出，可能全部損失。模擬績效不等於實際收入，平台的審核、條款變更與履約能力也會影響出金。請先設定可承擔的總支出，別用生活費反覆購買考核。</p>
-      <p>延伸閱讀　<a href="https://www.fsma.be/en/warnings/fsma-warns-consumers-against-shadow-investment-game" target="_blank" rel="noopener noreferrer">比利時金融監管機構 FSMA 的風險提醒 ↗</a>　<a href="https://homedadpro.com/what-is-prop-firm/" target="_blank" rel="noopener noreferrer">全職奶爸的 Prop Firm 入門文章 ↗</a></p>
-      <a class="btn btn-frog" href="courses.html#preview">免費試看課程 →</a>
-    </div>
-  </div>
-</section>
-</main>
+        <a class="up" href="#intro">回指南首頁 ↑</a></section>
+<section id="check" class="chapter" data-label="報名前自測" data-group="從零開始">
+        <span class="eyebrow">從零開始　/　08</span><h2 class="h2">把平常的交易紀錄放進規則裡</h2>
+        <p>拿最近十個模擬交易日的紀錄，先遮住最後一行總獲利。把每一筆的商品、口數、成交時間、當日最低淨值、當日最高淨值、收盤餘額和手續費寫在一起。只留日終數字，會漏掉盤中早就碰線的情況。</p>
+<ol class="learn">
+<li><strong>重建交易日。</strong>先把時間換成平台時區，從第一天開始往後排。圈出假期、新聞時段、持倉超時或超出當日口數的交易。若過去常跨休市持倉，強制平倉後的損益要重算。</li>
+<li><strong>逐日移動底線。</strong>開盤前寫下今天的總回撤線、單日虧損線及口數。盤中按觸線規則檢查淨值，日終才更新日終追蹤線。遇到會讓帳戶失敗的那筆交易就停止計算該次考核，不能把後面的反彈拿來抵銷。</li>
+<li><strong>檢查成績能否認列。</strong>單列不合格的短單或消息時段獲利，按平台辦法處理。重算最佳日占比、合格天數、當期淨利和可請款額，別只數綠色的日子。</li>
+<li><strong>再做一次扣款後測試。</strong>把擬申請總額從餘額扣掉，套用出金後的底線及口數，看看過去最大的一次回落會不會使新餘額碰線。</li>
+</ol>
+<h3>三道自測題</h3><div class="faq">
+<details><summary>第一題　最高收盤 $51,100，今天收在 $50,400。日終回撤 $2,000，明天的線在哪？</summary><p>若底線尚未鎖定，最高收盤仍是 $51,100，底線為 $49,100。明天開局只剩 $1,300 空間。今天收低不會把底線搬回 $48,400。</p></details>
+<details><summary>第二題　最佳日賺 $1,200，總淨利 $2,800，40% 一致性過了嗎？</summary><p>還差 $200。$1,200 ÷ $2,800 約為 42.86%。若最佳日不變，總淨利到 $3,000 才剛好符合 40%。</p></details>
+<details><summary>第三題　餘額 $52,800，申請 $1,000，分潤 90%。餘額會剩多少？</summary><p>按第六章 Flex 案例，帳戶扣的是整筆 $1,000，剩 $51,800。交易者分到 $900，另計可能的金流費用。若底線鎖在 $50,100，剩餘空間就是 $1,700。</p></details>
+</div>
+<aside class="takeaway"><strong>何時先留在免費模擬？</strong><p>如果你還算不出每口損益、常在收盤後才有空處理部位，或要靠下一筆出金才能支付下一次考試費，先別增加支出。把同一套規則完整走一遍，包含失敗後停止、通過後重新起算和出金後餘額下降，再評估是否合適。</p></aside>
+        <a class="up" href="#intro">回指南首頁 ↑</a></section>
+<section id="pf-questions" class="chapter" data-label="常見問題與查詞" data-group="從零開始">
+        <span class="eyebrow">從零開始　/　09</span><h2 class="h2">看懂後台的英文與常見狀況</h2>
+        <table class="study "><caption>常用英文對照</caption><thead><tr><th scope="col">後台字樣</th><th scope="col">意思與判讀方法</th></tr></thead><tbody><tr><th scope="row">Profit Target</th><td data-key="意思與判讀方法">獲利目標。先看是考試達標用，還是每一輪請款都得重算。</td></tr>
+<tr><th scope="row">Drawdown / MLL</th><td data-key="意思與判讀方法">回撤額或最大虧損限制。確認畫面數字表示距離、允許虧損的金額，還是不能碰的餘額。</td></tr>
+<tr><th scope="row">DLL / Daily Loss Limit</th><td data-key="意思與判讀方法">單日虧損上限。確認從什麼金額起算，何時解鎖。</td></tr>
+<tr><th scope="row">EOD / Intraday</th><td data-key="意思與判讀方法">日終或盤中。底線如何更新、何時檢查是否違規，是兩個問題。</td></tr>
+<tr><th scope="row">Scaling</th><td data-key="意思與判讀方法">部位上限分級。帳戶利潤、日終餘額或出金後餘額可能影響下一個交易日可用口數。</td></tr>
+<tr><th scope="row">Trading Day / Winning Day</th><td data-key="意思與判讀方法">有交易的日子和合格獲利日分開計算。同一天多做十筆通常也只多算一天。</td></tr>
+<tr><th scope="row">Buffer / Cap</th><td data-key="意思與判讀方法">前者是必須留下的緩衝，後者是申請上限。兩者都可能縮小可請款額。</td></tr>
+<tr><th scope="row">Profit Split / Payout Cycle</th><td data-key="意思與判讀方法">前者是核准額如何分，後者是從哪一天重新計算損益與天數。</td></tr>
+<tr><th scope="row">Reset / Reactivation</th><td data-key="意思與判讀方法">前者通常是重新開始考核，後者可能是付費重啟已通過的帳號。費用、次數和期限各自獨立。</td></tr></tbody></table>
+<div class="faq">
+<details><summary>有對沖課程，代表能用兩個 PF 帳戶做反向單嗎？</summary><p>教學概念與交易授權要分開。Tradeify 將多 MES、空 NQ 視為同一股指群的反向交易，分成不同帳戶也受限制。Blue Guardian 限制同商品或高度相關商品反向持倉。FuturesElite 的禁令還涵蓋跨公司對沖。違規可能導致帳戶關閉或拒付。</p></details>
+<details><summary>我可以複製自己的交易、用程式或跟別人下相同的單嗎？</summary><p>先區分自己的帳戶同步、第三人訊號、全自動決策和只幫忙管理停損的工具。允許其中一種，不代表另外三種也允許。複製器若延遲成交，還可能使其中一戶超過口數或遺留反向單。核對每個帳戶的階段、本人名義和授權範圍。</p></details>
+<details><summary>重大數據發布時，原本的掛單也要處理嗎？</summary><p>先看限制涵蓋進場、出場、觸發掛單，還是連持倉都有限制。對照平台採用的新聞日曆和禁單窗口，檢查停損、停利和未成交委託。考試允許的時間，到了模擬出金階段可能受限。</p></details>
+<details><summary>帳戶寫 Live，就一定有交易所實單嗎？</summary><p>要看合約如何描述成交環境。例如 FuturesElite 的 Express Live 仍是模擬，後面的 Real Live 才是另一個階段。能請領真實報酬和訂單進入真實市場是兩回事。</p></details>
+<details><summary>怎麼降低遇到冒名網站或收款爭議的風險？</summary><p>核對網域、簽約公司、付款對象、退款與申訴流程。若有人私訊要求交出密碼、驗證碼，或要你匯款到個人帳戶才能解鎖出金，先停止操作，從自行確認的官網聯絡客服。邀請碼和他人的出金證書都不能保證你能收款。</p></details>
+<details><summary>帳上數字和試算不一樣，該從哪裡找？</summary><p>按購買日、方案全名、加購選項、交易時區、上次核准日、是否已扣佣金及不合格獲利依序核對。若還有差異，向平台索取適用條款、計算期間、被排除的交易編號及覆核期限。公開求助前先遮住證件、帳號、交易編號和 QR Code。</p></details>
+</div>
+<div class="pf-links"><b>查閱原文</b><a href="https://help.tradeify.co/en/articles/10495868-rules-hedging-correlated-products" target="_blank" rel="noopener noreferrer">Tradeify 商品群 ↗</a><a href="https://blueguardian.com/faq/articles/18426719-prohibited-trading-strategies" target="_blank" rel="noopener noreferrer">Blue Guardian 禁止策略 ↗</a><a href="https://faq.futureselite.com/en/articles/17584655-hedging-policy" target="_blank" rel="noopener noreferrer">FuturesElite 對沖規定 ↗</a><a href="https://faq.futureselite.com/en/articles/19008573-moving-to-live-express-live-then-real-live-on-plus500" target="_blank" rel="noopener noreferrer">模擬與實盤階段 ↗</a></div>
+<div class="pf-end"><p><strong>風險提醒</strong>　考核、重置及其他費用都可能全部損失。以下各家手冊依核對日公開規則整理，促銷價格、可用的收款地區及個別舊合約可能不同。請以實際簽署的版本及當日公告為準。</p>
+<p>入門延伸閱讀　<a href="https://homedadpro.com/what-is-prop-firm/" target="_blank" rel="noopener noreferrer">全職奶爸的 Prop Firm 入門文章 ↗</a>　<a href="courses.html#preview">哈喵呱免費試看 →</a></p></div>
+        <a class="up" href="#intro">回指南首頁 ↑</a></section>
+<div id="manual-tradeify" class="manual-head">
+        <span class="eyebrow">平台手冊　/　01</span><h2 class="display">Tradeify Futures</h2>
+        <p>下列金額以美元計，K 代表千。先選購買的模式，再對照帳戶大小與使用階段。</p>
+        <nav aria-label="Tradeify 章節"><a href="#tradeify-spec-tf-choose">怎麼選</a><a href="#tradeify-spec-tf-risk">損益計算</a><a href="#tradeify-spec-tf-select">Select 考核</a><a href="#tradeify-spec-tf-select-payout">Flex 與 Daily</a><a href="#tradeify-spec-tf-select-large">Select 300K</a><a href="#tradeify-spec-tf-growth">Growth</a><a href="#tradeify-spec-tf-lightning">Lightning</a><a href="#tradeify-spec-tf-challenge">限量四輪制</a><a href="#tradeify-spec-tf-miami">限量 Miami</a><a href="#tradeify-spec-tf-level-up">限量闖關</a><a href="#tradeify-spec-tf-operations">開通與交易</a><a href="#tradeify-spec-tf-session">時段與禁令</a><a href="#tradeify-spec-tf-withdraw">送審與重設</a><a href="#tradeify-spec-tf-elite">Elite 實盤</a><a href="#tradeify-spec-tf-legacy">舊帳戶核對</a></nav><a class="invite" href="#invite-tradeify">複製 Tradeify 邀請碼 ↑</a></div><section id="tradeify-spec-tf-choose" class="chapter" data-label="怎麼選" data-group="Tradeify">
+        <span class="eyebrow">Tradeify　/　01</span><h2 class="h2">先看自己要過哪一道關</h2>
+        <p>同樣選 50K，標示的是模擬起始餘額 50,000 美元。真正決定帳戶能承受多少虧損的，是目前淨值與回撤底線的差距。付費取得的是使用資格，考核帳上賺到的數字不能直接提領。通過後要在新的模擬資助帳戶（Sim Funded）重新累積符合分潤條件的獲利。</p>
+<table class="study"><caption>七種常見路徑，依照交易習慣看限制</caption>
+<thead><tr><th scope="col">路徑</th><th scope="col">第一道關</th><th scope="col">出金前還要看</th></tr></thead>
+<tbody>
+<tr><th scope="row">Select Flex</th><td data-key="第一道關">通過一致性考核</td><td data-key="出金前還要看">累積 5 個達標日，另算可申請的利潤比例</td></tr>
+<tr><th scope="row">Select Daily</th><td data-key="第一道關">與 Flex 共用考核</td><td data-key="出金前還要看">每天檢查保留金與本輪獲利</td></tr>
+<tr><th scope="row">Growth</th><td data-key="第一道關">考核有日損，最快 1 天</td><td data-key="出金前還要看">35% 一致性、餘額及獲利日</td></tr>
+<tr><th scope="row">Lightning</th><td data-key="第一道關">直接取得模擬資助資格</td><td data-key="出金前還要看">每輪都要重賺目標，首輪一致性 20%</td></tr>
+<tr><th scope="row">Level Up</th><td data-key="第一道關">限量闖關，視供應而定</td><td data-key="出金前還要看">通過指定關卡後審核獎勵</td></tr>
+<tr><th scope="row">Miami</th><td data-key="第一道關">限量微型口數考核，固定底線</td><td data-key="出金前還要看">部分分潤累計到實盤基金</td></tr>
+<tr><th scope="row">Lightning Challenge</th><td data-key="第一道關">限量免考核</td><td data-key="出金前還要看">每輪 6 個合格日，最多 4 輪</td></tr>
+</tbody></table>
+<p>假設大部分利潤來自少數幾天，先用自己的逐日淨損益試算。Growth 可能很快過考核，進入資助階段卻卡在 35%。選 Daily 前，也要看看在提領之後，自己還有沒有足夠餘額承受平常的波動。</p>
+<p>以下金額均為美元，K 代表千。文中列新購規則及未折扣牌價，實付依結帳畫面。每筆「申請上限」都在分潤之前，一般 Select、Growth 與 Lightning 模擬資助通過審核後交易者分得 90%，另計收款費用及可能的稅負。案例僅用來解釋規則。</p>
+<div class="pf-links"><a href="https://help.tradeify.co/en/articles/10468265-which-plan-is-right-for-you" target="_blank" rel="noopener noreferrer">三種方案比較 ↗</a> <a href="https://help.tradeify.co/en/articles/14369021-tradeify-pricing-reference" target="_blank" rel="noopener noreferrer">價目與費用 ↗</a> <a href="https://help.tradeify.co/en/articles/17612402-level-up-v2-faq" target="_blank" rel="noopener noreferrer">Level Up V2 ↗</a></div>
+        <a class="up" href="#intro">回指南首頁 ↑</a></section>
+<section id="tradeify-spec-tf-risk" class="chapter" data-label="損益計算" data-group="Tradeify">
+        <span class="eyebrow">Tradeify　/　02</span><h2 class="h2">每次下單前，先算離兩條線還有多遠</h2>
+        <h3>日終更新的線，盤中也會碰到</h3>
+<p>一般考核和模擬資助帳戶採日終追蹤回撤（EOD）。初始底線是起始餘額減回撤額，往後以歷來最高日終餘額減回撤額。若收盤較低，底線留在原位。平台持續檢查含未實現損益的淨值，盤中觸線就失敗，即使之後反彈也無法挽回。</p>
+<table class="study"><caption>50K 考核，回撤額 2,000。以下數字已計費用</caption>
+<thead><tr><th scope="col">時點</th><th scope="col">淨值</th><th scope="col">生效底線</th><th scope="col">剩餘距離</th></tr></thead>
+<tbody>
+<tr><th scope="row">開始</th><td data-key="淨值">50,000</td><td data-key="生效底線">48,000</td><td data-key="剩餘距離">2,000</td></tr>
+<tr><th scope="row">第一天盤中</th><td data-key="淨值">51,400</td><td data-key="生效底線">48,000</td><td data-key="剩餘距離">3,400</td></tr>
+<tr><th scope="row">首日結算後</th><td data-key="淨值">50,900</td><td data-key="生效底線">48,900</td><td data-key="剩餘距離">2,000</td></tr>
+<tr><th scope="row">隔日浮虧</th><td data-key="淨值">49,400</td><td data-key="生效底線">48,900</td><td data-key="剩餘距離">500</td></tr>
+<tr><th scope="row">隔日回升並結算</th><td data-key="淨值">50,300</td><td data-key="生效底線">48,900</td><td data-key="剩餘距離">1,400</td></tr>
+</tbody></table>
+<p>考核期間底線持續追蹤。一般模擬資助帳戶在最高日終餘額達「本金＋回撤額＋100」時，底線固定在本金加 100。若提早申請出金，也會觸發鎖線。先按鎖線後的底線推算可承受空間，避免把申請額留在可交易資金裡繼續計算。</p>
+<h3>日損限額與帳戶失敗的差別</h3>
+<p>單日虧損限額（DLL）在每個新交易時段重新計算。達到限額會暫停到下一時段。若同時碰到回撤底線，帳戶仍會失敗。假設 Growth 50K 今天開盤離底線只剩 900，即使日損限額有 1,250，今天虧 900 就已觸線。</p>
+<h3>一致性看的是哪一段獲利</h3>
+<p>在累計淨利為正時，用同一考核或出金週期中獲利最高的一天，除以該段累計淨利。虧損日會拉低分母。超出允許比例時，需要增加其餘獲利才能達標。若再創單日獲利新高，分子也要重算。</p>
+<aside class="takeaway"><strong>試算一個 40% 的考核</strong><p>三天分別賺 1,500、900、600，淨利達 3,000，但最大日占 50%。要把占比降到 40%，累計淨利至少要有 1,500 ÷ 0.4 ＝ 3,750。若第四天虧 250，還差 1,000。這個差額用來判斷是否達標，並不要求在下一天補足。</p></aside>
+<div class="pf-links"><a href="https://help.tradeify.co/en/articles/10495897-rules-trailing-max-drawdowns" target="_blank" rel="noopener noreferrer">追蹤回撤 ↗</a> <a href="https://help.tradeify.co/en/articles/10468321-rules-daily-loss-limit" target="_blank" rel="noopener noreferrer">單日虧損 ↗</a> <a href="https://help.tradeify.co/en/articles/12853921-select-evaluation-accounts" target="_blank" rel="noopener noreferrer">Select 考核 ↗</a></div>
+        <a class="up" href="#intro">回指南首頁 ↑</a></section>
+<section id="tradeify-spec-tf-select" class="chapter" data-label="Select 考核" data-group="Tradeify">
+        <span class="eyebrow">Tradeify　/　03</span><h2 class="h2">Select 的四種一般尺寸與三種一致性</h2>
+        <p>標準 40% 至少需要 3 個獲利日。若結帳時選 30%，至少 4 個獲利日。選 50% 版本最快 2 個獲利日，部分 Flex 出金額度會降低。這四種一般尺寸在考核時均無 DLL，考核不用等獲利累積就可用足表列口數。300K 另有日損及購買限制。</p>
+<table class="study"><caption>Select 一般考核，口數為小型或微型的總額度</caption>
+<thead><tr><th scope="col">規模</th><th scope="col">淨利目標</th><th scope="col">回撤額</th><th scope="col">初始底線</th><th scope="col">口數</th></tr></thead>
+<tbody>
+<tr><th scope="row">25K</th><td data-key="淨利目標">1,500</td><td data-key="回撤額">1,000</td><td data-key="初始底線">24,000</td><td data-key="口數">1 或 10</td></tr>
+<tr><th scope="row">50K</th><td data-key="淨利目標">3,000</td><td data-key="回撤額">2,000</td><td data-key="初始底線">48,000</td><td data-key="口數">4 或 40</td></tr>
+<tr><th scope="row">100K</th><td data-key="淨利目標">6,000</td><td data-key="回撤額">3,000</td><td data-key="初始底線">97,000</td><td data-key="口數">8 或 80</td></tr>
+<tr><th scope="row">150K</th><td data-key="淨利目標">9,000</td><td data-key="回撤額">4,500</td><td data-key="初始底線">145,500</td><td data-key="口數">12 或 120</td></tr>
+</tbody></table>
+<table class="study"><caption>每格依序為首次購買、一次重考費用</caption>
+<thead><tr><th scope="col">規模</th><th scope="col">30% 版</th><th scope="col">40% 版</th><th scope="col">50% 版</th></tr></thead>
+<tbody>
+<tr><th scope="row">25K</th><td data-key="30% 版">99、69</td><td data-key="40% 版">109、75</td><td data-key="50% 版">135、90</td></tr>
+<tr><th scope="row">50K</th><td data-key="30% 版">145、105</td><td data-key="40% 版">174、119</td><td data-key="50% 版">216、152</td></tr>
+<tr><th scope="row">100K</th><td data-key="30% 版">229、164</td><td data-key="40% 版">265、169</td><td data-key="50% 版">329、230</td></tr>
+<tr><th scope="row">150K</th><td data-key="30% 版">319、225</td><td data-key="40% 版">369、239</td><td data-key="50% 版">459、319</td></tr>
+</tbody></table>
+<p>例如 50K 標準版買一次再重考一次，原價合計 293。通過後免收啟用費。每 30 天一般 Select 最多購買 15 個，每個考核在 30 天內最多重設 10 次。失敗後到該帳戶按 Reset，付費取得相同設定的新編號，重考不適用折扣碼。</p>
+<h3>過關時才決定 Flex 或 Daily</h3>
+<p>啟用後同一帳戶不能換出金方式。兩種都取消考核一致性要求，口數改以日終餘額逐級開放。下表用「高於起始餘額的金額」判斷，達級後次一交易日生效。達到較高級距後，餘額回落也保留升級口數。</p>
+<table class="study"><caption>資助後的小型口數上限，微型乘以 10</caption>
+<thead><tr><th scope="col">日終獲利級距</th><th scope="col">25K</th><th scope="col">50K</th><th scope="col">100K</th><th scope="col">150K</th></tr></thead>
+<tbody>
+<tr><th scope="row">剛啟用</th><td data-key="25K">1</td><td data-key="50K">2</td><td data-key="100K">3</td><td data-key="150K">3</td></tr>
+<tr><th scope="row">達 1,500</th><td data-key="25K">2</td><td data-key="50K">3</td><td data-key="100K">4</td><td data-key="150K">4</td></tr>
+<tr><th scope="row">達 2,000</th><td data-key="25K">2</td><td data-key="50K">4</td><td data-key="100K">5</td><td data-key="150K">5</td></tr>
+<tr><th scope="row">達 3,000</th><td data-key="25K">2</td><td data-key="50K">4</td><td data-key="100K">8</td><td data-key="150K">8</td></tr>
+<tr><th scope="row">達 4,500</th><td data-key="25K">2</td><td data-key="50K">4</td><td data-key="100K">8</td><td data-key="150K">12</td></tr>
+</tbody></table>
+<div class="pf-links"><a href="https://help.tradeify.co/en/articles/12853921-select-evaluation-accounts" target="_blank" rel="noopener noreferrer">Select 考核 ↗</a> <a href="https://help.tradeify.co/en/articles/14369021-tradeify-pricing-reference" target="_blank" rel="noopener noreferrer">價目與費用 ↗</a> <a href="https://help.tradeify.co/en/articles/12853966-select-flex-and-select-daily-payout-policies" target="_blank" rel="noopener noreferrer">Flex 與 Daily 出金 ↗</a> <a href="https://help.tradeify.co/en/articles/10468256-how-do-i-reset-a-failed-evaluation" target="_blank" rel="noopener noreferrer">重考流程 ↗</a> <a href="https://help.tradeify.co/en/articles/17845238-300k-select-account-permanent-plan" target="_blank" rel="noopener noreferrer">300K 常態版 ↗</a></div>
+        <a class="up" href="#intro">回指南首頁 ↑</a></section>
+<section id="tradeify-spec-tf-select-payout" class="chapter" data-label="Flex 與 Daily" data-group="Tradeify">
+        <span class="eyebrow">Tradeify　/　04</span><h2 class="h2">同一張 Select 考核，兩條出金路線</h2>
+        <p>以下適用 25K 到 150K。兩種路線每次最低申請 250。已有出金紀錄的帳戶，新的週期淨利必須大於零，前一筆申請也須已結案。若出金後先虧 400 再賺 300，雖然今天獲利，本輪仍虧 100。</p>
+<h3>Flex 要先數合格日，再算可提比例</h3>
+<p>每輪湊足 5 個獲利達門檻的交易日。沒有日損限制，也沒有 Daily 的指定保留金。申請額最多為「目前餘額減起始餘額」的一半，再受單次上限限制。一般上限適用於 2026 年 9 月 1 日起購買的標準帳戶。</p>
+<table class="study"><caption>Flex 每輪重新累積 5 天</caption>
+<thead><tr><th scope="col">規模</th><th scope="col">回撤額</th><th scope="col">每日最低獲利</th><th scope="col">一般上限</th><th scope="col">50% 版上限</th></tr></thead>
+<tbody>
+<tr><th scope="row">25K</th><td data-key="回撤額">1,000</td><td data-key="每日最低獲利">100</td><td data-key="一般上限">1,250</td><td data-key="50% 版上限">看帳戶條款</td></tr>
+<tr><th scope="row">50K</th><td data-key="回撤額">2,000</td><td data-key="每日最低獲利">150</td><td data-key="一般上限">2,500</td><td data-key="50% 版上限">2,000</td></tr>
+<tr><th scope="row">100K</th><td data-key="回撤額">3,000</td><td data-key="每日最低獲利">200</td><td data-key="一般上限">3,500</td><td data-key="50% 版上限">3,000</td></tr>
+<tr><th scope="row">150K</th><td data-key="回撤額">4,500</td><td data-key="每日最低獲利">250</td><td data-key="一般上限">4,500</td><td data-key="50% 版上限">4,000</td></tr>
+</tbody></table>
+<p>官方加購版表格未單列 25K，購買前請核對帳戶明細。即使 5 天都剛好達到每日門檻，也要把其他天的虧損和成本算進總淨利。</p>
+<aside class="takeaway"><strong>50K 首次出金如何影響回撤空間</strong><p>五天分別賺 300、500、400、600、1,000，淨利 2,800，申請上限為 1,400。若申請全額且獲准，分到 1,260，帳戶從 52,800 降到 51,400。扣掉鎖定的底線 50,100，只餘 1,300 空間。</p></aside>
+<h3>Daily 要同時過三道金額限制</h3>
+<p>每個交易日都能檢查資格。先算餘額高於保留線多少，再算本輪淨利的兩倍，與單日上限取三者最小值。若結果低於 250，當天無法申請。保留線是出金後需留下的餘額，碰到它不等於碰到帳戶失敗線。</p>
+<table class="study"><caption>Daily 資助條件，50% 版適用相同上限</caption>
+<thead><tr><th scope="col">規模</th><th scope="col">回撤額</th><th scope="col">日損</th><th scope="col">保留線</th><th scope="col">單日上限</th></tr></thead>
+<tbody>
+<tr><th scope="row">25K</th><td data-key="回撤額">1,000</td><td data-key="日損">500</td><td data-key="保留線">26,100</td><td data-key="單日上限">600</td></tr>
+<tr><th scope="row">50K</th><td data-key="回撤額">2,000</td><td data-key="日損">1,000</td><td data-key="保留線">52,100</td><td data-key="單日上限">1,250</td></tr>
+<tr><th scope="row">100K</th><td data-key="回撤額">2,500</td><td data-key="日損">1,250</td><td data-key="保留線">102,600</td><td data-key="單日上限">1,750</td></tr>
+<tr><th scope="row">150K</th><td data-key="回撤額">3,500</td><td data-key="日損">1,750</td><td data-key="保留線">153,600</td><td data-key="單日上限">2,500</td></tr>
+</tbody></table>
+<p>50K 帳戶上次出金後留下 52,700，這一輪賺 300，餘額 53,000。保留線以上有 900，本輪淨利兩倍是 600，單日上限 1,250。最多申請 600，通過審核後分得 540。若當時餘額只有 52,300，超出保留線的 200 還不夠最低申請額。</p>
+<div class="pf-links"><a href="https://help.tradeify.co/en/articles/12853966-select-flex-and-select-daily-payout-policies" target="_blank" rel="noopener noreferrer">Flex 與 Daily 出金 ↗</a> <a href="https://help.tradeify.co/en/articles/10495897-rules-trailing-max-drawdowns" target="_blank" rel="noopener noreferrer">追蹤回撤 ↗</a></div>
+        <a class="up" href="#intro">回指南首頁 ↑</a></section>
+<section id="tradeify-spec-tf-select-large" class="chapter" data-label="Select 300K" data-group="Tradeify">
+        <span class="eyebrow">Tradeify　/　05</span><h2 class="h2">300K 的日損、購買條件和口數另算</h2>
+        <p>常態版 V2 價格為 570，付款前要通過身分驗證。每人滾動 30 天最多買 5 個，不占一般 Select 15 個額度。最多同時持有 3 個 300K 模擬資助帳戶，包含在總數 5 個內。不能重設，失敗須重新購買。</p>
+<table class="study"><caption>300K 常態版，三種階段都採日終追蹤</caption>
+<thead><tr><th scope="col">階段</th><th scope="col">回撤額</th><th scope="col">日損</th><th scope="col">初始口數</th><th scope="col">底線鎖定所需日終餘額</th></tr></thead>
+<tbody>
+<tr><th scope="row">考核</th><td data-key="回撤額">8,000</td><td data-key="日損">4,000</td><td data-key="初始口數">16 或 160</td><td data-key="底線鎖定所需日終餘額">持續追蹤</td></tr>
+<tr><th scope="row">Flex</th><td data-key="回撤額">8,000</td><td data-key="日損">4,000</td><td data-key="初始口數">3 或 30</td><td data-key="底線鎖定所需日終餘額">308,100</td></tr>
+<tr><th scope="row">Daily</th><td data-key="回撤額">6,000</td><td data-key="日損">3,000</td><td data-key="初始口數">3 或 30</td><td data-key="底線鎖定所需日終餘額">306,100</td></tr>
+</tbody></table>
+<p>考核淨利目標 14,000，最少 3 個獲利日，單日占比上限 40%。啟用後取消一致性。Flex 每輪 5 天各至少賺 750，可申請目前總利潤的一半，每筆上限 10,000。若在到達鎖線餘額前就出金，獲准後即鎖在 300,100。</p>
+<p>Daily 需留 306,100，每天最多申請 4,000，每筆至少一半來自上次出金後新增的獲利。假設餘額 310,000，本輪賺 1,500，申請 4,000 需要新利潤至少 2,000，這一輪最多申請 3,000。兩種路線的最低申請額請依該帳戶顯示。</p>
+<table class="study"><caption>300K 資助後的次日口數升級，兩條路線共用</caption>
+<thead><tr><th scope="col">日終餘額達</th><th scope="col">小型</th><th scope="col">微型</th></tr></thead>
+<tbody>
+<tr><th scope="row">啟用</th><td data-key="小型">3</td><td data-key="微型">30</td></tr>
+<tr><th scope="row">301,500</th><td data-key="小型">4</td><td data-key="微型">40</td></tr>
+<tr><th scope="row">303,000</th><td data-key="小型">6</td><td data-key="微型">60</td></tr>
+<tr><th scope="row">305,000</th><td data-key="小型">10</td><td data-key="微型">100</td></tr>
+<tr><th scope="row">307,000</th><td data-key="小型">16</td><td data-key="微型">160</td></tr>
+</tbody></table>
+<div class="pf-links"><a href="https://help.tradeify.co/en/articles/17845238-300k-select-account-permanent-plan" target="_blank" rel="noopener noreferrer">300K 常態版 ↗</a> <a href="https://help.tradeify.co/en/articles/12853966-select-flex-and-select-daily-payout-policies" target="_blank" rel="noopener noreferrer">Flex 與 Daily 出金 ↗</a> <a href="https://help.tradeify.co/en/articles/14369021-tradeify-pricing-reference" target="_blank" rel="noopener noreferrer">價目與費用 ↗</a></div>
+        <a class="up" href="#intro">回指南首頁 ↑</a></section>
+<section id="tradeify-spec-tf-growth" class="chapter" data-label="Growth" data-group="Tradeify">
+        <span class="eyebrow">Tradeify　/　06</span><h2 class="h2">Growth 過關可以只用一天，申請出金另算</h2>
+        <p>考核不看一致性，達到淨利目標且遵守風控最快 1 天通過。每次付費購買，沒有每月續訂費。失敗可付費重考，通過後免啟用費。一天以 UTC 計最多啟用 5 個，同時受模擬資助總數限制。</p>
+<table class="study"><caption>Growth 考核與模擬資助共用初始風控，目標僅適用考核</caption>
+<thead><tr><th scope="col">規模</th><th scope="col">淨利目標</th><th scope="col">回撤額</th><th scope="col">初始日損</th><th scope="col">小型或微型</th></tr></thead>
+<tbody>
+<tr><th scope="row">25K</th><td data-key="淨利目標">1,500</td><td data-key="回撤額">1,000</td><td data-key="初始日損">600</td><td data-key="小型或微型">1 或 10</td></tr>
+<tr><th scope="row">50K</th><td data-key="淨利目標">3,000</td><td data-key="回撤額">2,000</td><td data-key="初始日損">1,250</td><td data-key="小型或微型">4 或 40</td></tr>
+<tr><th scope="row">100K</th><td data-key="淨利目標">6,000</td><td data-key="回撤額">3,500</td><td data-key="初始日損">2,500</td><td data-key="小型或微型">8 或 80</td></tr>
+<tr><th scope="row">150K</th><td data-key="淨利目標">9,000</td><td data-key="回撤額">5,000</td><td data-key="初始日損">3,750</td><td data-key="小型或微型">12 或 120</td></tr>
+</tbody></table>
+<table class="study"><caption>一次費用與資助階段的日損調整</caption>
+<thead><tr><th scope="col">規模</th><th scope="col">購買</th><th scope="col">重考</th><th scope="col">達 6% 的餘額</th><th scope="col">次時段起日損</th></tr></thead>
+<tbody>
+<tr><th scope="row">25K</th><td data-key="購買">99</td><td data-key="重考">60</td><td data-key="達 6% 的餘額">26,500</td><td data-key="次時段起日損">1,000</td></tr>
+<tr><th scope="row">50K</th><td data-key="購買">145</td><td data-key="重考">95</td><td data-key="達 6% 的餘額">53,000</td><td data-key="次時段起日損">2,000</td></tr>
+<tr><th scope="row">100K</th><td data-key="購買">255</td><td data-key="重考">169</td><td data-key="達 6% 的餘額">106,000</td><td data-key="次時段起日損">3,500</td></tr>
+<tr><th scope="row">150K</th><td data-key="購買">369</td><td data-key="重考">229</td><td data-key="達 6% 的餘額">159,000</td><td data-key="次時段起日損">5,000</td></tr>
+</tbody></table>
+<h3>每次出金重算 5 個合格日和 35% 一致性</h3>
+<p>模擬資助帳戶不必像 Select 逐級增加口數。每輪至少要有 5 個交易日的淨利分別超過下表門檻，最高獲利日不得超過本輪淨利的 35%。送出時要達到表列帳戶餘額，最低申請額和第幾次出金的最高額還要分開看。</p>
+<table class="study"><caption>Growth 的三項金額條件</caption>
+<thead><tr><th scope="col">規模</th><th scope="col">單日獲利須超過</th><th scope="col">最低申請餘額</th><th scope="col">每筆最低額</th></tr></thead>
+<tbody>
+<tr><th scope="row">25K</th><td data-key="單日獲利須超過">100</td><td data-key="最低申請餘額">26,500</td><td data-key="每筆最低額">250</td></tr>
+<tr><th scope="row">50K</th><td data-key="單日獲利須超過">150</td><td data-key="最低申請餘額">53,000</td><td data-key="每筆最低額">500</td></tr>
+<tr><th scope="row">100K</th><td data-key="單日獲利須超過">200</td><td data-key="最低申請餘額">104,500</td><td data-key="每筆最低額">1,000</td></tr>
+<tr><th scope="row">150K</th><td data-key="單日獲利須超過">250</td><td data-key="最低申請餘額">156,500</td><td data-key="每筆最低額">1,500</td></tr>
+</tbody></table>
+<table class="study"><caption>Growth 每次申請上限</caption>
+<thead><tr><th scope="col">規模</th><th scope="col">首筆</th><th scope="col">第 2 筆</th><th scope="col">第 3 筆</th><th scope="col">第 4 筆起</th></tr></thead>
+<tbody>
+<tr><th scope="row">25K</th><td data-key="首筆">1,000</td><td data-key="第 2 筆">1,000</td><td data-key="第 3 筆">1,000</td><td data-key="第 4 筆起">1,000</td></tr>
+<tr><th scope="row">50K</th><td data-key="首筆">1,500</td><td data-key="第 2 筆">2,000</td><td data-key="第 3 筆">2,500</td><td data-key="第 4 筆起">3,000</td></tr>
+<tr><th scope="row">100K</th><td data-key="首筆">2,000</td><td data-key="第 2 筆">2,500</td><td data-key="第 3 筆">3,000</td><td data-key="第 4 筆起">4,000</td></tr>
+<tr><th scope="row">150K</th><td data-key="首筆">2,500</td><td data-key="第 2 筆">3,000</td><td data-key="第 3 筆">4,000</td><td data-key="第 4 筆起">5,000</td></tr>
+</tbody></table>
+<aside class="takeaway"><strong>50K 賺到 3,000，還能卡在哪裡</strong><p>若五天各賺 1,200、600、500、400、300，餘額到 53,000，最高日占 40%。維持最高日不變，總淨利至少要有 3,428.58 才能壓到 35% 以內。若第六天再淨賺 500，已符合上述數字條件，首筆最多申請 1,500，分得 1,350。下輪要重新累積合格日。</p></aside>
+<div class="pf-links"><a href="https://help.tradeify.co/en/articles/10495915-growth-evaluation-accounts" target="_blank" rel="noopener noreferrer">Growth 考核 ↗</a> <a href="https://help.tradeify.co/en/articles/11083796-growth-funded-account-payout-policy" target="_blank" rel="noopener noreferrer">Growth 出金 ↗</a> <a href="https://help.tradeify.co/en/articles/10468321-rules-daily-loss-limit" target="_blank" rel="noopener noreferrer">單日虧損 ↗</a> <a href="https://help.tradeify.co/en/articles/14369021-tradeify-pricing-reference" target="_blank" rel="noopener noreferrer">價目與費用 ↗</a></div>
+        <a class="up" href="#intro">回指南首頁 ↑</a></section>
+<section id="tradeify-spec-tf-lightning" class="chapter" data-label="Lightning" data-group="Tradeify">
+        <span class="eyebrow">Tradeify　/　07</span><h2 class="h2">Lightning 直接進入模擬資助，每輪都要累積新利潤</h2>
+        <p>一次購買，沒有考核目標或付費重考。啟用時就可使用完整口數。帳戶失敗後只能另購。下表 100K 採 2026 年 11 月 23 日起新購版本，已按官方註記更新。</p>
+<table class="study"><caption>Lightning 入場費與風控</caption>
+<thead><tr><th scope="col">規模</th><th scope="col">購買</th><th scope="col">回撤額</th><th scope="col">起始日損</th><th scope="col">小型或微型</th></tr></thead>
+<tbody>
+<tr><th scope="row">25K</th><td data-key="購買">345</td><td data-key="回撤額">1,000</td><td data-key="起始日損">無</td><td data-key="小型或微型">1 或 10</td></tr>
+<tr><th scope="row">50K</th><td data-key="購買">492</td><td data-key="回撤額">2,000</td><td data-key="起始日損">1,250</td><td data-key="小型或微型">4 或 40</td></tr>
+<tr><th scope="row">100K</th><td data-key="購買">660</td><td data-key="回撤額">3,500</td><td data-key="起始日損">2,250</td><td data-key="小型或微型">8 或 80</td></tr>
+<tr><th scope="row">150K</th><td data-key="購買">796</td><td data-key="回撤額">5,250</td><td data-key="起始日損">3,000</td><td data-key="小型或微型">12 或 120</td></tr>
+</tbody></table>
+<p>資助帳戶獲利達 6% 後，下一時段起 50K、100K、150K 的日損分別調為 2,000、3,500、5,250。25K 仍無日損。新 100K 以 3,500 回撤額計算，依一般公式推算日終 103,600 可鎖線，官方回撤總表仍列舊值 104,100，實際請以該帳戶畫面為準。</p>
+<h3>首筆、第二筆、第三筆的一致性依序放寬</h3>
+<p>第一輪最大獲利日占比至多 20%，第二輪 25%，第三輪起 30%。雖然沒有另訂交易天數，20% 的限制代表首輪至少需要 5 個獲利日。每次出金後從零開始計算新利潤。上次留在帳戶的餘額仍影響風險空間，無法充抵下一輪獲利目標。</p>
+<table class="study"><caption>Lightning 每筆最低申請 1,000，表中先看本輪目標，再看單筆上限</caption>
+<thead><tr><th scope="col">規模</th><th scope="col">首輪目標</th><th scope="col">第二輪起目標</th><th scope="col">前 3 筆各上限</th><th scope="col">第 4 筆起上限</th></tr></thead>
+<tbody>
+<tr><th scope="row">25K</th><td data-key="首輪目標">1,500</td><td data-key="第二輪起目標">1,000</td><td data-key="前 3 筆各上限">1,000</td><td data-key="第 4 筆起上限">1,000</td></tr>
+<tr><th scope="row">50K</th><td data-key="首輪目標">3,000</td><td data-key="第二輪起目標">2,000</td><td data-key="前 3 筆各上限">2,000</td><td data-key="第 4 筆起上限">2,500</td></tr>
+<tr><th scope="row">100K</th><td data-key="首輪目標">6,000</td><td data-key="第二輪起目標">3,500</td><td data-key="前 3 筆各上限">2,500</td><td data-key="第 4 筆起上限">3,000</td></tr>
+<tr><th scope="row">150K</th><td data-key="首輪目標">9,000</td><td data-key="第二輪起目標">4,500</td><td data-key="前 3 筆各上限">3,000</td><td data-key="第 4 筆起上限">3,500</td></tr>
+</tbody></table>
+<p>例如 50K 首輪淨賺 3,000，若最大日 900，當前占比 30%。即使已達首輪金額，總利潤仍須累積到至少 4,500，且其餘條件都達成，才能申請。首筆最多 2,000，核准後分得 1,800。第二輪要另賺至少 2,000 並檢查 25% 一致性。</p>
+<div class="pf-links"><a href="https://help.tradeify.co/en/articles/10495938-lightning-funded-accounts" target="_blank" rel="noopener noreferrer">Lightning 風控 ↗</a> <a href="https://help.tradeify.co/en/articles/10495932-lightning-funded-account-payout-policy" target="_blank" rel="noopener noreferrer">Lightning 出金 ↗</a> <a href="https://help.tradeify.co/en/articles/10468321-rules-daily-loss-limit" target="_blank" rel="noopener noreferrer">單日虧損 ↗</a> <a href="https://help.tradeify.co/en/articles/10495897-rules-trailing-max-drawdowns" target="_blank" rel="noopener noreferrer">追蹤回撤 ↗</a> <a href="https://help.tradeify.co/en/articles/14369021-tradeify-pricing-reference" target="_blank" rel="noopener noreferrer">價目與費用 ↗</a></div>
+        <a class="up" href="#intro">回指南首頁 ↑</a></section>
+<section id="tradeify-spec-tf-challenge" class="chapter" data-label="限量四輪制" data-group="Tradeify">
+        <span class="eyebrow">Tradeify　/　08</span><h2 class="h2">Forge 限量版 Lightning Challenge</h2>
+        <p>這個版本與前面的 Lightning Funded 分開運作。限 Tradovate，購買前要 KYC，每次活動最多購買 3 個，同時只能啟用 1 個。實盤期間不能買或交易。免考核，無一致性，失敗無法付費重設。表內為官方活動頁已折價的金額，實際有無庫存看後台。</p>
+<table class="study"><caption>日終追蹤回撤，日損觸發暫停</caption>
+<thead><tr><th scope="col">規模</th><th scope="col">活動價</th><th scope="col">回撤額</th><th scope="col">日損</th><th scope="col">小型或微型</th></tr></thead>
+<tbody>
+<tr><th scope="row">10K</th><td data-key="活動價">79</td><td data-key="回撤額">500</td><td data-key="日損">300</td><td data-key="小型或微型">僅微型 5 口</td></tr>
+<tr><th scope="row">25K</th><td data-key="活動價">139</td><td data-key="回撤額">1,000</td><td data-key="日損">600</td><td data-key="小型或微型">1 或 10</td></tr>
+<tr><th scope="row">50K</th><td data-key="活動價">225</td><td data-key="回撤額">2,000</td><td data-key="日損">1,200</td><td data-key="小型或微型">2 或 20</td></tr>
+<tr><th scope="row">100K</th><td data-key="活動價">349</td><td data-key="回撤額">3,000</td><td data-key="日損">1,800</td><td data-key="小型或微型">3 或 30</td></tr>
+</tbody></table>
+<table class="study"><caption>每輪須同時達總目標與 6 天門檻</caption>
+<thead><tr><th scope="col">規模</th><th scope="col">每輪目標</th><th scope="col">6 天各至少</th><th scope="col">單輪申請上限</th><th scope="col">按上限分得</th></tr></thead>
+<tbody>
+<tr><th scope="row">10K</th><td data-key="每輪目標">1,000</td><td data-key="6 天各至少">100</td><td data-key="單輪申請上限">500</td><td data-key="按上限分得">450</td></tr>
+<tr><th scope="row">25K</th><td data-key="每輪目標">2,000</td><td data-key="6 天各至少">200</td><td data-key="單輪申請上限">1,000</td><td data-key="按上限分得">900</td></tr>
+<tr><th scope="row">50K</th><td data-key="每輪目標">3,000</td><td data-key="6 天各至少">250</td><td data-key="單輪申請上限">1,500</td><td data-key="按上限分得">1,350</td></tr>
+<tr><th scope="row">100K</th><td data-key="每輪目標">4,500</td><td data-key="6 天各至少">300</td><td data-key="單輪申請上限">2,250</td><td data-key="按上限分得">2,025</td></tr>
+</tbody></table>
+<p>假設 25K 前五天已賺到 2,300，但只有四天獲利至少 200，仍欠兩個達標日。每輪至多可提出利潤的一半，且不得超過目標的一半。申請後立即扣額，日終審核，交易者分 90%。下一輪從零利潤和零達標日重算，未提獲利不保留。第四次出金後帳戶關閉。</p>
+<div class="pf-links"><a href="https://help.tradeify.co/en/articles/18948883-lightning-challenge-forge-drop-faq" target="_blank" rel="noopener noreferrer">限量 Lightning Challenge ↗</a></div>
+        <a class="up" href="#intro">回指南首頁 ↑</a></section>
+<section id="tradeify-spec-tf-miami" class="chapter" data-label="限量 Miami" data-group="Tradeify">
+        <span class="eyebrow">Tradeify　/　09</span><h2 class="h2">Miami 限微型合約，出金提撥一成到實盤基金</h2>
+        <p>這是分批銷售的獨立方案，是否仍可購買由後台決定。每戶限一人，V1 和 V2 各最多購買 10 次，兩版合計最多同時 3 個 Miami 模擬資助帳戶，計入一般總額度 5 個。購買前先做 KYC，不能搭配組合包，持有一般實盤帳戶時無法購買。</p>
+<table class="study"><caption>考核與資助皆採固定底線，日損版另有單日暫停機制</caption>
+<thead><tr><th scope="col">尺寸</th><th scope="col">固定回撤額</th><th scope="col">選配日損</th><th scope="col">最低申請額</th><th scope="col">觸線餘額</th></tr></thead>
+<tbody>
+<tr><th scope="row">10K</th><td data-key="固定回撤額">500</td><td data-key="選配日損">300</td><td data-key="最低申請額">200</td><td data-key="觸線餘額">9,500</td></tr>
+<tr><th scope="row">25K</th><td data-key="固定回撤額">1,000</td><td data-key="選配日損">600</td><td data-key="最低申請額">400</td><td data-key="觸線餘額">24,000</td></tr>
+<tr><th scope="row">50K</th><td data-key="固定回撤額">1,500</td><td data-key="選配日損">900</td><td data-key="最低申請額">600</td><td data-key="觸線餘額">48,500</td></tr>
+</tbody></table>
+<table class="study"><caption>各版考核，口數只算微型</caption>
+<thead><tr><th scope="col">版本與尺寸</th><th scope="col">淨利目標</th><th scope="col">口數上限</th><th scope="col">無日損價</th><th scope="col">有日損價</th></tr></thead>
+<tbody>
+<tr><th scope="row">V1 10K</th><td data-key="淨利目標">1,250</td><td data-key="口數上限">5</td><td data-key="無日損價">149</td><td data-key="有日損價">99</td></tr>
+<tr><th scope="row">V1 25K</th><td data-key="淨利目標">2,500</td><td data-key="口數上限">10</td><td data-key="無日損價">279</td><td data-key="有日損價">185</td></tr>
+<tr><th scope="row">V1 50K</th><td data-key="淨利目標">3,500</td><td data-key="口數上限">20</td><td data-key="無日損價">467</td><td data-key="有日損價">311</td></tr>
+<tr><th scope="row">V2 10K</th><td data-key="淨利目標">1,000</td><td data-key="口數上限">10</td><td data-key="無日損價">191</td><td data-key="有日損價">見結帳</td></tr>
+<tr><th scope="row">V2 25K</th><td data-key="淨利目標">2,000</td><td data-key="口數上限">20</td><td data-key="無日損價">368</td><td data-key="有日損價">見結帳</td></tr>
+<tr><th scope="row">V2 50K</th><td data-key="淨利目標">3,500</td><td data-key="口數上限">30</td><td data-key="無日損價">628</td><td data-key="有日損價">見結帳</td></tr>
+</tbody></table>
+<p>官方 V2 說明的有日損版列出兩組原價。依尺寸從小到大，一表為 126、243、418，另一表為 113、219、376，請在付款前確認訂單金額。考核不限最低天數，不看一致性，達標後點新帳戶的 Activate Account 免費啟用。超額考核利潤不會帶到資助帳戶。</p>
+<h3>出金怎麼分，何時轉實盤</h3>
+<p>達到可提門檻後可日申請，立即扣除金額，日終審核。V1 交易者分 75%，V2 分 80%，兩者各提撥申請額的 10% 至實盤基金。所有 Miami 帳戶累計申請總額達 12,000 即轉入 Miami Live。若已申請 11,300，剩下能申請的額度只有 700，多餘利潤會失去，相關模擬資助帳戶關閉。</p>
+<p>Miami Live 的起始餘額是 1,200 基金加上平台補足的 300。經紀商為 Slay Markets，限 20 口微型。1,500 本金不能提，超過的利潤可每日申請，最低 250，交易者分 90%。轉入後其餘考核與一般帳戶暫停，實盤失敗才恢復。Miami 重新購買需等待 4 週，仍須有剩餘額度及庫存。</p>
+<p>若已買完 10 次且全部失敗，官方另列基金餘額一半可申請的例外，該筆至少須有 150。若尚可購買或仍有帳戶運作，資金保留。兩版混用時先向客服確認適用批次。</p>
+<div class="pf-links"><a href="https://help.tradeify.co/en/articles/18370624-miami-plan-v1-v2-faq" target="_blank" rel="noopener noreferrer">Miami V1 與 V2 ↗</a></div>
+        <a class="up" href="#intro">回指南首頁 ↑</a></section>
+<section id="tradeify-spec-tf-level-up" class="chapter" data-label="限量闖關" data-group="Tradeify">
+        <span class="eyebrow">Tradeify　/　10</span><h2 class="h2">Level Up 每一關都重新起算</h2>
+        <p>限量 V2 每次 89，限 Tradovate，購買前驗證身分，購買與關卡重試都不能用優惠碼。終身最多 3 次嘗試，一次只可啟用一組，不能同時玩兩版。領取任一筆獎勵後即失去再買資格。這組不占一般資助名額。</p>
+<p>每一關固定回撤 1,000，上限 2 小型或 20 微型。無日損、最低交易日、限時或一致性門檻。每週仍要交易，對沖限制仍適用。達標後從後台啟用下一關，利潤不延續，有獎勵的關卡會送審，通過後分得表列的 90%。</p>
+<table class="study"><caption>V2 各關獨立計算，獎勵為分潤前</caption>
+<thead><tr><th scope="col">關卡</th><th scope="col">淨利目標</th><th scope="col">獎勵</th><th scope="col">失敗後重試</th></tr></thead>
+<tbody>
+<tr><th scope="row">1</th><td data-key="淨利目標">1,500</td><td data-key="獎勵">無</td><td data-key="失敗後重試">無</td></tr>
+<tr><th scope="row">2</th><td data-key="淨利目標">1,500</td><td data-key="獎勵">750</td><td data-key="失敗後重試">無</td></tr>
+<tr><th scope="row">3</th><td data-key="淨利目標">2,000</td><td data-key="獎勵">無</td><td data-key="失敗後重試">可申請</td></tr>
+<tr><th scope="row">4</th><td data-key="淨利目標">2,500</td><td data-key="獎勵">1,500</td><td data-key="失敗後重試">無</td></tr>
+<tr><th scope="row">5</th><td data-key="淨利目標">3,000</td><td data-key="獎勵">無</td><td data-key="失敗後重試">可申請</td></tr>
+<tr><th scope="row">6</th><td data-key="淨利目標">3,000</td><td data-key="獎勵">3,000</td><td data-key="失敗後重試">無</td></tr>
+<tr><th scope="row">7</th><td data-key="淨利目標">4,000</td><td data-key="獎勵">無</td><td data-key="失敗後重試">無</td></tr>
+<tr><th scope="row">8</th><td data-key="淨利目標">4,000</td><td data-key="獎勵">4,000</td><td data-key="失敗後重試">無</td></tr>
+<tr><th scope="row">9</th><td data-key="淨利目標">5,000</td><td data-key="獎勵">10,000</td><td data-key="失敗後重試">無</td></tr>
+<tr><th scope="row">10</th><td data-key="淨利目標">6,000</td><td data-key="獎勵">15,000</td><td data-key="失敗後重試">無</td></tr>
+</tbody></table>
+<p>第 3 或第 5 關才有付費重試。第一次 199，第二次 399，須在購買後 30 天內使用，不扣一般嘗試次數。舊 V1 每次 80，終身最多 5 次。其第 2、4 關獎勵為 1,000、2,000，固定回撤則依關卡分為 1,000、1,250 和 1,500，第 3、5 關重試費為 150、299。</p>
+<div class="pf-links"><a href="https://help.tradeify.co/en/articles/17612402-level-up-v2-faq" target="_blank" rel="noopener noreferrer">Level Up V2 ↗</a> <a href="https://help.tradeify.co/en/articles/17281277-level-up-v1-legacy-faq" target="_blank" rel="noopener noreferrer">Level Up 舊版 ↗</a></div>
+        <a class="up" href="#intro">回指南首頁 ↑</a></section>
+<section id="tradeify-spec-tf-operations" class="chapter" data-label="開通與交易" data-group="Tradeify">
+        <span class="eyebrow">Tradeify　/　11</span><h2 class="h2">付款前先核對身分、平台和每週可交易時間</h2>
+        <h3>台灣居民何時驗證</h3>
+<p>台灣居民須在取得模擬資助帳戶前完成 Tradeify 身分驗證，含直接購買 Lightning。300K 及前述限量方案要更早，在購買前就完成。若使用加密貨幣付款也會提前。從本人後台進入驗證程序，準備有效附照證件，註冊姓名應與收款資料相符。</p>
+<p>一般 Select、Growth 考核沒有完成期限，但每個考核和模擬資助帳戶每週一至週五至少要有一筆交易。長期不用可能收到警告並遭關閉。個人和同住家庭各以 5 個啟用中的一般模擬資助帳戶為限，部分地區另有限制。已過關但沒有空位，可以等有名額再啟用。</p>
+<h3>平台與交易成本</h3>
+<p>一般方案可選 Tradovate、Rithmic 或 WealthCharts。想用 TradingView 下單先看 Tradovate 串接，確認報價為即時。符合非專業身分並完成行情協議，基本行情可免額外費用。進階深度資料、第三方訂閱另查。25K 與 50K 的一般 Select 或 Growth 可檢查是否有同方案同尺寸五組包。帳戶與重設費原則上不退款，購買多組前先算總支出。</p>
+<table class="study"><caption>每口來回費用，含進場及出場</caption>
+<thead><tr><th scope="col">商品</th><th scope="col">代號</th><th scope="col">一口來回</th></tr></thead>
+<tbody>
+<tr><th scope="row">小型標普或那斯達克</th><td data-key="代號">ES、NQ</td><td data-key="一口來回">5.76</td></tr>
+<tr><th scope="row">微型標普或那斯達克</th><td data-key="代號">MES、MNQ</td><td data-key="一口來回">1.82</td></tr>
+<tr><th scope="row">原油</th><td data-key="代號">CL</td><td data-key="一口來回">5.98</td></tr>
+<tr><th scope="row">黃金</th><td data-key="代號">GC</td><td data-key="一口來回">6.20</td></tr>
+</tbody></table>
+<p>若當日做了五次單口 MNQ 來回，價差毛利 155，僅扣 9.10 費用就剩 145.90。放在 Select Flex 50K，這天仍未達 150。實際採平台結算淨額，別把已扣費的報表再扣一次。</p>
+<div class="pf-links"><a href="https://help.tradeify.co/en/articles/11384149-kyc-and-aml-policy" target="_blank" rel="noopener noreferrer">身分驗證 ↗</a> <a href="https://help.tradeify.co/en/articles/12268494-common-faqs" target="_blank" rel="noopener noreferrer">開戶常見問題 ↗</a> <a href="https://help.tradeify.co/en/articles/10468251-how-many-simulated-funded-accounts-can-i-have-at-once" target="_blank" rel="noopener noreferrer">帳戶上限 ↗</a> <a href="https://help.tradeify.co/en/articles/10468315-trading-commission-fees" target="_blank" rel="noopener noreferrer">各商品手續費 ↗</a> <a href="https://help.tradeify.co/en/articles/14369021-tradeify-pricing-reference" target="_blank" rel="noopener noreferrer">價目與費用 ↗</a></div>
+        <a class="up" href="#intro">回指南首頁 ↑</a></section>
+<section id="tradeify-spec-tf-session" class="chapter" data-label="時段與禁令" data-group="Tradeify">
+        <span class="eyebrow">Tradeify　/　12</span><h2 class="h2">台灣跨午夜不一定多算一個交易日</h2>
+        <p>一般美東交易日從當地傍晚 6 點起算到次日下午 5 點，持倉須更早結束。以一般美股指數期貨交易日為例，美東週日到週四傍晚開盤。下表已換成台灣時間，假日提早收盤、個別商品提早停牌時按較早期限操作。</p>
+<table class="study"><caption>台灣時間，適用正常非假日的交易時段</caption>
+<thead><tr><th scope="col">美國時制</th><th scope="col">新時段開始</th><th scope="col">須平倉時間</th><th scope="col">當日結算起點</th></tr></thead>
+<tbody>
+<tr><th scope="row">夏令</th><td data-key="新時段開始">早上 6 點</td><td data-key="須平倉時間">次日凌晨 4 點 45 分前</td><td data-key="當日結算起點">次日早上 5 點</td></tr>
+<tr><th scope="row">冬令</th><td data-key="新時段開始">早上 7 點</td><td data-key="須平倉時間">次日凌晨 5 點 45 分前</td><td data-key="當日結算起點">次日早上 6 點</td></tr>
+</tbody></table>
+<p>例如冬令期間在台灣週一晚上 10 點與週二凌晨 2 點各成交一次，兩筆同屬一天。不得跨休市或週末留倉。官方半日場採美東中午 12 點 59 分前平倉，遇假日另看公告。</p>
+<h3>下單前逐項檢查</h3>
+<p>一般帳戶的額度合併計算，10 口微型折 1 口小型。若上限為 2 口小型，已有 1 口 NQ 和 6 口同向 MNQ，就只剩 4 口微型空間。不同商品風險與手續費仍各自計算。</p>
+<p>同一商品或同一商品群不得同時反向持倉。多 MES 同時空 MNQ，分到兩個帳戶也會違規。自己控制的帳戶即使分處考核與資助階段也要一併檢查。複製下單前確認各帳戶方向與額度，避免其中一邊已平倉而另一邊仍有部位。</p>
+<p>一般方案允許新聞交易，但快速波動時可能滑價。一般資助帳戶申請出金時，持倉超過 10 秒的交易，筆數占比和貢獻的利潤占比都要超過一半。若共 20 筆，其中 11 筆符合時間，卻只占獲利 45%，仍可能無法申請。一般考核不適用這個出金條件。</p>
+<p>自動交易限能證明獨有且未分享的策略，不能把同一套機器人跨公司使用，也禁止高頻機器人與利用延遲或錯價。違反規則可能取消獲利或資格。</p>
+<div class="pf-links"><a href="https://help.tradeify.co/en/articles/10495876-rules-permitted-times-to-trade" target="_blank" rel="noopener noreferrer">交易時段 ↗</a> <a href="https://help.tradeify.co/en/articles/12268167-essential-trading-rules-overview" target="_blank" rel="noopener noreferrer">交易規則 ↗</a> <a href="https://help.tradeify.co/en/articles/10495868-rules-hedging-correlated-products" target="_blank" rel="noopener noreferrer">同組商品規定 ↗</a> <a href="https://help.tradeify.co/en/articles/10495874-rules-news-trading" target="_blank" rel="noopener noreferrer">新聞交易 ↗</a> <a href="https://help.tradeify.co/en/articles/10468318-guidelines-for-traders" target="_blank" rel="noopener noreferrer">交易守則 ↗</a></div>
+        <a class="up" href="#intro">回指南首頁 ↑</a></section>
+<section id="tradeify-spec-tf-withdraw" class="chapter" data-label="送審與重設" data-group="Tradeify">
+        <span class="eyebrow">Tradeify　/　13</span><h2 class="h2">從出金申請到收款，哪一步可能卡住</h2>
+        <h3>送出前先確認本輪的數字</h3>
+<p>先在後台核對帳號、交易日、淨損益、達標日、一致性與本次上限，再模擬扣掉整筆申請金額後的餘額。申請 1,000、分到 900 時，風險要按帳戶少了 1,000 來算。帳戶各自審核，同一帳戶等前一筆結案再送下一筆。</p>
+<p>Growth 和 Lightning 送出後不能自行修改或撤銷。即使能繼續下單，若審核完成前跌破資格門檻或讓帳戶失敗，申請可能遭拒。遇週末或美國假日要預留時間。後台顯示核准後仍需經收款服務處理。</p>
+<p>首次收款通常需另行完成 Rise 的身分、地址、稅務表單及錢包設定，接受平台邀請並確認帳戶已啟用。可依當地支援情況選擇銀行或加密貨幣轉出。若該地區不支援 Rise，Tradeify 可能安排 Plane。請核對收款方式、費用與幣別。</p>
+<h3>失敗後，先分辨重考和 Funded Reset</h3>
+<p>一般考核重設是回到考核起點。Select 的 50K、100K、150K 若模擬資助帳戶失敗，另有機會在 30 天內購買 Funded Reset，直接取得同尺寸、同出金路線的新資助帳戶。獲利和出金進度全部重來，不能藉此把 Flex 換成 Daily。</p>
+<p>只要該帳戶或相連重設紀錄已有出金，就不能使用。同一歷史最多兩次，第二次貴 10%。本人與同戶都不能有實盤帳戶，還須通過購買及合規限制，價格以後台報價為準。25K、300K、Growth、Lightning 與實盤不在此方案內。</p>
+<div class="pf-links"><a href="https://help.tradeify.co/en/articles/11083796-growth-funded-account-payout-policy" target="_blank" rel="noopener noreferrer">Growth 出金 ↗</a> <a href="https://help.tradeify.co/en/articles/10495932-lightning-funded-account-payout-policy" target="_blank" rel="noopener noreferrer">Lightning 出金 ↗</a> <a href="https://help.tradeify.co/en/articles/11384149-kyc-and-aml-policy" target="_blank" rel="noopener noreferrer">身分驗證 ↗</a> <a href="https://help.tradeify.co/en/articles/12844518-rise-payouts-main-payout-method" target="_blank" rel="noopener noreferrer">Rise 收款流程 ↗</a> <a href="https://help.tradeify.co/en/articles/17780377-funded-reset-faq" target="_blank" rel="noopener noreferrer">資助帳戶重設資格 ↗</a> <a href="https://help.tradeify.co/en/articles/10468256-how-do-i-reset-a-failed-evaluation" target="_blank" rel="noopener noreferrer">重考流程 ↗</a></div>
+        <a class="up" href="#intro">回指南首頁 ↑</a></section>
+<section id="tradeify-spec-tf-elite" class="chapter" data-label="Elite 實盤" data-group="Tradeify">
+        <span class="eyebrow">Tradeify　/　14</span><h2 class="h2">轉實盤會影響同戶所有模擬帳戶</h2>
+        <p>一般 Select、Growth 或 Lightning 在單一帳戶出金 3 次，或上次轉實盤以來各帳戶合計出金 10 次，可進入評估。從未轉過的人從第一次購買起計算。平台還會檢視風控和交易行為，達到次數不保證入選。</p>
+<p>一旦被通知轉入，必須配合。所有考核和模擬資助帳戶關閉，有至少一次成功出金的資助帳戶可轉入，最多 5 戶。末次成功出金之後的進度不帶入。同戶有實盤時不能再開一般考核或操作模擬帳戶。若另收到 Elite-Only 通知，依通知只可走指定 Select 路線，通過即進實盤，不適用一般折扣。</p>
+<table class="study"><caption>Elite 從零餘額起算，無單日虧損限額，口數依官方實盤表單列</caption>
+<thead><tr><th scope="col">原規模</th><th scope="col">日終回撤</th><th scope="col">鎖線餘額</th><th scope="col">起始小型或微型</th><th scope="col">餘額超過回撤額後</th></tr></thead>
+<tbody>
+<tr><th scope="row">25K</th><td data-key="日終回撤">1,500</td><td data-key="鎖線餘額">1,600</td><td data-key="起始小型或微型">1 或 10</td><td data-key="餘額超過回撤額後">1 或 20</td></tr>
+<tr><th scope="row">50K</th><td data-key="日終回撤">2,000</td><td data-key="鎖線餘額">2,100</td><td data-key="起始小型或微型">2 或 20</td><td data-key="餘額超過回撤額後">4 或 40</td></tr>
+<tr><th scope="row">100K</th><td data-key="日終回撤">3,000</td><td data-key="鎖線餘額">3,100</td><td data-key="起始小型或微型">4 或 40</td><td data-key="餘額超過回撤額後">8 或 80</td></tr>
+<tr><th scope="row">150K</th><td data-key="日終回撤">4,500</td><td data-key="鎖線餘額">4,600</td><td data-key="起始小型或微型">6 或 40</td><td data-key="餘額超過回撤額後">12 或 120</td></tr>
+<tr><th scope="row">300K</th><td data-key="日終回撤">6,000</td><td data-key="鎖線餘額">6,100</td><td data-key="起始小型或微型">8 或 60</td><td data-key="餘額超過回撤額後">10 或 100</td></tr>
+</tbody></table>
+<p>實盤表的 25K、150K、300K 口數有部分不符合一般十比一換算。請核對實盤合約及後台授權後再下單。實盤仍盤中檢查回撤，未鎖線前申請可能延至次一工作日，先調高底線再扣款，會壓縮可承受空間。</p>
+<p>每天可申請交易本金以上的利潤，交易者分 80%。若提出後餘額歸零，帳戶關閉。每 30 天至少要有一筆實際成交，掛單未成交不算。實盤失敗後可能須等待最多 4 週才能重新購買。</p>
+<h3>額外獎勵按帳戶分開計</h3>
+<p>每月要有 5 天各獲利至少 250，月底仍留在帳上的利潤須超過獎勵門檻。若提早領走，月底可能不符資格。Select 轉入時若資助期一致性低於 40%，且從未用掉超過四分之三的回撤額，獎勵池可乘 1.5，月上限不變。</p>
+<table class="study"><caption>獎勵池按帳戶計算，分潤前金額</caption>
+<thead><tr><th scope="col">原規模</th><th scope="col">基本池</th><th scope="col">合格加成池</th><th scope="col">月上限</th><th scope="col">月底須超過</th></tr></thead>
+<tbody>
+<tr><th scope="row">25K</th><td data-key="基本池">2,000</td><td data-key="合格加成池">3,000</td><td data-key="月上限">1,000</td><td data-key="月底須超過">1,000</td></tr>
+<tr><th scope="row">50K</th><td data-key="基本池">4,000</td><td data-key="合格加成池">6,000</td><td data-key="月上限">2,000</td><td data-key="月底須超過">2,000</td></tr>
+<tr><th scope="row">100K</th><td data-key="基本池">8,000</td><td data-key="合格加成池">12,000</td><td data-key="月上限">3,000</td><td data-key="月底須超過">3,000</td></tr>
+<tr><th scope="row">150K</th><td data-key="基本池">12,000</td><td data-key="合格加成池">18,000</td><td data-key="月上限">4,500</td><td data-key="月底須超過">4,500</td></tr>
+<tr><th scope="row">300K</th><td data-key="基本池">15,000</td><td data-key="合格加成池">22,500</td><td data-key="月上限">6,000</td><td data-key="月底須超過">6,000</td></tr>
+</tbody></table>
+<p>25K 的獎勵專頁列 1,000，與實盤交易回撤 1,500 不同，月底資格請向平台確認。獎勵同樣分得 80%，每戶獎勵用完即止，帳戶失敗也會失去未領部分。</p>
+<div class="pf-links"><a href="https://help.tradeify.co/en/articles/12969284-tradeify-elite-program" target="_blank" rel="noopener noreferrer">Elite 實盤規則 ↗</a> <a href="https://help.tradeify.co/en/articles/14068315-tradeify-elite-accelerator-reward-pools" target="_blank" rel="noopener noreferrer">實盤獎勵資格 ↗</a></div>
+        <a class="up" href="#intro">回指南首頁 ↑</a></section>
+<section id="tradeify-spec-tf-legacy" class="chapter" data-label="舊帳戶核對" data-group="Tradeify">
+        <span class="eyebrow">Tradeify　/　15</span><h2 class="h2">舊帳戶請依購買日期比對</h2>
+        <p>下列只供舊帳戶核對。不同批次能保留當初條件，重考前先查購買紀錄與帳戶後台，不能把不同年份最有利的條件拼在一起。</p>
+<h3>Select 舊版</h3>
+<p>舊後台的 Select 50K 有保留 2,500 考核目標的帳戶。2026 年 9 月 1 日前購買的標準 25K、50K、100K、150K，Flex 單次上限依序為 1,250、3,000、4,000、5,000，Daily 依序為 600、1,000、1,500、2,500。300K V1 的 Daily 保留線是 305,100，單日上限 3,500。</p>
+<h3>Growth 與 Lightning 舊版</h3>
+<p>2025 年 9 月 12 日美東上午 8 點前的舊版，50K、100K、150K 原口數上限依序為 5、10、15 口小型。舊版 Growth 的出金餘額門檻分別為 52,100、103,600、155,100。下表只看舊版。</p>
+<table class="study"><caption>舊 Growth 各次出金上限</caption>
+<thead><tr><th scope="col">次序</th><th scope="col">50K</th><th scope="col">100K</th><th scope="col">150K</th></tr></thead>
+<tbody>
+<tr><th scope="row">1</th><td data-key="50K">1,500</td><td data-key="100K">2,000</td><td data-key="150K">2,500</td></tr>
+<tr><th scope="row">2</th><td data-key="50K">1,750</td><td data-key="100K">2,500</td><td data-key="150K">3,000</td></tr>
+<tr><th scope="row">3</th><td data-key="50K">2,000</td><td data-key="100K">3,000</td><td data-key="150K">3,500</td></tr>
+<tr><th scope="row">4</th><td data-key="50K">2,250</td><td data-key="100K">3,500</td><td data-key="150K">4,000</td></tr>
+<tr><th scope="row">5</th><td data-key="50K">2,500</td><td data-key="100K">4,000</td><td data-key="150K">4,500</td></tr>
+<tr><th scope="row">6</th><td data-key="50K">3,000</td><td data-key="100K">5,000</td><td data-key="150K">5,500</td></tr>
+<tr><th scope="row">7 起</th><td data-key="50K">25,000</td><td data-key="100K">25,000</td><td data-key="150K">25,000</td></tr>
+</tbody></table>
+<p>同一時間點前的舊 Lightning 每輪都限 20%。100K 第二輪新獲利目標 3,000，第三輪起 2,500。150K 第二輪 4,500，第三輪起 3,000。舊後台 150K 另有日損 3,750、回撤 6,000 版本。2026 年 11 月 23 日前的 Lightning 100K 常見日損 2,500、回撤 4,000。</p>
+<p>2025 年 12 月 3 日前購買的帳戶可能適用 Legacy Live 選項，已在舊實盤方案的交易者依原約執行。</p>
+<div class="pf-links"><a href="https://help.tradeify.co/en/articles/12853921-select-evaluation-accounts" target="_blank" rel="noopener noreferrer">Select 考核 ↗</a> <a href="https://help.tradeify.co/en/articles/12853966-select-flex-and-select-daily-payout-policies" target="_blank" rel="noopener noreferrer">Flex 與 Daily 出金 ↗</a> <a href="https://help.tradeify.co/en/articles/10495915-growth-evaluation-accounts" target="_blank" rel="noopener noreferrer">Growth 考核 ↗</a> <a href="https://help.tradeify.co/en/articles/11083796-growth-funded-account-payout-policy" target="_blank" rel="noopener noreferrer">Growth 出金 ↗</a> <a href="https://help.tradeify.co/en/articles/10495938-lightning-funded-accounts" target="_blank" rel="noopener noreferrer">Lightning 風控 ↗</a> <a href="https://help.tradeify.co/en/articles/10495932-lightning-funded-account-payout-policy" target="_blank" rel="noopener noreferrer">Lightning 出金 ↗</a> <a href="https://help.tradeify.co/en/articles/12969284-tradeify-elite-program" target="_blank" rel="noopener noreferrer">Elite 實盤規則 ↗</a></div>
+        <a class="up" href="#intro">回指南首頁 ↑</a></section>
+<div id="manual-blue" class="manual-head">
+        <span class="eyebrow">平台手冊　/　02</span><h2 class="display">Blue Guardian Futures</h2>
+        <p>下列金額以美元計，K 代表千。先選購買的模式，再對照帳戶大小與使用階段。</p>
+        <nav aria-label="Blue Guardian 章節"><a href="#blue-spec-bg-start">選方案</a><a href="#blue-spec-bg-reserve">Reserve</a><a href="#blue-spec-bg-elite">Elite</a><a href="#blue-spec-bg-zero">Zero</a><a href="#blue-spec-bg-direct">Direct</a><a href="#blue-spec-bg-instant-reserve">Instant Reserve</a><a href="#blue-spec-bg-express">Express 舊戶</a><a href="#blue-spec-bg-trading">持倉與時段</a><a href="#blue-spec-bg-policy">交易限制</a><a href="#blue-spec-bg-fees">購買與重啟</a><a href="#blue-spec-bg-payout">申請出金</a><a href="#blue-spec-bg-live">轉實盤</a></nav><a class="invite" href="#invite-blue">複製 Blue Guardian 邀請碼 ↑</a></div><section id="blue-spec-bg-start" class="chapter" data-label="選方案" data-group="Blue Guardian">
+        <span class="eyebrow">Blue Guardian　/　01</span><h2 class="h2">第一次買，先分清楚哪一關要考什麼</h2>
+        <p>在 Blue Guardian 選 Futures，接著看方案全名。50K 代表起始帳面金額 50,000 美元。考核通過還要等審核、簽署交易員協議，才可操作模擬資助帳戶（Funded）。免考方案省掉考核，仍需簽約並符合出金條件。實盤（Live）另有遴選程序。</p>
+<table class="study">
+<caption>從申請第一筆出金倒推要過的關卡</caption>
+<thead><tr><th scope="col">方案</th><th scope="col">取得方式</th><th scope="col">Funded 出金時間</th><th scope="col">還要檢查</th></tr></thead>
+<tbody>
+<tr><th scope="row">Reserve</th><td data-key="取得方式">單階段</td><td data-key="Funded 出金時間">5 個獲利日</td><td data-key="還要檢查">最多領總利潤的一半</td></tr>
+<tr><th scope="row">Elite</th><td data-key="取得方式">單階段</td><td data-key="Funded 出金時間">首筆交易滿 3 天</td><td data-key="還要檢查">留緩衝、查一致性</td></tr>
+<tr><th scope="row">Zero</th><td data-key="取得方式">單階段</td><td data-key="Funded 出金時間">可每日申請</td><td data-key="還要檢查">盤中追蹤、留緩衝</td></tr>
+<tr><th scope="row">Direct</th><td data-key="取得方式">免考</td><td data-key="Funded 出金時間">達每輪目標</td><td data-key="還要檢查">逐輪查一致性</td></tr>
+<tr><th scope="row">Instant Reserve</th><td data-key="取得方式">免考</td><td data-key="Funded 出金時間">7 個合格日</td><td data-key="還要檢查">留緩衝、日損觸線關戶</td></tr>
+<tr><th scope="row">Express</th><td data-key="取得方式">舊戶單階段</td><td data-key="Funded 出金時間">可每日申請</td><td data-key="還要檢查">留緩衝、每日有上限</td></tr>
+</tbody>
+</table>
+<p>下方所有金額都用美元。25K、50K、100K、150K 分別代表 2.5 萬、5 萬、10 萬、15 萬。口數以「小型／微型」表示，4／40 代表最多 4 口小型或 40 口微型，也能混用成 2 口小型加 20 口微型。口數上限只計同時持有的倉位。</p>
+<h3>下單前先比哪兩條線</h3>
+<p>先找 <strong>最大回撤線</strong>。日終追蹤（EOD）從歷來最高日終餘額扣掉回撤額，盤中追蹤從歷來最高權益扣，連浮盈都算。兩者只上移，盤中碰線都會淘汰。考核的日終追蹤會持續到考核結束。</p>
+<p>再找 <strong>每日虧損限制</strong>。表中「日損」是當天容許的虧損額。「暫停」代表平倉並鎖單至換日。「關戶」則直接失去帳戶。即使日損還有空間，碰到最大回撤線一樣淘汰。</p>
+<aside class="takeaway"><strong>50K 還能承受多少虧損？</strong><p>假設今日開始時餘額 $50,600，最大回撤線已升到 $49,900。就算方案的日損額是 $1,200，帳戶距離淘汰也只有 $700。還得預留手續費與滑價。</p></aside>
+<p>出金前另算兩件事。一致性看本期最佳單日獲利除以本期淨利，虧損日會讓比例上升。緩衝則是出金後必須留下的餘額。以下各表的「保留餘額」已包含起始帳面金額，「申請上限」尚未扣除分潤與處理費。</p>
+<div class="pf-links"><a href="https://blueguardian.com/faq/collections/19810141-futures-plans" target="_blank" rel="noopener noreferrer">官方期貨方案總表 ↗</a> <a href="https://blueguardian.com/faq/articles/18426633-how-blue-guardian-works" target="_blank" rel="noopener noreferrer">開戶流程 ↗</a> <a href="https://blueguardian.com/faq/articles/18426723-what-happens-if-i-break-a-rule" target="_blank" rel="noopener noreferrer">違規後果 ↗</a> <a href="https://blueguardian.com/faq/articles/18426742-futures-contract-limits-and-funded-scaling" target="_blank" rel="noopener noreferrer">持倉與升級 ↗</a> <a href="https://blueguardian.com/faq/articles/18426605-how-payouts-work" target="_blank" rel="noopener noreferrer">出金規則與費用 ↗</a></div>
+        <a class="up" href="#intro">回指南首頁 ↑</a></section>
+<section id="blue-spec-bg-reserve" class="chapter" data-label="Reserve" data-group="Blue Guardian">
+        <span class="eyebrow">Blue Guardian　/　02</span><h2 class="h2">Reserve｜先考獲利分布，再累積五個獲利日</h2>
+        <p>考核看 6% 目標與一致性。標準 50% 版本另給 1 個百分點容差，選較便宜的 40% 版本就按 40% 計。預設無日損，結帳也能選擇加上日損限制來降低價格。考核和 Funded 都可交易新聞。</p>
+<table class="study">
+<caption>Reserve 各規模的考核、風控與出金</caption>
+<thead><tr><th scope="col">規則</th><th scope="col">25K</th><th scope="col">50K</th><th scope="col">100K</th><th scope="col">150K</th></tr></thead>
+<tbody>
+<tr><th scope="row">考核目標</th><td data-key="25K">$1,500</td><td data-key="50K">$3,000</td><td data-key="100K">$6,000</td><td data-key="150K">$9,000</td></tr>
+<tr><th scope="row">日終回撤額</th><td data-key="25K">$1,000</td><td data-key="50K">$2,000</td><td data-key="100K">$3,000</td><td data-key="150K">$4,500</td></tr>
+<tr><th scope="row">選配日損・暫停</th><td data-key="25K">$600</td><td data-key="50K">$1,200</td><td data-key="100K">$1,700</td><td data-key="150K">$3,000</td></tr>
+<tr><th scope="row">考核口數</th><td data-key="25K">2／20</td><td data-key="50K">4／40</td><td data-key="100K">8／80</td><td data-key="150K">12／120</td></tr>
+<tr><th scope="row">資助起始口數</th><td data-key="25K">1／10</td><td data-key="50K">2／20</td><td data-key="100K">3／30</td><td data-key="150K">3／30</td></tr>
+<tr><th scope="row">日終餘額達此鎖線</th><td data-key="25K">$26,100</td><td data-key="50K">$52,100</td><td data-key="100K">$103,100</td><td data-key="150K">$154,600</td></tr>
+<tr><th scope="row">鎖定後淘汰線</th><td data-key="25K">$25,100</td><td data-key="50K">$50,100</td><td data-key="100K">$100,100</td><td data-key="150K">$150,100</td></tr>
+<tr><th scope="row">單個獲利日門檻</th><td data-key="25K">$100</td><td data-key="50K">$150</td><td data-key="100K">$200</td><td data-key="150K">$250</td></tr>
+<tr><th scope="row">第 2 至 5 次所需新增淨利</th><td data-key="25K">$500</td><td data-key="50K">$750</td><td data-key="100K">$1,000</td><td data-key="150K">$1,250</td></tr>
+<tr><th scope="row">每次申請上限</th><td data-key="25K">$1,000</td><td data-key="50K">$2,000</td><td data-key="100K">$2,500</td><td data-key="150K">$3,000</td></tr>
+<tr><th scope="row">資助重啟費</th><td data-key="25K">$299</td><td data-key="50K">$599</td><td data-key="100K">$750</td><td data-key="150K">$899</td></tr>
+</tbody>
+</table>
+<h3>50K 的考核與出金各算一次</h3>
+<p>假設考核淨賺 $3,000，最佳日 $1,500，占 50%。標準版符合一致性，40% 版若最佳日不變，總淨利至少要達 $3,750。比例過高可繼續累積，帳戶仍須守住回撤線。</p>
+<p>到了 Funded，不再查一致性，也沒有指定的出金緩衝。每輪至少 5 個各達門檻的交易日，可不連續。每次最多申請帳上總獲利的 50%，還得看表中上限。核准後天數和新增淨利重算，第 2 至第 5 次要把這輪所有盈虧相抵後再比門檻。</p>
+<aside class="takeaway"><strong>五天達標，為什麼還不能領？</strong><p>50K 若五天各賺 $150，合計 $750，半數只有 $375，還不到最低申請額 $500。若累計 $3,200，半數 $1,600 就在上限內。若上次核准後五天各賺 $200，另一天虧 $300，新增淨利只有 $700，仍差 $50 才符合第二次的門檻。</p></aside>
+<p>考核重置費為當初折後實付的 90%。Funded 的口數會隨日終餘額調整，首次核准出金也會直接鎖定淘汰線。重啟的期限與次數見下方費用說明。</p>
+<div class="pf-links"><a href="https://blueguardian.com/faq/articles/18426756-reserve-account-rules" target="_blank" rel="noopener noreferrer">Reserve 條款 ↗</a> <a href="https://blueguardian.com/faq/articles/18426605-how-payouts-work" target="_blank" rel="noopener noreferrer">出金規則與費用 ↗</a> <a href="https://blueguardian.com/faq/articles/18426742-futures-contract-limits-and-funded-scaling" target="_blank" rel="noopener noreferrer">持倉與升級 ↗</a></div>
+        <a class="up" href="#intro">回指南首頁 ↑</a></section>
+<section id="blue-spec-bg-elite" class="chapter" data-label="Elite" data-group="Blue Guardian">
+        <span class="eyebrow">Blue Guardian　/　03</span><h2 class="h2">Elite｜考核不限最佳日占比，出金才看一致性</h2>
+        <p>Blue Guardian 的 Elite 是單階段方案，與另一家公司 FuturesElite 分開看。考核沒有最低交易天數，最快一天達標後送審。兩階段的口數固定，皆可交易新聞。25K 沒有日損限制，其餘規模觸及日損會暫停。</p>
+<table class="study">
+<caption>Elite 各規模的固定口數與兩級出金上限</caption>
+<thead><tr><th scope="col">規則</th><th scope="col">25K</th><th scope="col">50K</th><th scope="col">100K</th><th scope="col">150K</th></tr></thead>
+<tbody>
+<tr><th scope="row">考核目標</th><td data-key="25K">$1,500</td><td data-key="50K">$3,000</td><td data-key="100K">$6,000</td><td data-key="150K">$9,000</td></tr>
+<tr><th scope="row">日終回撤額</th><td data-key="25K">$1,000</td><td data-key="50K">$2,000</td><td data-key="100K">$3,500</td><td data-key="150K">$5,000</td></tr>
+<tr><th scope="row">日損・暫停</th><td data-key="25K">無</td><td data-key="50K">$1,000</td><td data-key="100K">$2,000</td><td data-key="150K">$3,000</td></tr>
+<tr><th scope="row">固定口數</th><td data-key="25K">1／10</td><td data-key="50K">4／40</td><td data-key="100K">8／80</td><td data-key="150K">12／120</td></tr>
+<tr><th scope="row">鎖線及保留餘額</th><td data-key="25K">$26,100</td><td data-key="50K">$52,100</td><td data-key="100K">$103,600</td><td data-key="150K">$155,100</td></tr>
+<tr><th scope="row">鎖定後淘汰線</th><td data-key="25K">$25,100</td><td data-key="50K">$50,100</td><td data-key="100K">$100,100</td><td data-key="150K">$150,100</td></tr>
+<tr><th scope="row">首筆申請上限</th><td data-key="25K">$1,500</td><td data-key="50K">$2,500</td><td data-key="100K">$3,000</td><td data-key="150K">$4,000</td></tr>
+<tr><th scope="row">第 2 次起上限</th><td data-key="25K">$2,000</td><td data-key="50K">$3,000</td><td data-key="100K">$3,500</td><td data-key="150K">$4,500</td></tr>
+<tr><th scope="row">考核重置費</th><td data-key="25K">$104</td><td data-key="50K">$141</td><td data-key="100K">$223</td><td data-key="150K">$286</td></tr>
+<tr><th scope="row">資助重啟費</th><td data-key="25K">$450</td><td data-key="50K">$750</td><td data-key="100K">$900</td><td data-key="150K">$1,200</td></tr>
+</tbody>
+</table>
+<h3>三天後還要看兩個數字</h3>
+<p>Funded 首筆交易滿 3 天後，該輪最佳日占比須低於 40%。先從餘額扣除表中的保留餘額，再與當次上限取小，至少要能申請 $500。核准出金也會將淘汰線鎖在起始額加 $100。</p>
+<aside class="takeaway"><strong>100K 賺了 $5,000，首筆能領多少？</strong><p>假設最佳日 $1,800，占 36%。餘額 $105,000 減 $103,600 只剩 $1,400 可申請，雖然首筆上限為 $3,000，仍要留足緩衝。</p></aside>
+<div class="pf-links"><a href="https://blueguardian.com/faq/articles/18426760-elite-account-rules" target="_blank" rel="noopener noreferrer">Elite 條款 ↗</a> <a href="https://blueguardian.com/faq/articles/18426605-how-payouts-work" target="_blank" rel="noopener noreferrer">出金規則與費用 ↗</a></div>
+        <a class="up" href="#intro">回指南首頁 ↑</a></section>
+<section id="blue-spec-bg-zero" class="chapter" data-label="Zero" data-group="Blue Guardian">
+        <span class="eyebrow">Blue Guardian　/　04</span><h2 class="h2">Zero｜為什麼考核選日終，資助後卻會追浮盈？</h2>
+        <p>結帳決定三件事。考核回撤選日終或盤中，考核一致性選 30%、40% 或 50%，日損預設沒有也可加選。各選項會影響價格，買後不能改。日損選擇延續至 Funded，但 Funded 一律盤中追蹤，取消一致性。</p>
+<table class="study">
+<caption>Zero 各規模的考核選項與資助門檻</caption>
+<thead><tr><th scope="col">規則</th><th scope="col">25K</th><th scope="col">50K</th><th scope="col">100K</th><th scope="col">150K</th></tr></thead>
+<tbody>
+<tr><th scope="row">考核目標</th><td data-key="25K">$1,500</td><td data-key="50K">$3,000</td><td data-key="100K">$6,000</td><td data-key="150K">$9,000</td></tr>
+<tr><th scope="row">最大回撤額</th><td data-key="25K">$1,000</td><td data-key="50K">$2,000</td><td data-key="100K">$3,000</td><td data-key="150K">$4,500</td></tr>
+<tr><th scope="row">選配日損・暫停</th><td data-key="25K">$600</td><td data-key="50K">$1,200</td><td data-key="100K">$1,700</td><td data-key="150K">$3,000</td></tr>
+<tr><th scope="row">考核口數</th><td data-key="25K">2／20</td><td data-key="50K">4／40</td><td data-key="100K">8／80</td><td data-key="150K">12／120</td></tr>
+<tr><th scope="row">資助起始口數</th><td data-key="25K">1／10</td><td data-key="50K">2／20</td><td data-key="100K">3／30</td><td data-key="150K">3／30</td></tr>
+<tr><th scope="row">資助鎖線權益</th><td data-key="25K">$26,100</td><td data-key="50K">$52,100</td><td data-key="100K">$103,100</td><td data-key="150K">$154,600</td></tr>
+<tr><th scope="row">鎖定後淘汰線</th><td data-key="25K">$25,100</td><td data-key="50K">$50,100</td><td data-key="100K">$100,100</td><td data-key="150K">$150,100</td></tr>
+<tr><th scope="row">出金保留餘額</th><td data-key="25K">$26,100</td><td data-key="50K">$52,100</td><td data-key="100K">$103,100</td><td data-key="150K">$154,600</td></tr>
+<tr><th scope="row">可申請最低 $500 時的餘額</th><td data-key="25K">$26,600</td><td data-key="50K">$52,600</td><td data-key="100K">$103,600</td><td data-key="150K">$155,100</td></tr>
+</tbody>
+</table>
+<h3>考核通過當下，重新檢查風控設定</h3>
+<p>考核沒有最低天數或總時限，仍須符合一致性和閒置期限。考核可以交易新聞，Funded 禁止新聞交易。官方 Zero 條款未列明統一的前後分鐘數，勿沿用 Instant Reserve 的時間窗。考核重置按當時特價計，資助帳戶違規後不能重置或重啟。</p>
+<aside class="takeaway"><strong>50K 的浮盈回吐</strong><p>從 $50,000 開始，盤中權益一度到 $51,700，收盤只剩 $50,500。若是日終追蹤考核，隔日底線為 $48,500。若是資助帳戶，當天盤中已把底線推上 $49,700，收盤只剩 $800 空間。</p></aside>
+<h3>每日可申請，仍有單日淨利限制</h3>
+<p>超出保留餘額的部分可每天申請，單次最低 $500，常規申請無金額上限。所有規模的 Funded 單戶單日淨利一到 $8,000 就會觸發特殊處理，超出部分不保留。</p>
+<p>平台會寄信要求選擇。領款時每個達標帳戶按 $8,000 × 50% × 90% 算得 $3,600，所有 Zero 資助帳戶關閉，等 30 天才能再買考核。選轉實盤則合併 Zero 資助帳戶。兩條路都不能繼續原有的模擬帳戶，轉入金額及獎金差異見下方實盤章節。</p>
+<div class="pf-links"><a href="https://blueguardian.com/faq/articles/18446026-zero-account-rules" target="_blank" rel="noopener noreferrer">Zero 條款 ↗</a> <a href="https://blueguardian.com/faq/articles/18446728-zero-path-to-live" target="_blank" rel="noopener noreferrer">Zero 轉 Live ↗</a> <a href="https://blueguardian.com/faq/articles/18426742-futures-contract-limits-and-funded-scaling" target="_blank" rel="noopener noreferrer">持倉與升級 ↗</a> <a href="https://blueguardian.com/faq/articles/18426605-how-payouts-work" target="_blank" rel="noopener noreferrer">出金規則與費用 ↗</a></div>
+        <a class="up" href="#intro">回指南首頁 ↑</a></section>
+<section id="blue-spec-bg-direct" class="chapter" data-label="Direct" data-group="Blue Guardian">
+        <span class="eyebrow">Blue Guardian　/　05</span><h2 class="h2">Direct｜免考核，每次出金重新算獲利目標</h2>
+        <p>簽約後從 Funded 開始。沒有考核階段與指定出金緩衝，仍要遵守日損和日終回撤。口數固定，可以交易新聞。出金要同時通過本輪淨利目標與最佳日占比兩項檢查。</p>
+<table class="study">
+<caption>Direct 各規模的獲利門檻與出金上限</caption>
+<thead><tr><th scope="col">規則</th><th scope="col">25K</th><th scope="col">50K</th><th scope="col">100K</th><th scope="col">150K</th></tr></thead>
+<tbody>
+<tr><th scope="row">日終回撤額</th><td data-key="25K">$1,500</td><td data-key="50K">$2,000</td><td data-key="100K">$3,500</td><td data-key="150K">$4,500</td></tr>
+<tr><th scope="row">日損・暫停</th><td data-key="25K">$1,000</td><td data-key="50K">$1,250</td><td data-key="100K">$2,500</td><td data-key="150K">$3,000</td></tr>
+<tr><th scope="row">固定口數</th><td data-key="25K">1／10</td><td data-key="50K">4／40</td><td data-key="100K">8／80</td><td data-key="150K">12／120</td></tr>
+<tr><th scope="row">日終餘額達此鎖線</th><td data-key="25K">$26,600</td><td data-key="50K">$52,100</td><td data-key="100K">$103,600</td><td data-key="150K">$154,600</td></tr>
+<tr><th scope="row">鎖定後淘汰線</th><td data-key="25K">$25,100</td><td data-key="50K">$50,100</td><td data-key="100K">$100,100</td><td data-key="150K">$150,100</td></tr>
+<tr><th scope="row">首次所需淨利</th><td data-key="25K">$1,500</td><td data-key="50K">$3,000</td><td data-key="100K">$6,000</td><td data-key="150K">$9,000</td></tr>
+<tr><th scope="row">第 2 次起每輪淨利</th><td data-key="25K">$1,000</td><td data-key="50K">$2,000</td><td data-key="100K">$4,000</td><td data-key="150K">$6,000</td></tr>
+<tr><th scope="row">第 1 至 3 次申請上限</th><td data-key="25K">$1,000</td><td data-key="50K">$2,000</td><td data-key="100K">$2,500</td><td data-key="150K">$3,000</td></tr>
+<tr><th scope="row">第 4 次起申請上限</th><td data-key="25K">$1,000</td><td data-key="50K">$2,500</td><td data-key="100K">$3,000</td><td data-key="150K">$3,500</td></tr>
+</tbody>
+</table>
+<h3>看清三個不同的切換點</h3>
+<p>首次最佳日占比要低於 20%，第二次低於 25%，第三次起低於 30%。每次申請後重算淨利和占比。淨利門檻從第二次就降低，單次上限到第四次才換檔，25K 的上限則不變。最低申請額 $500，出金核准後淘汰線也會固定。</p>
+<aside class="takeaway"><strong>50K 第一次賺 $3,000，為什麼按鈕還沒開？</strong><p>若最佳日 $750，占比 25%，仍高於第一輪要求。在最佳日不變的前提下，總淨利要超過 $3,750 才低於 20%。若達到 $4,000，占比降至 18.75%，第一筆最多申請 $2,000。第二輪再從頭累積 $2,000，還要另算該輪的一致性。</p></aside>
+<div class="pf-links"><a href="https://blueguardian.com/faq/articles/18426769-direct-account-rules" target="_blank" rel="noopener noreferrer">Direct 條款 ↗</a> <a href="https://blueguardian.com/faq/articles/18426605-how-payouts-work" target="_blank" rel="noopener noreferrer">出金規則與費用 ↗</a></div>
+        <a class="up" href="#intro">回指南首頁 ↑</a></section>
+<section id="blue-spec-bg-instant-reserve" class="chapter" data-label="Instant Reserve" data-group="Blue Guardian">
+        <span class="eyebrow">Blue Guardian　/　06</span><h2 class="h2">Instant Reserve｜只有 50K，觸及日損直接關戶</h2>
+        <p>一次付 $350，不適用折扣碼或多帳戶折扣。免考核，簽約後直接進模擬資助帳戶。沒有獲利目標與一致性要求，口數固定為 4 小型或 40 微型。重大新聞公布前 2 分鐘至公布後 2 分鐘禁止交易。</p>
+<table class="study">
+<caption>Instant Reserve 50K 的三組門檻</caption>
+<thead><tr><th scope="col">項目</th><th scope="col">條件</th><th scope="col">怎麼判斷</th></tr></thead>
+<tbody>
+<tr><th scope="row">單日虧損</th><td data-key="條件">$1,500</td><td data-key="怎麼判斷">一旦觸及便關戶，換日不會恢復</td></tr>
+<tr><th scope="row">日終回撤</th><td data-key="條件">$2,500</td><td data-key="怎麼判斷">從 $47,500 開始追蹤</td></tr>
+<tr><th scope="row">停止上移</th><td data-key="條件">日終 $52,500</td><td data-key="怎麼判斷">固定在 $50,000，核准出金也會鎖線</td></tr>
+<tr><th scope="row">每輪合格日</th><td data-key="條件">7 天</td><td data-key="怎麼判斷">單日賺至少 $250 且日終餘額高於 $50,000</td></tr>
+<tr><th scope="row">保留餘額</th><td data-key="條件">$51,500</td><td data-key="怎麼判斷">每輪至少可申請 $500 才能送件</td></tr>
+<tr><th scope="row">單次上限</th><td data-key="條件">$2,500</td><td data-key="怎麼判斷">領滿時帳上至少要有 $54,000</td></tr>
+</tbody>
+</table>
+<h3>七天都賺錢仍可能有兩個缺口</h3>
+<p>先查天數。若前一天跌至 $49,500，今天賺 $350，收在 $49,850，仍未高於起始額，今天不計。出金後要重新累積七天。</p>
+<aside class="takeaway"><strong>再查可申請金額</strong><p>若從 $50,000 開始，七天各賺 $250，雖然全都合格，餘額 $51,750 扣掉保留餘額只剩 $250，還差 $250 才到最低申請門檻。升至 $53,000 時可申請 $1,500。</p></aside>
+<div class="pf-links"><a href="https://blueguardian.com/faq/articles/18698607-instant-reserve-account-rules" target="_blank" rel="noopener noreferrer">Instant Reserve 條款 ↗</a> <a href="https://blueguardian.com/faq/articles/18426605-how-payouts-work" target="_blank" rel="noopener noreferrer">出金規則與費用 ↗</a></div>
+        <a class="up" href="#intro">回指南首頁 ↑</a></section>
+<section id="blue-spec-bg-express" class="chapter" data-label="Express 舊戶" data-group="Blue Guardian">
+        <span class="eyebrow">Blue Guardian　/　07</span><h2 class="h2">Express｜2026 年 11 月 16 日起停售</h2>
+        <p>這一節給仍持有 Express 的舊戶。單階段考核的最佳日占比必須低於 40%，剛好 40% 還要再累積。轉入 Funded 後不查一致性，口數改為分級。兩階段均可交易新聞。</p>
+<table class="study">
+<caption>Express 舊戶的日損差異、每日申請額與重置費</caption>
+<thead><tr><th scope="col">規則</th><th scope="col">25K</th><th scope="col">50K</th><th scope="col">100K</th><th scope="col">150K</th></tr></thead>
+<tbody>
+<tr><th scope="row">考核目標</th><td data-key="25K">$1,500</td><td data-key="50K">$3,000</td><td data-key="100K">$6,000</td><td data-key="150K">$9,000</td></tr>
+<tr><th scope="row">日終回撤額</th><td data-key="25K">$1,000</td><td data-key="50K">$2,000</td><td data-key="100K">$2,500</td><td data-key="150K">$3,500</td></tr>
+<tr><th scope="row">考核日損・暫停</th><td data-key="25K">無</td><td data-key="50K">$1,000</td><td data-key="100K">$1,250</td><td data-key="150K">$1,750</td></tr>
+<tr><th scope="row">資助日損・暫停</th><td data-key="25K">$500</td><td data-key="50K">$1,000</td><td data-key="100K">$1,250</td><td data-key="150K">$1,750</td></tr>
+<tr><th scope="row">考核口數</th><td data-key="25K">1／10</td><td data-key="50K">4／40</td><td data-key="100K">8／80</td><td data-key="150K">12／120</td></tr>
+<tr><th scope="row">資助起始口數</th><td data-key="25K">1／10</td><td data-key="50K">2／20</td><td data-key="100K">3／30</td><td data-key="150K">3／30</td></tr>
+<tr><th scope="row">鎖線及保留餘額</th><td data-key="25K">$26,100</td><td data-key="50K">$52,100</td><td data-key="100K">$102,600</td><td data-key="150K">$153,600</td></tr>
+<tr><th scope="row">鎖定後淘汰線</th><td data-key="25K">$25,100</td><td data-key="50K">$50,100</td><td data-key="100K">$100,100</td><td data-key="150K">$150,100</td></tr>
+<tr><th scope="row">每日申請上限</th><td data-key="25K">$600</td><td data-key="50K">$1,100</td><td data-key="100K">$1,500</td><td data-key="150K">$2,500</td></tr>
+<tr><th scope="row">最低申請額</th><td data-key="25K">$250</td><td data-key="50K">$250</td><td data-key="100K">$500</td><td data-key="150K">$500</td></tr>
+<tr><th scope="row">考核重置費</th><td data-key="25K">$72</td><td data-key="50K">$121</td><td data-key="100K">$191</td><td data-key="150K">$261</td></tr>
+<tr><th scope="row">資助重啟費</th><td data-key="25K">$180</td><td data-key="50K">$330</td><td data-key="100K">$450</td><td data-key="150K">$750</td></tr>
+</tbody>
+</table>
+<p>第一次申請先扣掉保留餘額，再看每日額度。核准後也會鎖定淘汰線。從第二次起，每次還要新增至少上一筆出金額一半的利潤。</p>
+<aside class="takeaway"><strong>25K 轉資助當天要記得開日損提醒</strong><p>25K 考核沒有日損限制，資助後卻有 $500。若上次申請 $600，這次至少要新增 $300，且保留 $26,100 以後還有至少 $250 可申請。</p></aside>
+<div class="pf-links"><a href="https://blueguardian.com/faq/articles/18426764-express-account-rules" target="_blank" rel="noopener noreferrer">Express 舊戶條款 ↗</a> <a href="https://blueguardian.com/faq/articles/18426742-futures-contract-limits-and-funded-scaling" target="_blank" rel="noopener noreferrer">持倉與升級 ↗</a> <a href="https://blueguardian.com/faq/articles/18426605-how-payouts-work" target="_blank" rel="noopener noreferrer">出金規則與費用 ↗</a></div>
+        <a class="up" href="#intro">回指南首頁 ↑</a></section>
+<section id="blue-spec-bg-trading" class="chapter" data-label="持倉與時段" data-group="Blue Guardian">
+        <span class="eyebrow">Blue Guardian　/　08</span><h2 class="h2">開始交易前，確認可用口數、交易時段與成本</h2>
+        <h3>考核過關，口數可能變少</h3>
+<p>Reserve、Zero 和 Express 的資助額度按日終餘額相對起始金額的增幅調整。升級看收盤結果，盤中浮盈不會提前增加額度。回落或出金之後若跌回上一級，額度也可能下調。Elite、Direct、Instant Reserve 使用各自表中的固定口數。</p>
+<table class="study">
+<caption>資助階段最多可同時持有的小型／微型口數</caption>
+<thead><tr><th scope="col">日終利潤</th><th scope="col">25K</th><th scope="col">50K</th><th scope="col">100K</th><th scope="col">150K</th></tr></thead>
+<tbody>
+<tr><th scope="row">未滿 $1,500</th><td data-key="25K">1／10</td><td data-key="50K">2／20</td><td data-key="100K">3／30</td><td data-key="150K">3／30</td></tr>
+<tr><th scope="row">達 $1,500</th><td data-key="25K">2／20</td><td data-key="50K">3／30</td><td data-key="100K">4／40</td><td data-key="150K">4／40</td></tr>
+<tr><th scope="row">達 $2,000</th><td data-key="25K">2／20</td><td data-key="50K">4／40</td><td data-key="100K">5／50</td><td data-key="150K">5／50</td></tr>
+<tr><th scope="row">達 $3,000</th><td data-key="25K">2／20</td><td data-key="50K">4／40</td><td data-key="100K">8／80</td><td data-key="150K">8／80</td></tr>
+<tr><th scope="row">達 $4,500</th><td data-key="25K">2／20</td><td data-key="50K">4／40</td><td data-key="100K">8／80</td><td data-key="150K">12／120</td></tr>
+</tbody>
+</table>
+<p>以 50K Reserve 為例，考核時上限 4 口小型，剛取得 Funded 時降至 2 口。若日終 $51,600，下一級可到 3 口。若只想再加微型，手上已有 2 口小型時，最多還能加 10 口微型。</p>
+<h3>把紐約時間換成台灣時間</h3>
+<p>新開期貨帳戶用 NinjaTrader（Tradovate）。平台交易時段仍受各商品及假日提早收盤限制。下表的三個事件按同一天紐約下午排列，換算後都在台灣隔天早上。</p>
+<table class="study">
+<caption>一般交易日的自動平倉、換日與重新開放</caption>
+<thead><tr><th scope="col">事件</th><th scope="col">紐約</th><th scope="col">台灣・美國夏令</th><th scope="col">台灣・美國冬令</th></tr></thead>
+<tbody>
+<tr><th scope="row">自動平倉</th><td data-key="紐約">16 時 10 分</td><td data-key="台灣・美國夏令">04 時 10 分</td><td data-key="台灣・美國冬令">05 時 10 分</td></tr>
+<tr><th scope="row">換日、重設日損</th><td data-key="紐約">17 時</td><td data-key="台灣・美國夏令">05 時</td><td data-key="台灣・美國冬令">06 時</td></tr>
+<tr><th scope="row">新時段開始</th><td data-key="紐約">18 時</td><td data-key="台灣・美國夏令">06 時</td><td data-key="台灣・美國冬令">07 時</td></tr>
+</tbody>
+</table>
+<p>自動平倉本身不算違規，但成交損益照算，不能留倉跨過休市。日損暫停會在換日時解除，等到新時段才能再下單。台灣午夜的交易仍可能跟前一晚算在同一個獲利日。</p>
+<div class="pf-links"><a href="https://blueguardian.com/faq/articles/18426742-futures-contract-limits-and-funded-scaling" target="_blank" rel="noopener noreferrer">持倉與升級 ↗</a> <a href="https://blueguardian.com/faq/articles/18426740-trading-platforms" target="_blank" rel="noopener noreferrer">交易軟體 ↗</a> <a href="https://blueguardian.com/faq/articles/18426727-trading-hours-and-the-trading-day" target="_blank" rel="noopener noreferrer">交易時間 ↗</a></div>
+<h3>一點、一跳和一筆來回差多少</h3>
+<p>以下四種指數期貨每跳都是 0.25 點。來回一次要算進場與出場兩邊，各口數分別計費。</p>
+<table class="study">
+<caption>每口合約的美元損益與成本，不含滑價</caption>
+<thead><tr><th scope="col">商品</th><th scope="col">每跳</th><th scope="col">每點</th><th scope="col">單邊成本</th><th scope="col">來回成本</th></tr></thead>
+<tbody>
+<tr><th scope="row">MNQ 微型那指</th><td data-key="每跳">$0.50</td><td data-key="每點">$2</td><td data-key="單邊成本">$0.95</td><td data-key="來回成本">$1.90</td></tr>
+<tr><th scope="row">NQ 小型那指</th><td data-key="每跳">$5</td><td data-key="每點">$20</td><td data-key="單邊成本">$2.88</td><td data-key="來回成本">$5.76</td></tr>
+<tr><th scope="row">MES 微型標普</th><td data-key="每跳">$1.25</td><td data-key="每點">$5</td><td data-key="單邊成本">$0.80</td><td data-key="來回成本">$1.60</td></tr>
+<tr><th scope="row">ES 小型標普</th><td data-key="每跳">$12.50</td><td data-key="每點">$50</td><td data-key="單邊成本">$2.88</td><td data-key="來回成本">$5.76</td></tr>
+</tbody>
+</table>
+<aside class="takeaway"><strong>兩口 MNQ 走了 10 點</strong><p>順向毛利是 2 口 × 10 點 × $2，共 $40。來回成本 $3.80，淨利 $36.20。反向 10 點時連同成本虧損 $43.80。碰到新聞跳價，實際成交價還可能更差。</p></aside>
+<div class="pf-links"><a href="https://blueguardian.com/faq/articles/18426753-futures-instruments-codes-and-costs" target="_blank" rel="noopener noreferrer">商品與單邊成本 ↗</a></div>
+        <a class="up" href="#intro">回指南首頁 ↑</a></section>
+<section id="blue-spec-bg-policy" class="chapter" data-label="交易限制" data-group="Blue Guardian">
+        <span class="eyebrow">Blue Guardian　/　09</span><h2 class="h2">什麼交易會影響出金？</h2>
+        <h3>下單前先把最大虧損寫清楚</h3>
+<p>官方允許心中設定停損，但每筆交易都要事先界定風險，不能依賴帳戶淘汰線代替停損。可承擔的虧損最多是該筆預期獲利的 5 倍，不能把停損往擴大風險的方向移。例如，若目標為 8 跳，停損距離最多 40 跳。這是平台上限，並非建議的交易比例。</p>
+<p>禁止虧損後加大部位企圖一次賺回的馬丁格爾操作。忽大忽小的口數或孤注一擲的交易也可能觸發審查。距 CME 漲跌幅限制 2% 以內禁止交易，須看當日商品、合約月份及時段對應的限制。</p>
+<h3>複製交易與對沖的界線</h3>
+<p>只能在本人合法擁有的帳戶間複製，包括外部帳戶，且外部平台也須允許。不能跟單他人、訊號群或代操。期貨帳戶禁止用同商品或高度相關商品持有相反方向部位來抵銷風險，同一帳戶與跨帳戶都適用。</p>
+<p>禁止全自動機器人及 AI 代操。半自動工具須有人主動監控並親自管理，禁止每天超過 200 筆交易的自動化系統。禁止利用報價延遲、模擬成交偏差或重複掛單操弄成交。考核與資助期間，持倉未滿 10 秒的交易貢獻的獲利須低於總獲利的 50%，違規利潤可能遭扣除。</p>
+<aside class="takeaway"><strong>能下單不代表一定通過審查</strong><p>交易平台可能先接受指令，風控人員之後才查到問題。違規可能導致考核不通過、撤銷利潤、拒絕出金，甚至關閉關聯帳戶。</p></aside>
+<div class="pf-links"><a href="https://blueguardian.com/faq/articles/18426719-prohibited-trading-strategies" target="_blank" rel="noopener noreferrer">交易限制 ↗</a> <a href="https://blueguardian.com/faq/articles/18426726-futures-risk-management-rules" target="_blank" rel="noopener noreferrer">期貨風控 ↗</a> <a href="https://blueguardian.com/faq/articles/18426723-what-happens-if-i-break-a-rule" target="_blank" rel="noopener noreferrer">違規後果 ↗</a></div>
+        <a class="up" href="#intro">回指南首頁 ↑</a></section>
+<section id="blue-spec-bg-fees" class="chapter" data-label="購買與重啟" data-group="Blue Guardian">
+        <span class="eyebrow">Blue Guardian　/　10</span><h2 class="h2">買一次要付哪些費用，失敗後還能繼續嗎？</h2>
+        <h3>先確認取得和維持帳戶的資格</h3>
+<p>官方 FAQ 要求年滿 18 歲，國籍與居住地均須符合期貨和支付合作方的限制。用本人法定姓名、本人付款方式及正確帳單地址，切勿借卡。使用自己的設備，不與其他交易員共用電腦、登入帳號或共用 VPS。</p>
+<p>一般情況下可購買多個考核，同一人同時可交易的期貨 Funded 合計最多 5 戶，免考帳戶也算。例如，若已有 3 個 Reserve 與 2 個 Zero，新通過的一戶須排隊等空位。轉實盤後另有限制。</p>
+<p>Zero 考核與資助帳戶連續 10 天無交易會關閉。其他期貨考核每 10 個日曆日至少交易一次。2026 年 10 月 10 日起升級的 Funded 也是 10 個日曆日，之前升級的為 7 天。單純登入不算交易。</p>
+<div class="pf-links"><a href="https://blueguardian.com/faq/articles/18426607-who-can-sign-up-age-and-restricted-countries" target="_blank" rel="noopener noreferrer">地區與年齡 ↗</a> <a href="https://blueguardian.com/faq/articles/18426721-account-rules-ownership-devices-and-fair-use" target="_blank" rel="noopener noreferrer">設備規範 ↗</a> <a href="https://blueguardian.com/faq/articles/18426641-how-many-accounts-can-i-have" target="_blank" rel="noopener noreferrer">帳戶上限 ↗</a> <a href="https://blueguardian.com/faq/articles/18426606-account-inactivity-rule" target="_blank" rel="noopener noreferrer">閒置期限 ↗</a></div>
+<h3>把初購、重置、重啟分開算</h3>
+<p>新購期貨方案一次收費，沒有月租、續約或通過考核後的開通費。除固定價的 Instant Reserve 外，先選定規模、日損、回撤及一致性選項，再看結帳總額。多戶折扣按方案區分，Zero 有獨立條件。活動或邀請碼能否使用，請看送出前的實際折抵金額。</p>
+<p>期貨費用原則上不退，轉實盤時仍有效的帳戶才可能有例外。若考核違規，重置代表重新開始考核。若 Funded 已經失敗，重啟則是在符合條件時付費恢復資助資格。</p>
+<table class="study">
+<caption>失敗後的處理方式，各規模固定費列在相應方案表</caption>
+<thead><tr><th scope="col">方案</th><th scope="col">考核重置</th><th scope="col">資助階段</th></tr></thead>
+<tbody>
+<tr><th scope="row">Reserve</th><td data-key="考核重置">原折後實付 × 90%</td><td data-key="資助階段">首次出金前可申請重啟</td></tr>
+<tr><th scope="row">Elite、Express</th><td data-key="考核重置">按規模固定收費</td><td data-key="資助階段">首次出金前可申請重啟</td></tr>
+<tr><th scope="row">Zero</th><td data-key="考核重置">按當前考核售價</td><td data-key="資助階段">無法重啟</td></tr>
+<tr><th scope="row">Direct、Instant Reserve</th><td data-key="考核重置">免考核</td><td data-key="資助階段">方案頁未列付費重啟條件，先詢問客服</td></tr>
+</tbody>
+</table>
+<p>可重啟的三種方案均須在違規後 30 個日曆日內購買，每戶最多兩次，下一個交易時段開始才恢復。以 50K Reserve 假設原實付 $100 為例，考核重置是 $90，資助重啟則是 $599。兩項費用適用階段不同。</p>
+<div class="pf-links"><a href="https://blueguardian.com/faq/articles/18426640-paying-for-your-account-methods-card-rules-and-refunds" target="_blank" rel="noopener noreferrer">付款與退款 ↗</a> <a href="https://blueguardian.com/faq/articles/18426642-futures-bundle-discounts" target="_blank" rel="noopener noreferrer">多帳戶折扣 ↗</a> <a href="https://blueguardian.com/faq/articles/18426756-reserve-account-rules" target="_blank" rel="noopener noreferrer">Reserve 條款 ↗</a> <a href="https://blueguardian.com/faq/articles/18426760-elite-account-rules" target="_blank" rel="noopener noreferrer">Elite 條款 ↗</a> <a href="https://blueguardian.com/faq/articles/18426764-express-account-rules" target="_blank" rel="noopener noreferrer">Express 舊戶條款 ↗</a> <a href="https://blueguardian.com/faq/articles/18446026-zero-account-rules" target="_blank" rel="noopener noreferrer">Zero 條款 ↗</a></div>
+        <a class="up" href="#intro">回指南首頁 ↑</a></section>
+<section id="blue-spec-bg-payout" class="chapter" data-label="申請出金" data-group="Blue Guardian">
+        <span class="eyebrow">Blue Guardian　/　11</span><h2 class="h2">從出金按鈕到收款，還有哪幾步？</h2>
+        <h3>第一步，完成身分與收款設定</h3>
+<p>首次出金前到後台 Verification 完成 KYC 身分驗證。準備有效照片證件、即時自拍及三個月內載明完整地址的證明，例如銀行對帳單。用自己的設備與平常網路操作，收款人須和帳戶持有人相同。</p>
+<p>加密貨幣單筆上限 $1,000，超過須用 Rise。先註冊並驗證 Rise，在後台 Settings 的 Payout method 加入 Rise、接受邀請，再去 Payouts 申請。Rise 本身沒有額外單次上限，仍受方案額度限制。</p>
+<h3>第二步，把可申請金額和可能入帳金額分開</h3>
+<p>一般最低申請 $500，Express 舊戶 25K 和 50K 降為 $250。期貨分潤給交易員 90%，平台另收每次 3% 處理費。</p>
+<aside class="takeaway"><strong>以 Reserve 50K 可申請 $1,600 為例</strong><p>申請額超過 $1,000，要先設定 Rise。按 90% 試算分潤為 $1,440，還有處理費。實際扣款基準及匯兌成本請看收款明細，不能直接把申請額當成入帳金額。</p></aside>
+<h3>第三步，等審核並重算剩餘風險</h3>
+<p>一般符合條件的申請按官方說明在 24 個工作小時內處理，週末及假日不處理。若收到 KYT 口頭評估通知，要在 48 小時內用電腦版 Chrome 親自回答交易問題，可以使用熟悉的語言。評估審查中，待撥款項會暫停。</p>
+<p>核准後先看新餘額、最新淘汰線與口數。資助帳戶出金後，淘汰線會鎖在起始額加 $100，Instant Reserve 則鎖在起始額。若 50K Reserve 出金後只剩 $50,600，距 $50,100 僅有 $500，即使上一輪能承受更大波動，這一輪也得重新計算。</p>
+<div class="pf-links"><a href="https://blueguardian.com/faq/articles/18426598-kyc-verification-what-you-need-and-when" target="_blank" rel="noopener noreferrer">身分驗證 ↗</a> <a href="https://blueguardian.com/faq/articles/18426605-how-payouts-work" target="_blank" rel="noopener noreferrer">出金規則與費用 ↗</a> <a href="https://blueguardian.com/faq/articles/18960649-kyt-assessment-what-it-is-and-how-it-works" target="_blank" rel="noopener noreferrer">KYT 口頭評估 ↗</a></div>
+        <a class="up" href="#intro">回指南首頁 ↑</a></section>
+<section id="blue-spec-bg-live" class="chapter" data-label="轉實盤" data-group="Blue Guardian">
+        <span class="eyebrow">Blue Guardian　/　12</span><h2 class="h2">接到 Live 邀請，先確認哪一筆錢會轉入</h2>
+        <p>平台的風控團隊會依交易紀律、風險管理及過去紀錄決定是否邀請，沒有保證轉實盤的固定出金次數。Zero 還有單日淨利 $8,000 的特殊觸發條件。收到正式邀請後，原資助帳戶會關閉，請先確認待撥款、分配額與獎金的分別。</p>
+<table class="study">
+<caption>沒有待撥出金時，每戶對應的基礎 Live 分配額</caption>
+<thead><tr><th scope="col">規則</th><th scope="col">25K</th><th scope="col">50K</th><th scope="col">100K</th><th scope="col">150K</th></tr></thead>
+<tbody>
+<tr><th scope="row">每個合格帳戶</th><td data-key="25K">$1,000</td><td data-key="50K">$2,000</td><td data-key="100K">$3,000</td><td data-key="150K">$4,500</td></tr>
+</tbody>
+</table>
+<h3>一般路徑與 Zero 的差別</h3>
+<p>Elite、Reserve、Direct 及 Instant Reserve 走一般路徑。每個至少領過一次出金的合格帳戶依上表合併，官方也把 Express 舊戶列入試算。單個 Live 帳戶最高 $15,000，超過時可能拆為兩戶。若有待撥款，可選領走或直接作為起始額，不能再把基礎分配額加上去。</p>
+<p>一般路徑無待撥款時，可於收到邀請時選擇一次性 Live Buyout，按合併分配額的 50% 領取現金，每人限一次。例如兩戶合格的 50K 合計分配額 $4,000，若接受現金方案為 $2,000。</p>
+<p>Zero 合併分配額上限 $15,000，若有待撥款，專頁列為用待撥款取代基礎分配額。例如，若只有一戶 50K，平常受邀且沒有待撥款時按 $2,000 計。因單日達 $8,000 而受邀，專頁則以 $3,600 轉入為例。</p>
+<aside class="takeaway"><strong>Zero 的獎金說明有兩種版本</strong><p>官方 Zero 方案頁按帳戶規模列出 $1,000 或 $1,500 獎金，轉實盤專頁則按起始額分兩次發放。下表依轉實盤專頁整理。接受前請平台書面確認轉入額與獎金條件，別把兩種說法加在一起。</p></aside>
+<div class="pf-links"><a href="https://blueguardian.com/faq/articles/18426777-elite-reserve-direct-path-to-live" target="_blank" rel="noopener noreferrer">一般 Live 規則 ↗</a> <a href="https://blueguardian.com/faq/articles/18446026-zero-account-rules" target="_blank" rel="noopener noreferrer">Zero 條款 ↗</a> <a href="https://blueguardian.com/faq/articles/18446728-zero-path-to-live" target="_blank" rel="noopener noreferrer">Zero 轉 Live ↗</a></div>
+<table class="study">
+<caption>實盤的風控與獎金條件</caption>
+<thead><tr><th scope="col">項目</th><th scope="col">一般路徑</th><th scope="col">Zero 路徑</th></tr></thead>
+<tbody>
+<tr><th scope="row">最大回撤</th><td data-key="一般路徑">開戶時固定</td><td data-key="Zero 路徑">依最高日終餘額上移</td></tr>
+<tr><th scope="row">日損與一致性</th><td data-key="一般路徑">皆無</td><td data-key="Zero 路徑">皆無</td></tr>
+<tr><th scope="row">出金與分潤</th><td data-key="一般路徑">可每日申請，無上限，90%</td><td data-key="Zero 路徑">可每日申請，90%</td></tr>
+<tr><th scope="row">新聞與對沖</th><td data-key="一般路徑">可交易新聞，禁對沖</td><td data-key="Zero 路徑">可交易新聞，禁對沖</td></tr>
+<tr><th scope="row">獎金觸發</th><td data-key="一般路徑">首次升級，累積淨利達分配額的 1、2、3 倍</td><td data-key="Zero 路徑">累積交易利潤提款達起始額的 1、2 倍</td></tr>
+<tr><th scope="row">每次獎金</th><td data-key="一般路徑">分配額的 25%</td><td data-key="Zero 路徑">起始額的 50%</td></tr>
+</tbody>
+</table>
+<p>Zero 實盤利潤達 Live 分配額時，或在此前提出出金申請時，淘汰線會鎖在實盤起始額加 $100。兩條路徑的獎金都要先有 20 個單日淨利達起始額 0.5% 的獲利日，並至少提領兩次交易利潤。提領本金或獎金不計。</p>
+<table class="study">
+<caption>實盤口數看合併分配額，與原本考核口數分開</caption>
+<thead><tr><th scope="col">官方分級區間</th><th scope="col">小型／微型口數</th></tr></thead>
+<tbody>
+<tr><th scope="row">至 $2,000</th><td data-key="小型／微型口數">2／20</td></tr>
+<tr><th scope="row">$2,000 至 $4,500</th><td data-key="小型／微型口數">4／40</td></tr>
+<tr><th scope="row">$4,500 至 $6,500</th><td data-key="小型／微型口數">6／60</td></tr>
+<tr><th scope="row">$6,500 至 $9,500</th><td data-key="小型／微型口數">8／80</td></tr>
+<tr><th scope="row">$9,500 至 $15,000</th><td data-key="小型／微型口數">10／100</td></tr>
+</tbody>
+</table>
+<p>官方區間在交界值有重疊，遇到剛好壓線時要看平台核定口數。部分高波動商品上限更低。一般實盤路徑另規定，同住家人在你操作實盤期間不得交易 Blue Guardian 模擬期貨帳戶。</p>
+<p>選擇領走待撥款、接受現金買斷或實盤違規後，通常要等 30 天才能買新考核，之後同時只能交易一個期貨資助帳戶。實盤違規不能付費重啟，未解鎖獎金會失效，重複冒險違規可能延長等待期。</p>
+<div class="pf-links"><a href="https://blueguardian.com/faq/articles/18426777-elite-reserve-direct-path-to-live" target="_blank" rel="noopener noreferrer">一般 Live 規則 ↗</a> <a href="https://blueguardian.com/faq/articles/18446728-zero-path-to-live" target="_blank" rel="noopener noreferrer">Zero 轉 Live ↗</a> <a href="https://blueguardian.com/faq/articles/18426641-how-many-accounts-can-i-have" target="_blank" rel="noopener noreferrer">帳戶上限 ↗</a></div>
+        <a class="up" href="#intro">回指南首頁 ↑</a></section>
+<div id="manual-elite" class="manual-head">
+        <span class="eyebrow">平台手冊　/　03</span><h2 class="display">FuturesElite</h2>
+        <p>下列金額以美元計，K 代表千。先選購買的模式，再對照帳戶大小與使用階段。</p>
+        <nav aria-label="FuturesElite 章節"><a href="#elite-spec-fe-start">選擇方案</a><a href="#elite-spec-fe-elite">Elite</a><a href="#elite-spec-fe-prime">Prime</a><a href="#elite-spec-fe-nitro">Nitro</a><a href="#elite-spec-fe-instant">新版 Instant</a><a href="#elite-spec-fe-legacy">舊版與特殊帳戶</a><a href="#elite-spec-fe-costs">重置與成本</a><a href="#elite-spec-fe-rules">交易規則</a><a href="#elite-spec-fe-payment">出金流程</a><a href="#elite-spec-fe-live">轉入實盤</a></nav><a class="invite" href="#invite-elite">複製 FuturesElite 邀請碼 ↑</a></div><section id="elite-spec-fe-start" class="chapter" data-label="選擇方案" data-group="FuturesElite">
+        <span class="eyebrow">FuturesElite　/　01</span><h2 class="h2">同樣寫著 50K，你買到哪一種帳戶？</h2>
+        <p>先讀英文方案名，再看金額。50K 代表起始模擬餘額 $50,000。拿 Elite 50K 來說，第一天的最大回撤額度只有 $2,000，能申請的款項還要另外計算。本頁金額皆為美元，K 代表千。</p>
+<table class="study"><caption>四種常規方案都有 25K、50K、100K、150K</caption><thead><tr><th scope="col">方案</th><th scope="col">第一關</th><th scope="col">通過後先看什麼</th><th scope="col">主要限制</th></tr></thead><tbody>
+<tr><th scope="row">Elite</th><td data-key="第一關">考核看最佳日占比</td><td data-key="通過後先看什麼">每期 6 個合格日</td><td data-key="主要限制">最多申請剩餘獲利的一半</td></tr>
+<tr><th scope="row">Prime</th><td data-key="第一關">可一天通過</td><td data-key="通過後先看什麼">申請金額的一致性</td><td data-key="主要限制">大賺一天也可能卡住</td></tr>
+<tr><th scope="row">Nitro</th><td data-key="第一關">考核看日終</td><td data-key="通過後先看什麼">盤中浮盈會抬高底線</td><td data-key="主要限制">先賺足緩衝，再看 24 小時間隔</td></tr>
+<tr><th scope="row">Instant 新版</th><td data-key="第一關">直接進模擬分潤</td><td data-key="通過後先看什麼">6 個合格日與保留額</td><td data-key="主要限制">取消日損會改成盤中追蹤</td></tr>
+</tbody></table>
+<p>網站上的 Elite 有兩個意思。選單裡的 Elite 是一個方案，條款裡的 Elite Account 泛指可按模擬成績請款的階段，後台也寫 Sim Funded。下文稱為「模擬分潤」。考核獲利只用來判斷過關，請款從新階段的帳戶重新計算。</p>
+<h3>刷卡前先核對身分與設備</h3>
+<p>須年滿 18 歲，若所在地成年年齡更高就依較高者，購買考核前須已有交易經驗。地區資格依合法居住地判定。每戶限一人參加，每人只能註冊一次。付款、持有、交易、驗證與收款都用本人資料，禁止代操、借卡或借帳戶。</p>
+<p>兩位參加者不可共用 IP。若使用 VPN、VPS、跟單軟體或會共用、切換 IP 的工具，事前通知客服並確認授權。不得藉此繞過地區限制。</p>
+<div class="pf-links"><a href="https://faq.futureselite.com/en/articles/17583984-which-account-is-right-for-me" target="_blank" rel="noopener noreferrer">方案對照 ↗</a> <a href="https://faq.futureselite.com/en/articles/17583611-how-futureselite-works" target="_blank" rel="noopener noreferrer">帳戶流程 ↗</a> <a href="https://futureselite.com/terms-and-conditions" target="_blank" rel="noopener noreferrer">服務條款 ↗</a> <a href="https://faq.futureselite.com/en/articles/17585480-countries-we-don-t-serve" target="_blank" rel="noopener noreferrer">地區資格 ↗</a> <a href="https://faq.futureselite.com/en/articles/17585385-one-participant-per-household-ip-addresses-vpns-and-trade-copiers" target="_blank" rel="noopener noreferrer">網路與同戶限制 ↗</a></div>
+<h3>買完後，先確認這四件事</h3>
+<p><strong>第一，留存訂單。</strong> 截圖保存方案、額度、平台、日損、分潤、折扣後實付金額及購買日。現售考核一次付費，無額外啟用費。價格隨選項及活動變動，請以付款前的總額為準。舊訂閱仍可能自動續扣，需到 Billing 取消。</p>
+<p><strong>第二，登入正確的帳戶。</strong> 到 Dashboard 選該帳戶的 Credentials。Tradovate 選 Simulation。NinjaTrader 從對應入口登入。Deepchart 需登入並簽署 dxFeed 協議。ATAS 先用獨立帳號登入，再新增 dxFeedProp 連線。</p>
+<p><strong>第三，比對後台。</strong> 確認起始餘額、最大虧損底線、當日停手機制、交易口數與目標。回撤底線決定帳戶能否存續，日損只看當天，出金緩衝則是申請後必須留在帳上的獲利。三個欄位分開看。</p>
+<p><strong>第四，通過後完成驗證。</strong> 在後台用 Veriff 做本人身分驗證，按要求提供證件或補件，再簽 Elite Account Access Agreement。帳戶升級仍會複核，達成數字不保證開通或核准請款。</p>
+<aside class="takeaway"><strong>還沒交易，能不能退？</strong><p>購買後 14 天內且完全沒有交易，可發信至 support@futureselite.com 申請審核。FAQ 寫扣 $35，服務條款第 8.2 節卻寫 $75。若這會影響購買決定，先拿到書面答覆。</p></aside>
+<div class="pf-links"><a href="https://faq.futureselite.com/en/articles/17585223-paying-for-access-and-requesting-a-refund" target="_blank" rel="noopener noreferrer">費用與退款 ↗</a> <a href="https://faq.futureselite.com/en/articles/17585510-logging-in-to-your-trading-platform" target="_blank" rel="noopener noreferrer">登入步驟 ↗</a> <a href="https://faq.futureselite.com/en/articles/17584106-after-the-evaluation-identity-verification-and-signing-your-agreement" target="_blank" rel="noopener noreferrer">驗證及簽約 ↗</a> <a href="https://futureselite.com/terms-and-conditions" target="_blank" rel="noopener noreferrer">退款條款 ↗</a></div>
+        <a class="up" href="#intro">回指南首頁 ↑</a></section>
+<section id="elite-spec-fe-elite" class="chapter" data-label="Elite" data-group="FuturesElite">
+        <span class="eyebrow">FuturesElite　/　02</span><h2 class="h2">Elite｜先算最佳日占比，再累積合格日</h2>
+        <h3>第一階段，結帳時決定兩條規則</h3>
+<table class="study"><caption>Elite 單階考核，口數為同時持倉合計</caption><thead><tr><th scope="col">規模</th><th scope="col">獲利目標</th><th scope="col">日終回撤</th><th scope="col">可選日損</th><th scope="col">考核口數</th></tr></thead><tbody>
+<tr><th scope="row">25K</th><td data-key="獲利目標">$1,250</td><td data-key="日終回撤">$1,000</td><td data-key="可選日損">$600</td><td data-key="考核口數">2</td></tr>
+<tr><th scope="row">50K</th><td data-key="獲利目標">$3,000</td><td data-key="日終回撤">$2,000</td><td data-key="可選日損">$1,200</td><td data-key="考核口數">4</td></tr>
+<tr><th scope="row">100K</th><td data-key="獲利目標">$6,000</td><td data-key="日終回撤">$3,000</td><td data-key="可選日損">$1,800</td><td data-key="考核口數">8</td></tr>
+<tr><th scope="row">150K</th><td data-key="獲利目標">$9,000</td><td data-key="日終回撤">$4,500</td><td data-key="可選日損">$2,700</td><td data-key="考核口數">12</td></tr>
+</tbody></table>
+<p><strong>日損。</strong> 預設不設日損，選表內日損可降低購買價，選擇會沿用至模擬分潤。以前日收盤餘額與權益中較高者減去日損額，盤中權益觸及就從當下鎖單 24 小時，帳戶仍保留。最大回撤規則繼續適用。</p>
+<p><strong>一致性。</strong> 預設 40%，實際至少需要 3 個獲利日。加價改成 50%，最快 2 天。最佳單日淨利除以累計淨利不得高於所選比例，剛好等於可以。超過時，所需總淨利提高到「最佳日 ÷ 比例」與原目標中較高的值。選項付款後固定。</p>
+<aside class="takeaway"><strong>三天合計 $3,000，為什麼還差 $750？</strong><p>50K 三天分別賺 $1,500、$900、$600。最佳日占 50%，選 50% 已符合這兩個數字條件。選 40% 須累計 $1,500 ÷ 0.4 ＝ $3,750。若之後又創單日新高，門檻還要再算一次。</p></aside>
+<h3>第二階段，帳戶變了，可用口數也會變</h3>
+<p>日終追蹤看歷來最高的收盤已平倉餘額，減去回撤額後得到下一條底線。盤中浮盈不抬高底線，虧損日也不會讓底線下降。日終餘額等於或低於底線即違規。25K 最多鎖在起始額，其餘鎖在起始額加 $100。</p>
+<table class="study"><caption>Elite 模擬分潤，依帳上獲利調整持倉上限</caption><thead><tr><th scope="col">規模</th><th scope="col">初始底線</th><th scope="col">底線最高值</th><th scope="col">起始口數</th><th scope="col">獲利達標後的口數</th></tr></thead><tbody>
+<tr><th scope="row">25K</th><td data-key="初始底線">$24,000</td><td data-key="底線最高值">$25,000</td><td data-key="起始口數">1</td><td data-key="獲利達標後的口數">$1,000 起 2 口</td></tr>
+<tr><th scope="row">50K</th><td data-key="初始底線">$48,000</td><td data-key="底線最高值">$50,100</td><td data-key="起始口數">2</td><td data-key="獲利達標後的口數">$2,500 起 3 口，$3,499 起 4 口</td></tr>
+<tr><th scope="row">100K</th><td data-key="初始底線">$97,000</td><td data-key="底線最高值">$100,100</td><td data-key="起始口數">2</td><td data-key="獲利達標後的口數">$2,000 起 4 口，$3,499 起 6 口，$4,499 起 8 口</td></tr>
+<tr><th scope="row">150K</th><td data-key="初始底線">$145,500</td><td data-key="底線最高值">$150,100</td><td data-key="起始口數">3</td><td data-key="獲利達標後的口數">$2,500 起 6 口，$4,499 起 9 口，$5,499 起 12 口</td></tr>
+</tbody></table>
+<p>不同商品同時持有的口數要合計。Elite 官網以 Mini 或 Micro 列口數，未列出 Prime 那種十比一換算。換商品或出金後都要再看當前可用口數。</p>
+<div class="pf-links"><a href="https://faq.futureselite.com/en/articles/17584185-elite-rules-at-a-glance" target="_blank" rel="noopener noreferrer">Elite 總表 ↗</a> <a href="https://faq.futureselite.com/en/articles/17584256-elite-checkout-options" target="_blank" rel="noopener noreferrer">結帳選項 ↗</a> <a href="https://faq.futureselite.com/en/articles/17584216-elite-drawdown-daily-loss-limit-and-contracts" target="_blank" rel="noopener noreferrer">回撤與口數 ↗</a></div>
+<h3>第三步，分別核對天數、利潤與請款額</h3>
+<table class="study"><caption>Elite 每期 6 個合格日，標準分潤 90%</caption><thead><tr><th scope="col">規模</th><th scope="col">合格日淨利門檻</th><th scope="col">最低申請</th><th scope="col">首次上限</th><th scope="col">後續每次上限</th></tr></thead><tbody>
+<tr><th scope="row">25K</th><td data-key="合格日淨利門檻">$100</td><td data-key="最低申請">$500</td><td data-key="首次上限">$1,000</td><td data-key="後續每次上限">$1,000</td></tr>
+<tr><th scope="row">50K</th><td data-key="合格日淨利門檻">$150</td><td data-key="最低申請">$500</td><td data-key="首次上限">$2,000</td><td data-key="後續每次上限">$2,000</td></tr>
+<tr><th scope="row">100K</th><td data-key="合格日淨利門檻">$250</td><td data-key="最低申請">$500</td><td data-key="首次上限">$2,500</td><td data-key="後續每次上限">$2,900</td></tr>
+<tr><th scope="row">150K</th><td data-key="合格日淨利門檻">$350</td><td data-key="最低申請">$500</td><td data-key="首次上限">$3,000</td><td data-key="後續每次上限">$3,900</td></tr>
+</tbody></table>
+<p>模擬分潤沒有固定一致性門檻或額外緩衝。完成身分驗證後，每期須累積 6 個合格日，且本期淨利至少 $1。首期從起始額計算，之後從前次請款扣款後的餘額算起。剛好踩在單日門檻時，確認後台已記入天數。</p>
+<p>新制可申請金額取「帳上剩餘合格獲利的一半」與當次上限中較小者，至少要有 $1,000 合格獲利。官方標示 2026 年 6 月 25 日歐洲中部時間 15 時前購買的舊帳，只算本週期獲利的一半。</p>
+<aside class="takeaway"><strong>同樣滿 6 天，結果差多少？</strong><p>50K 每天淨賺 $160，合計 $960，一半只有 $480，未達最低申請額。若每天淨賺 $200 且全數合格，合計 $1,200，可申請 $600。帳戶扣整筆 $600 後餘額是 $50,600。按 90% 分潤得到 $540，若全數匯出再扣 3% 處理費，約為 $523.80，未計匯差及其他費用。</p></aside>
+<div class="pf-links"><a href="https://faq.futureselite.com/en/articles/17584271-elite-payouts" target="_blank" rel="noopener noreferrer">Elite 出金算法 ↗</a> <a href="https://faq.futureselite.com/en/articles/17585075-how-payouts-are-processed" target="_blank" rel="noopener noreferrer">匯款費用 ↗</a> <a href="https://faq.futureselite.com/en/articles/17585002-how-we-assess-minimum-trading-days" target="_blank" rel="noopener noreferrer">天數審查 ↗</a></div>
+        <a class="up" href="#intro">回指南首頁 ↑</a></section>
+<section id="elite-spec-fe-prime" class="chapter" data-label="Prime" data-group="FuturesElite">
+        <span class="eyebrow">FuturesElite　/　03</span><h2 class="h2">Prime｜考核能一天完成，請款另有 40% 規則</h2>
+        <h3>考核與持倉上限</h3>
+<table class="study"><caption>Prime 考核無最低天數與一致性，兩階段口數相同</caption><thead><tr><th scope="col">規模</th><th scope="col">考核目標</th><th scope="col">日終回撤</th><th scope="col">固定日損</th><th scope="col">Mini 或 Micro</th></tr></thead><tbody>
+<tr><th scope="row">25K</th><td data-key="考核目標">$1,250</td><td data-key="日終回撤">$1,000</td><td data-key="固定日損">$600</td><td data-key="Mini 或 Micro">2 或 20</td></tr>
+<tr><th scope="row">50K</th><td data-key="考核目標">$3,000</td><td data-key="日終回撤">$2,000</td><td data-key="固定日損">$1,200</td><td data-key="Mini 或 Micro">4 或 40</td></tr>
+<tr><th scope="row">100K</th><td data-key="考核目標">$6,000</td><td data-key="日終回撤">$3,000</td><td data-key="固定日損">$1,800</td><td data-key="Mini 或 Micro">6 或 60</td></tr>
+<tr><th scope="row">150K</th><td data-key="考核目標">$9,000</td><td data-key="日終回撤">$4,500</td><td data-key="固定日損">$2,700</td><td data-key="Mini 或 Micro">10 或 100</td></tr>
+</tbody></table>
+<p>考核與模擬分潤從第一天就有完整口數。混用時 10 口 Micro 折 1 口 Mini。以 50K 為例，2 口 Mini 加 20 口 Micro 剛好用完額度。</p>
+<p>兩階段都設日損。若 50K 前日收盤餘額與權益的較高者是 $51,000，當日權益降到 $49,800 就會被鎖單 24 小時。日終最大虧損另算，初始底線 $48,000，收盤餘額觸及當時底線或更低就會關戶。</p>
+<h3>模擬分潤的四道門檻</h3>
+<table class="study"><caption>Prime 先看本階段目標、緩衝與最低申請額</caption><thead><tr><th scope="col">規模</th><th scope="col">分潤階段獲利目標</th><th scope="col">需保留緩衝</th><th scope="col">最低申請</th><th scope="col">最低交易天數</th></tr></thead><tbody>
+<tr><th scope="row">25K</th><td data-key="分潤階段獲利目標">$250</td><td data-key="需保留緩衝">$1,100</td><td data-key="最低申請">$500</td><td data-key="最低交易天數">3 天</td></tr>
+<tr><th scope="row">50K</th><td data-key="分潤階段獲利目標">$500</td><td data-key="需保留緩衝">$2,100</td><td data-key="最低申請">$500</td><td data-key="最低交易天數">無另設</td></tr>
+<tr><th scope="row">100K</th><td data-key="分潤階段獲利目標">$900</td><td data-key="需保留緩衝">$3,100，待確認</td><td data-key="最低申請">$900</td><td data-key="最低交易天數">無另設</td></tr>
+<tr><th scope="row">150K</th><td data-key="分潤階段獲利目標">$1,350</td><td data-key="需保留緩衝">$4,600，待確認</td><td data-key="最低申請">$1,100</td><td data-key="最低交易天數">無另設</td></tr>
+</tbody></table>
+<aside class="takeaway"><strong>100K 與 150K 的官網資料有兩種說法</strong><p>出金專頁分別要求保留 $3,100 和 $4,600，方案總表則列無緩衝。上表採出金專頁的數字展示差異，實際可領金額先向客服核對該筆訂單，並查看後台可申請額。</p></aside>
+<table class="study"><caption>Prime 每個帳戶的申請上限，標準分潤 90%</caption><thead><tr><th scope="col">規模</th><th scope="col">第 1 次</th><th scope="col">第 2 次</th><th scope="col">第 3 次</th></tr></thead><tbody>
+<tr><th scope="row">25K</th><td data-key="第 1 次">$1,000</td><td data-key="第 2 次">$1,500</td><td data-key="第 3 次">$1,500</td></tr>
+<tr><th scope="row">50K</th><td data-key="第 1 次">$2,000</td><td data-key="第 2 次">$2,500</td><td data-key="第 3 次">$2,800</td></tr>
+<tr><th scope="row">100K</th><td data-key="第 1 次">$2,500</td><td data-key="第 2 次">$3,000</td><td data-key="第 3 次">$3,500</td></tr>
+<tr><th scope="row">150K</th><td data-key="第 1 次">$3,000</td><td data-key="第 2 次">$3,500</td><td data-key="第 3 次">$3,800</td></tr>
+</tbody></table>
+<p>先看分潤階段的獲利目標和天數，再從餘額扣掉起始額與緩衝。可動用的部分還要符合最低申請和當次上限。官方表格只列前三次，第四次起請查該帳戶的條件。</p>
+<p>最後核對一致性。Prime 用<strong>這次打算申請的金額</strong>當分母。最佳日獲利不能超過這筆金額的 40%。假設最佳日賺 $400，本次至少要有 $400 ÷ 0.4 ＝ $1,000 的申請空間。</p>
+<aside class="takeaway"><strong>50K 帳上賺 $3,000，試著申請 $900</strong><p>帳面餘額 $53,000，扣掉 $50,000 和緩衝 $2,100 後剩 $900，高於最低 $500。申請 $900 時，最佳日最多可占 $360。若最佳日是 $400，就算已達獲利目標，這次仍未符合一致性。</p></aside>
+<div class="pf-links"><a href="https://faq.futureselite.com/en/articles/17584343-prime-rules-at-a-glance" target="_blank" rel="noopener noreferrer">Prime 總表 ↗</a> <a href="https://faq.futureselite.com/en/articles/17584380-prime-drawdown-and-daily-loss-limit" target="_blank" rel="noopener noreferrer">日損與口數 ↗</a> <a href="https://faq.futureselite.com/en/articles/17584395-prime-funded-stage-and-payouts" target="_blank" rel="noopener noreferrer">出金與緩衝 ↗</a> <a href="https://faq.futureselite.com/en/articles/17584947-consistency-rules-explained" target="_blank" rel="noopener noreferrer">一致性分母 ↗</a></div>
+        <a class="up" href="#intro">回指南首頁 ↑</a></section>
+<section id="elite-spec-fe-nitro" class="chapter" data-label="Nitro" data-group="FuturesElite">
+        <span class="eyebrow">FuturesElite　/　04</span><h2 class="h2">Nitro｜轉入模擬分潤後，浮盈也會推高底線</h2>
+        <h3>單階考核看日終，過關後改看盤中</h3>
+<table class="study"><caption>Nitro 兩階段都沒有獨立日損，也不分級加口</caption><thead><tr><th scope="col">規模</th><th scope="col">考核目標</th><th scope="col">最大回撤</th><th scope="col">持倉口數</th><th scope="col">考核最低天數</th></tr></thead><tbody>
+<tr><th scope="row">25K</th><td data-key="考核目標">$1,250</td><td data-key="最大回撤">$1,000</td><td data-key="持倉口數">2</td><td data-key="考核最低天數">2 天</td></tr>
+<tr><th scope="row">50K</th><td data-key="考核目標">$3,000</td><td data-key="最大回撤">$2,000</td><td data-key="持倉口數">5</td><td data-key="考核最低天數">無另設</td></tr>
+<tr><th scope="row">100K</th><td data-key="考核目標">$6,000</td><td data-key="最大回撤">$3,000</td><td data-key="持倉口數">8</td><td data-key="考核最低天數">無另設</td></tr>
+<tr><th scope="row">150K</th><td data-key="考核目標">$9,000</td><td data-key="最大回撤">$4,500</td><td data-key="持倉口數">10</td><td data-key="考核最低天數">無另設</td></tr>
+</tbody></table>
+<p>考核底線以日終餘額追蹤，盤中浮盈不會推高底線。所有規模都要符合 50% 一致性，即使表中沒有另設天數，只有一天獲利時占比仍達 100%。一級新聞在考核可交易，模擬分潤時禁止。</p>
+<p>模擬分潤改用盤中的最高權益減掉回撤額，停在起始額加 $100。即使浮盈沒有落袋，底線也會跟著抬高，之後不會跟著回落。盤中跌破就違規，不能等收盤再補。</p>
+<aside class="takeaway"><strong>50K 同一筆交易，兩個階段的結果不同</strong><p>從 $50,000 開始，盤中權益衝到 $51,600，再回到 $49,500。若在考核首日，收盤前的底線仍是 $48,000。若在模擬分潤，底線已抬到 $49,600，回到 $49,500 前就已越線。</p></aside>
+<h3>兩個上限，一個管請款，一個管當日獲利</h3>
+<table class="study"><caption>Nitro 模擬分潤，最低申請 $500，標準分潤 90%</caption><thead><tr><th scope="col">規模</th><th scope="col">不可領緩衝</th><th scope="col">首次請款所需餘額</th><th scope="col">每次申請上限</th><th scope="col">單日淨利觸發值</th></tr></thead><tbody>
+<tr><th scope="row">25K</th><td data-key="不可領緩衝">$1,100</td><td data-key="首次請款所需餘額">$26,600</td><td data-key="每次申請上限">$1,000</td><td data-key="單日淨利觸發值">$4,000</td></tr>
+<tr><th scope="row">50K</th><td data-key="不可領緩衝">$2,100</td><td data-key="首次請款所需餘額">$52,600</td><td data-key="每次申請上限">$2,000</td><td data-key="單日淨利觸發值">$6,000</td></tr>
+<tr><th scope="row">100K</th><td data-key="不可領緩衝">$3,100</td><td data-key="首次請款所需餘額">$103,600</td><td data-key="每次申請上限">$2,500</td><td data-key="單日淨利觸發值">$8,000</td></tr>
+<tr><th scope="row">150K</th><td data-key="不可領緩衝">$4,600</td><td data-key="首次請款所需餘額">$155,100</td><td data-key="每次申請上限">$2,800</td><td data-key="單日淨利觸發值">$10,000</td></tr>
+</tbody></table>
+<p>模擬分潤第一筆交易滿 24 小時後才可首次申請，之後每次相隔至少 24 小時。請款沒有一致性門檻。先扣掉起始額與緩衝，再把剩餘合格獲利和單次上限取較低者。50K 餘額 $52,850 時，最多申請 $750，按 90% 計是 $675，另計匯款費。</p>
+<p>當天淨利一達觸發值，帳戶會暫停，風控可能邀請轉入 Live。當天超出觸發值的部分不列入可請款獲利，未用到的額度也不會累積到隔天。</p>
+<div class="pf-links"><a href="https://faq.futureselite.com/en/articles/17584430-nitro-rules-at-a-glance" target="_blank" rel="noopener noreferrer">Nitro 總表 ↗</a> <a href="https://faq.futureselite.com/en/articles/17584480-nitro-drawdown-end-of-day-then-intraday" target="_blank" rel="noopener noreferrer">回撤轉換 ↗</a> <a href="https://faq.futureselite.com/en/articles/17584520-nitro-programme-payments" target="_blank" rel="noopener noreferrer">出金時點 ↗</a> <a href="https://faq.futureselite.com/en/articles/17584535-maximum-daily-profit-and-the-move-to-live" target="_blank" rel="noopener noreferrer">單日獲利觸發 ↗</a></div>
+        <a class="up" href="#intro">回指南首頁 ↑</a></section>
+<section id="elite-spec-fe-instant" class="chapter" data-label="新版 Instant" data-group="FuturesElite">
+        <span class="eyebrow">FuturesElite　/　05</span><h2 class="h2">新版 Instant｜免考核，取消日損同時會縮小回撤</h2>
+        <p>購買後直接進入模擬分潤，不設一致性門檻。先確認訂單的版本。新版以 6 個合格日及保留額計算，若後台顯示 10 天與 20% 一致性，請看下一節的 OLD Instant。</p>
+<h3>標準版和 Remove Daily Loss 的差別</h3>
+<table class="study"><caption>新版 Instant，後兩欄為移除日損後的規則</caption><thead><tr><th scope="col">規模</th><th scope="col">標準日終回撤</th><th scope="col">標準日損</th><th scope="col">改選盤中回撤</th><th scope="col">改選後日損</th></tr></thead><tbody>
+<tr><th scope="row">25K</th><td data-key="標準日終回撤">$1,250</td><td data-key="標準日損">$750</td><td data-key="改選盤中回撤">$750</td><td data-key="改選後日損">無</td></tr>
+<tr><th scope="row">50K</th><td data-key="標準日終回撤">$2,500</td><td data-key="標準日損">$1,500</td><td data-key="改選盤中回撤">$1,500</td><td data-key="改選後日損">無</td></tr>
+<tr><th scope="row">100K</th><td data-key="標準日終回撤">$5,000</td><td data-key="標準日損">$3,000</td><td data-key="改選盤中回撤">$3,000</td><td data-key="改選後日損">無</td></tr>
+<tr><th scope="row">150K</th><td data-key="標準日終回撤">$7,500</td><td data-key="標準日損">$4,500</td><td data-key="改選盤中回撤">$4,500</td><td data-key="改選後日損">無</td></tr>
+</tbody></table>
+<p>標準版依最高日終餘額追蹤，回撤距離取起始額的 5%，底線最高鎖在起始額加 $100。日損由前日收盤權益往下扣起始額的 3%，觸及就會關戶。</p>
+<p>結帳選移除日損後，改成盤中跟著最高權益上移，回撤距離只有起始額的 3%，最高鎖在起始額。以 50K 為例，初始回撤底線從 $47,500 改成 $48,500。若盤中浮盈 $1,000，改選版的底線會馬上抬至 $49,500。</p>
+<table class="study"><caption>新版 Instant 同時持倉上限，依帳上獲利分級</caption><thead><tr><th scope="col">規模</th><th scope="col">起始口數</th><th scope="col">獲利達標後的口數</th><th scope="col">最多口數</th></tr></thead><tbody>
+<tr><th scope="row">25K</th><td data-key="起始口數">1</td><td data-key="獲利達標後的口數">$1,000 起 2 口</td><td data-key="最多口數">2</td></tr>
+<tr><th scope="row">50K</th><td data-key="起始口數">2</td><td data-key="獲利達標後的口數">$1,500 起 3 口，$2,500 起 4 口</td><td data-key="最多口數">4</td></tr>
+<tr><th scope="row">100K</th><td data-key="起始口數">3</td><td data-key="獲利達標後的口數">$6,000 起 6 口，$7,000 起 8 口</td><td data-key="最多口數">8</td></tr>
+<tr><th scope="row">150K</th><td data-key="起始口數">3</td><td data-key="獲利達標後的口數">$6,000 起 6 口，$7,500 起 8 口，$9,000 起 12 口</td><td data-key="最多口數">12</td></tr>
+</tbody></table>
+<p>100K 和 150K 的這組口數適用於 2026 年 12 月 11 日歐洲中部時間 23 時 20 分起購買的帳戶。更早的版本按原後台限制，跨商品同時持倉合計。</p>
+<div class="pf-links"><a href="https://faq.futureselite.com/en/articles/18424947-instant-rules-at-a-glance" target="_blank" rel="noopener noreferrer">新版規則與口數 ↗</a> <a href="https://faq.futureselite.com/en/articles/18424951-instant-max-loss-limit-and-daily-loss-limit" target="_blank" rel="noopener noreferrer">日損與改選 ↗</a></div>
+<h3>滿 6 個合格日後還要保留多少？</h3>
+<table class="study"><caption>新版 Instant 每次出金後重新累計 6 個合格日</caption><thead><tr><th scope="col">規模</th><th scope="col">單日淨利至少</th><th scope="col">永久保留額</th><th scope="col">最低申請</th><th scope="col">首次及後續上限</th></tr></thead><tbody>
+<tr><th scope="row">25K</th><td data-key="單日淨利至少">$200</td><td data-key="永久保留額">$1,000</td><td data-key="最低申請">$250</td><td data-key="首次及後續上限">$1,250 → $1,600</td></tr>
+<tr><th scope="row">50K</th><td data-key="單日淨利至少">$250</td><td data-key="永久保留額">$1,500</td><td data-key="最低申請">$500</td><td data-key="首次及後續上限">$2,500 → $3,000</td></tr>
+<tr><th scope="row">100K</th><td data-key="單日淨利至少">$500</td><td data-key="永久保留額">$4,000</td><td data-key="最低申請">$1,000</td><td data-key="首次及後續上限">$5,000 → $5,800</td></tr>
+<tr><th scope="row">150K</th><td data-key="單日淨利至少">$750</td><td data-key="永久保留額">$7,500</td><td data-key="最低申請">$1,500</td><td data-key="首次及後續上限">$7,500 → $8,700</td></tr>
+</tbody></table>
+<p>每期 6 天都要達標，申請後需保留起始額及表內緩衝。請款間隔至少一天，仍須重新集滿合格日。標準分潤 90%，結帳可加購 100% 分潤，處理費另外計。</p>
+<p>例如 50K 每天賺 $250，六天剛好 $1,500，全部都要留在帳上。若合格日已達標，餘額 $54,100，扣掉起始額與緩衝後有 $2,600 空間，第一次最多申請 $2,500。</p>
+<aside class="takeaway"><strong>同名但規則互相衝突，先查後台</strong><p>新版專頁列可交易新聞、每 30 天至少交易一次。通用新聞規則列模擬分潤時段限制，閒置專頁則列 Instant 為 7 天。若要跨過第 7 天或參與重大數據行情，先向客服核對訂單版本與限制。勿為湊天數勉強交易。</p></aside>
+<div class="pf-links"><a href="https://faq.futureselite.com/en/articles/18424957-instant-payouts-and-cushion" target="_blank" rel="noopener noreferrer">新版請款 ↗</a> <a href="https://faq.futureselite.com/en/articles/17585353-inactivity-rules" target="_blank" rel="noopener noreferrer">閒置規則 ↗</a> <a href="https://faq.futureselite.com/en/articles/17584717-news-trading" target="_blank" rel="noopener noreferrer">新聞規定 ↗</a> <a href="https://faq.futureselite.com/en/collections/16885178-instant-accounts" target="_blank" rel="noopener noreferrer">新舊版索引 ↗</a></div>
+        <a class="up" href="#intro">回指南首頁 ↑</a></section>
+<section id="elite-spec-fe-legacy" class="chapter" data-label="舊版與特殊帳戶" data-group="FuturesElite">
+        <span class="eyebrow">FuturesElite　/　06</span><h2 class="h2">舊版 Instant 與活動帳戶，先辨認適用規則</h2>
+        <h3>OLD Instant，僅供既有帳戶對照</h3>
+<p>舊版免考核，無獨立日損、額外出金緩衝或分級加口，分潤 80%。回撤依日終餘額向上追蹤，權益達起始額加回撤距離後，底線固定在起始額。</p>
+<table class="study"><caption>OLD Instant 每期至少 10 個合格日</caption><thead><tr><th scope="col">規模</th><th scope="col">日終回撤</th><th scope="col">初始底線</th><th scope="col">固定口數</th><th scope="col">合格日淨利至少</th></tr></thead><tbody>
+<tr><th scope="row">25K</th><td data-key="日終回撤">$1,000</td><td data-key="初始底線">$24,000</td><td data-key="固定口數">4</td><td data-key="合格日淨利至少">$75</td></tr>
+<tr><th scope="row">50K</th><td data-key="日終回撤">$1,800</td><td data-key="初始底線">$48,200</td><td data-key="固定口數">4</td><td data-key="合格日淨利至少">$150</td></tr>
+<tr><th scope="row">100K</th><td data-key="日終回撤">$3,000</td><td data-key="初始底線">$97,000</td><td data-key="固定口數">8</td><td data-key="合格日淨利至少">$250</td></tr>
+<tr><th scope="row">150K</th><td data-key="日終回撤">$4,500</td><td data-key="初始底線">$145,500</td><td data-key="固定口數">12</td><td data-key="合格日淨利至少">$350</td></tr>
+</tbody></table>
+<table class="study"><caption>OLD Instant 每格依序列當期獲利目標與申請上限</caption><thead><tr><th scope="col">規模</th><th scope="col">第 1 次，20%</th><th scope="col">第 2 次，25%</th><th scope="col">第 3 次起，30%</th></tr></thead><tbody>
+<tr><th scope="row">25K</th><td data-key="第 1 次，20%">$1,750 與 $1,000</td><td data-key="第 2 次，25%">$2,000 與 $2,500</td><td data-key="第 3 次起，30%">$2,000 與 $3,000</td></tr>
+<tr><th scope="row">50K</th><td data-key="第 1 次，20%">$3,500 與 $1,500</td><td data-key="第 2 次，25%">$2,000 與 $2,500</td><td data-key="第 3 次起，30%">$2,000 與 $3,000</td></tr>
+<tr><th scope="row">100K</th><td data-key="第 1 次，20%">$7,000 與 $2,500</td><td data-key="第 2 次，25%">$2,000 與 $4,000</td><td data-key="第 3 次起，30%">$2,000 與 $4,500</td></tr>
+<tr><th scope="row">150K</th><td data-key="第 1 次，20%">$10,000 與 $3,500</td><td data-key="第 2 次，25%">$4,000 與 $4,600</td><td data-key="第 3 次起，30%">$4,000 與 $5,000</td></tr>
+</tbody></table>
+<p>各期重算目標，極短線獲利不計入。最佳日占該期總獲利的比例不能超過欄首標示。請款額最多為當期合格獲利的一半，另受上限約束。以舊版 50K 首期為例，若總淨利 $3,500，最佳日最多 $700，天數也合格時，雖然一半是 $1,750，仍只能申請 $1,500。</p>
+<p>該版要求每 7 個日曆日至少交易一次，官方特別註明 2025 年 11 月 23 日後購買者連續 7 天沒交易會違規。這個日期用於閒置規則，不能單憑它判斷新舊版。</p>
+<div class="pf-links"><a href="https://faq.futureselite.com/en/articles/17584549-old-instant-rules-at-a-glance" target="_blank" rel="noopener noreferrer">舊版數字 ↗</a> <a href="https://faq.futureselite.com/en/articles/17584598-old-instant-drawdown-and-staying-active" target="_blank" rel="noopener noreferrer">舊版回撤與閒置 ↗</a> <a href="https://faq.futureselite.com/en/articles/17584610-programme-payments-on-old-instant-accounts" target="_blank" rel="noopener noreferrer">舊版分潤條件 ↗</a></div>
+<h3>比賽或活動贈送的 Awarded Account</h3>
+<p>若後台標為 Awarded，官方列出的例外包括模擬獲利目標 8%、單次請款上限 2%、請款間隔 21 天，以及僅考核階段適用的 50% 一致性。其餘沿用原方案規則。</p>
+<table class="study"><caption>按標示帳戶額度換算活動規則</caption><thead><tr><th scope="col">規模</th><th scope="col">8% 獲利目標</th><th scope="col">2% 申請上限</th></tr></thead><tbody>
+<tr><th scope="row">25K</th><td data-key="8% 獲利目標">$2,000</td><td data-key="2% 申請上限">$500</td></tr>
+<tr><th scope="row">50K</th><td data-key="8% 獲利目標">$4,000</td><td data-key="2% 申請上限">$1,000</td></tr>
+<tr><th scope="row">100K</th><td data-key="8% 獲利目標">$8,000</td><td data-key="2% 申請上限">$2,000</td></tr>
+<tr><th scope="row">150K</th><td data-key="8% 獲利目標">$12,000</td><td data-key="2% 申請上限">$3,000</td></tr>
+</tbody></table>
+<h3>技能、卡片與其他舊方案</h3>
+<p>Elite Packs 卡片可更動指定帳戶的天數、回撤、分潤或重置條件。到 Inventory 選卡，再看適用階段、帳戶和期限。技能需先解鎖再啟用，部分有冷卻時間，不能套用到 Live。只有畫面明列的條件會改動。</p>
+<p>技能頁提到 50K Ultra Elite，卡包頁另有 Oracle Account。這些特殊獎勵和舊版 Starter、Pro、Custom 不在現行四個常規方案的完整對照表中。持有這些帳戶時，請依領取畫面、原合約與後台核對，不宜套用一般 Elite 的數字。</p>
+<div class="pf-links"><a href="https://faq.futureselite.com/en/articles/17584160-awarded-accounts" target="_blank" rel="noopener noreferrer">贈送帳戶 ↗</a> <a href="https://faq.futureselite.com/en/articles/17585642-what-are-elite-packs" target="_blank" rel="noopener noreferrer">卡包內容 ↗</a> <a href="https://faq.futureselite.com/en/articles/17585756-using-cards" target="_blank" rel="noopener noreferrer">卡片適用範圍 ↗</a> <a href="https://faq.futureselite.com/en/articles/17586075-the-skill-tree-and-using-skills" target="_blank" rel="noopener noreferrer">技能條件 ↗</a> <a href="https://faq.futureselite.com/en/articles/17583984-which-account-is-right-for-me" target="_blank" rel="noopener noreferrer">常規方案 ↗</a></div>
+        <a class="up" href="#intro">回指南首頁 ↑</a></section>
+<section id="elite-spec-fe-costs" class="chapter" data-label="重置與成本" data-group="FuturesElite">
+        <span class="eyebrow">FuturesElite　/　07</span><h2 class="h2">重置一次要多少？還有哪些成本？</h2>
+        <p>以下是付費重置的標價。重置會還原模擬餘額、天數、回撤及原始規則，已累積的進度隨之消失。先核對自己在哪個階段，再比較結帳時新購與重置的實付金額。</p>
+<table class="study"><caption>考核期間重置費</caption><thead><tr><th scope="col">規模</th><th scope="col">Elite</th><th scope="col">Prime</th><th scope="col">Nitro</th></tr></thead><tbody>
+<tr><th scope="row">25K</th><td data-key="Elite">$79</td><td data-key="Prime">$89</td><td data-key="Nitro">$89</td></tr>
+<tr><th scope="row">50K</th><td data-key="Elite">$89</td><td data-key="Prime">$109</td><td data-key="Nitro">$99</td></tr>
+<tr><th scope="row">100K</th><td data-key="Elite">$159</td><td data-key="Prime">$159</td><td data-key="Nitro">$149</td></tr>
+<tr><th scope="row">150K</th><td data-key="Elite">$229</td><td data-key="Prime">$209</td><td data-key="Nitro">$219</td></tr>
+</tbody></table>
+<table class="study"><caption>通過考核後的模擬分潤重置費</caption><thead><tr><th scope="col">規模</th><th scope="col">Elite</th><th scope="col">Prime</th><th scope="col">Nitro</th></tr></thead><tbody>
+<tr><th scope="row">25K</th><td data-key="Elite">$349</td><td data-key="Prime">$249</td><td data-key="Nitro">$249</td></tr>
+<tr><th scope="row">50K</th><td data-key="Elite">$549</td><td data-key="Prime">$399</td><td data-key="Nitro">$399</td></tr>
+<tr><th scope="row">100K</th><td data-key="Elite">$859</td><td data-key="Prime">$699</td><td data-key="Nitro">$699</td></tr>
+<tr><th scope="row">150K</th><td data-key="Elite">$1,249</td><td data-key="Prime">$1,099</td><td data-key="Nitro">$1,099</td></tr>
+</tbody></table>
+<p>官方重置頁說明，符合條件的 Elite Account 最多重置 5 次，2026 年 7 月 23 日前建立的 Elite 帳戶不可重置。違規後能否重置還要看帳戶狀態。若遭永久停權，付費重置也不能恢復資格。</p>
+<table class="study"><caption>新版 Instant 直接從模擬分潤開始，每戶最多重置 2 次</caption><thead><tr><th scope="col">規模</th><th scope="col">標準日損版</th><th scope="col">移除日損版</th></tr></thead><tbody>
+<tr><th scope="row">25K</th><td data-key="標準日損版">$289</td><td data-key="移除日損版">$329</td></tr>
+<tr><th scope="row">50K</th><td data-key="標準日損版">$449</td><td data-key="移除日損版">$519</td></tr>
+<tr><th scope="row">100K</th><td data-key="標準日損版">$699</td><td data-key="移除日損版">$819</td></tr>
+<tr><th scope="row">150K</th><td data-key="標準日損版">$999</td><td data-key="移除日損版">$1,199</td></tr>
+</tbody></table>
+<div class="pf-links"><a href="https://faq.futureselite.com/en/articles/17585246-reset-prices" target="_blank" rel="noopener noreferrer">三種考核與分潤重置費 ↗</a> <a href="https://faq.futureselite.com/en/articles/18424959-instant-reset-prices" target="_blank" rel="noopener noreferrer">Instant 重置費 ↗</a> <a href="https://faq.futureselite.com/en/articles/17585022-what-happens-if-a-rule-is-broken" target="_blank" rel="noopener noreferrer">違規後果 ↗</a></div>
+<h3>把來回手續費算進合格日</h3>
+<p>模擬帳戶的表列費用按每口完成一次進場與出場計算，已含表內監管費。Level 1 行情已包含在考核和模擬分潤中，若需多檔委託簿，Level 2 另收每月 $39。dxFeed 另列微型每口來回 $1.60、標準 $5，先查自己用的報價源。</p>
+<table class="study"><caption>一般模擬費率節選，每口來回的美元成本</caption><thead><tr><th scope="col">類別</th><th scope="col">一般合約</th><th scope="col">費用</th><th scope="col">微型合約</th><th scope="col">費用</th></tr></thead><tbody>
+<tr><th scope="row">股指</th><td data-key="一般合約">ES、NQ、YM、RTY</td><td data-key="費用">$2.80</td><td data-key="微型合約">MES、MNQ、MYM、M2K</td><td data-key="費用">$0.74</td></tr>
+<tr><th scope="row">原油</th><td data-key="一般合約">CL</td><td data-key="費用">$3.04</td><td data-key="微型合約">MCL</td><td data-key="費用">$1.04</td></tr>
+<tr><th scope="row">黃金</th><td data-key="一般合約">GC</td><td data-key="費用">$3.24</td><td data-key="微型合約">MGC</td><td data-key="費用">$1.04</td></tr>
+<tr><th scope="row">白銀</th><td data-key="一般合約">SI</td><td data-key="費用">$3.24</td><td data-key="微型合約">SIL</td><td data-key="費用">$2.04</td></tr>
+<tr><th scope="row">外匯</th><td data-key="一般合約">6E、6J、6A</td><td data-key="費用">$3.24</td><td data-key="微型合約">M6E、M6J、M6A</td><td data-key="費用">$0.52</td></tr>
+</tbody></table>
+<aside class="takeaway"><strong>毛利超過 $150，卻少算一天</strong><p>若用上表 MNQ 費率，當天完成 10 口來回，費用共 $7.40。假設交易毛利 $155，扣除後剩 $147.60，當天未達 Elite 50K 的 $150 門檻。若後台顯示的已是淨利，就不要再扣一次。</p></aside>
+<div class="pf-links"><a href="https://faq.futureselite.com/en/articles/17585327-commissions-exchange-fees-and-market-data" target="_blank" rel="noopener noreferrer">各商品費率與行情 ↗</a> <a href="https://faq.futureselite.com/en/articles/17584271-elite-payouts" target="_blank" rel="noopener noreferrer">合格日與申請門檻 ↗</a></div>
+        <a class="up" href="#intro">回指南首頁 ↑</a></section>
+<section id="elite-spec-fe-rules" class="chapter" data-label="交易規則" data-group="FuturesElite">
+        <span class="eyebrow">FuturesElite　/　08</span><h2 class="h2">開盤前看日曆，平倉前看時間</h2>
+        <h3>交易日以美東時間為準</h3>
+<p>一般模擬交易日從美東 18 時開始，隔日 16 時 55 分前須全部平倉。休市至 18 時，期間不能下單或改單。週五收盤後至週日 18 時休市。系統代平的損益由交易者承擔，即使系統未能代平，責任仍由本人負擔。</p>
+<table class="study"><caption>一般交易日的台灣時間，假日及提早收盤另查公告</caption><thead><tr><th scope="col">美國時制</th><th scope="col">台灣開盤</th><th scope="col">台灣平倉期限</th></tr></thead><tbody>
+<tr><th scope="row">夏令時間</th><td data-key="台灣開盤">上午 6 時</td><td data-key="台灣平倉期限">隔日凌晨 4 時 55 分前</td></tr>
+<tr><th scope="row">標準時間</th><td data-key="台灣開盤">上午 7 時</td><td data-key="台灣平倉期限">隔日凌晨 5 時 55 分前</td></tr>
+</tbody></table>
+<p>台灣時間跨午夜仍可能在同一交易日。例如冬季週二晚間 10 時和週三凌晨 1 時的獲利，會合併計算最佳日及合格日。商品若較早收盤，依該商品和平台中較早的期限處理。</p>
+<p>交易所設有漲跌幅限制的商品還要留 2 個百分點。假設參考價 10,000、限幅 7%，平台要求在上下 5% 的界線停手，也就是 10,500 或 9,500。實際限幅須按當時商品與時段查核。</p>
+<h3>考核能做的新聞單，通過後還算嗎？</h3>
+<p>先到 Dashboard 的 Economic Calendar 看哪些事件標為 Tier 1，例如就業報告、消費者物價指數，能源和農產品交易者還有各自的報告。以該帳戶列出的限制時段為準。</p>
+<p>考核允許交易一級新聞，但禁止用雙邊掛單等方式專門捕捉公布瞬間的劇烈波動。一般模擬分潤帳戶在限制時段內下的單，賺錢會被剔除，虧損照算。Nitro 模擬分潤明禁一級新聞交易。新版 Instant 的專頁與通用頁說法有差異，交易前先取得明確答覆。</p>
+<div class="pf-links"><a href="https://faq.futureselite.com/en/articles/17584810-trading-hours-and-the-2-price-limit-rule" target="_blank" rel="noopener noreferrer">時段與限幅 ↗</a> <a href="https://faq.futureselite.com/en/articles/17584717-news-trading" target="_blank" rel="noopener noreferrer">新聞規則 ↗</a> <a href="https://faq.futureselite.com/en/articles/17584430-nitro-rules-at-a-glance" target="_blank" rel="noopener noreferrer">Nitro 例外 ↗</a> <a href="https://faq.futureselite.com/en/articles/18424947-instant-rules-at-a-glance" target="_blank" rel="noopener noreferrer">Instant 規則 ↗</a></div>
+<h3>極短線、複製交易與對沖</h3>
+<p><strong>極短線。</strong> 現行四方案持倉 10 秒以內，或每口淨利不超過 $20，微型不超過 $2，符合任一條就可能列為 Scalp。考核中這類獲利超過原目標一半會轉人工審核。模擬分潤會排除這類獲利並等額提高請款目標，新版 Instant 亦不計這類獲利。利用報價延遲或系統缺陷搶價另屬禁止行為。</p>
+<p><strong>多帳戶。</strong> 考核購買數量沒有固定上限，同時活躍的模擬分潤帳戶合計最多 10 個。Elite、Instant、Nitro 加起來最多 5 個，其中 Nitro 最多 3 個。Prime 可用至總額度 10 個。例如果已有 3 個 Nitro 和 2 個 Elite，只剩最多 5 個 Prime 的位置。</p>
+<p><strong>複製交易。</strong> 可用平台明確允許的內建工具，在自己的帳戶間複製。採用工具之前先按規定告知客服。不可跟隨他人的交易、多人協調下單、委託代操、使用全自動機器人或進行高頻交易。</p>
+<p><strong>對沖。</strong> 一個帳戶做多 NQ，另一個帳戶同時做空 MNQ 也在禁止範圍內。相關商品如黃金與白銀的反向部位、與親友或其他考核公司的帳戶互相抵銷，都可能導致直接關戶、取消獲利或永久限制。</p>
+<p><strong>交易型態。</strong> 禁止利用流動性不足、異常成交或零滑價假設獲利，也禁止反覆用多帳戶孤注一擲。即使沒有一致性百分比，若大部分獲利來自單筆交易，隨後用極小的單湊滿天數，請款也可能暫停審核。</p>
+<aside class="takeaway"><strong>無考核期限，仍有閒置限制</strong><p>一般帳戶的閒置專頁列連續 29 天未交易會關戶，Instant 另有更短的 7 天說法。若需休息，請提前聯絡客服。發生行情、連線或交易紀錄異常，保留帳號末碼、時間、訂單編號與截圖，向平台申訴。</p></aside>
+<div class="pf-links"><a href="https://faq.futureselite.com/en/articles/17584702-scalping-rules" target="_blank" rel="noopener noreferrer">極短線判定 ↗</a> <a href="https://faq.futureselite.com/en/articles/17584128-how-many-accounts-can-i-have" target="_blank" rel="noopener noreferrer">帳戶上限 ↗</a> <a href="https://faq.futureselite.com/en/articles/17584626-allowed-and-prohibited-trading-practices" target="_blank" rel="noopener noreferrer">准許與禁止行為 ↗</a> <a href="https://faq.futureselite.com/en/articles/17584655-hedging-policy" target="_blank" rel="noopener noreferrer">對沖範圍 ↗</a> <a href="https://faq.futureselite.com/en/articles/17585002-how-we-assess-minimum-trading-days" target="_blank" rel="noopener noreferrer">交易型態審查 ↗</a> <a href="https://faq.futureselite.com/en/articles/17585353-inactivity-rules" target="_blank" rel="noopener noreferrer">閒置期限 ↗</a> <a href="https://faq.futureselite.com/en/articles/17585022-what-happens-if-a-rule-is-broken" target="_blank" rel="noopener noreferrer">申訴 ↗</a></div>
+        <a class="up" href="#intro">回指南首頁 ↑</a></section>
+<section id="elite-spec-fe-payment" class="chapter" data-label="出金流程" data-group="FuturesElite">
+        <span class="eyebrow">FuturesElite　/　09</span><h2 class="h2">申請金額、核准金額和入帳金額怎麼對？</h2>
+        <h3>用自己的交易紀錄重算一次</h3>
+<p><strong>先挑對分母。</strong> Elite 看帳上剩餘合格獲利，Prime 看可動用金額與最佳日占申請額的比例，Nitro 和新版 Instant 先扣各自緩衝。舊版 Instant 則按該週期算。扣除不合格交易、確認天數、最低申請額和次數上限，才得到本次能送出的金額。</p>
+<p><strong>再看分潤與匯出費。</strong> 假設適用 90% 分潤、所有款項都核准並一次匯出，可用申請額 × 0.90 × 0.97 估算。另有銀行、匯差或稅負時，實收還會不同。</p>
+<table class="study"><caption>假設請款符合所有規則，未加購分潤升級</caption><thead><tr><th scope="col">申請額</th><th scope="col">按 90% 分潤</th><th scope="col">匯出處理費 3%</th><th scope="col">估計收款</th></tr></thead><tbody>
+<tr><th scope="row">$500</th><td data-key="按 90% 分潤">$450</td><td data-key="匯出處理費 3%">$13.50</td><td data-key="估計收款">$436.50</td></tr>
+<tr><th scope="row">$1,000</th><td data-key="按 90% 分潤">$900</td><td data-key="匯出處理費 3%">$27</td><td data-key="估計收款">$873</td></tr>
+<tr><th scope="row">$2,000</th><td data-key="按 90% 分潤">$1,800</td><td data-key="匯出處理費 3%">$54</td><td data-key="估計收款">$1,746</td></tr>
+</tbody></table>
+<h3>從後台提出到收款</h3>
+<p>完成 KYC 後在 Dashboard 申請。官方列審核約 24 至 72 個工作小時，核准後可在 Payouts 查看 Credits。申請匯出後另有約 1 至 3 個工作日的處理時間，實際到帳取決於審核及支付管道。</p>
+<p>Rise 首次需另外驗證，可依地區選擇銀行轉帳等方式。平台直接加密貨幣支付每次上限 $500。部分款項可能按原付款方式退回，其餘轉 Rise，實際拆分由平台決定。不同路徑均列 3% 處理費。</p>
+<p>核准後記在後台的 Elite Credits 可選擇匯出或再購考核。適用時每單位匯出前價值 $1，購買新考核可折抵 $1.10。卡包點數另計。核對實際成果時，把匯入自己的款項減掉歷次購買、重置及行情支出，保留帳單與付款紀錄。</p>
+<div class="pf-links"><a href="https://faq.futureselite.com/en/articles/17585075-how-payouts-are-processed" target="_blank" rel="noopener noreferrer">付款與處理費 ↗</a> <a href="https://faq.futureselite.com/en/articles/17585173-elite-credits" target="_blank" rel="noopener noreferrer">Elite 點數 ↗</a> <a href="https://futureselite.com/terms-and-conditions" target="_blank" rel="noopener noreferrer">收款資格 ↗</a></div>
+        <a class="up" href="#intro">回指南首頁 ↑</a></section>
+<section id="elite-spec-fe-live" class="chapter" data-label="轉入實盤" data-group="FuturesElite">
+        <span class="eyebrow">FuturesElite　/　10</span><h2 class="h2">Express Live 仍用模擬交易，何時才進入實盤？</h2>
+        <p>風控團隊通常在連續 4 次成功請款後評估轉換，也可能提前邀請。次數達標不保證入選。收到邀請時，先看帳戶名稱、可結轉金額及新合約。</p>
+<h3>第一站，Express Live</h3>
+<p>這個階段由平台邀請，不能直接購買。交易在模擬環境進行，符合規則可以獲得實際款項。每次發放兩個帳戶，在此階段不能另買考核或 Instant，也不能同時持有 Real Live。</p>
+<table class="study"><caption>Express Live 以最高日終權益調整底線，盤中即時檢查</caption><thead><tr><th scope="col">規模</th><th scope="col">最大回撤</th><th scope="col">Mini 或 Micro</th><th scope="col">合格日淨利至少</th><th scope="col">底線最高值</th></tr></thead><tbody>
+<tr><th scope="row">25K</th><td data-key="最大回撤">$750</td><td data-key="Mini 或 Micro">1 或 10</td><td data-key="合格日淨利至少">$200</td><td data-key="底線最高值">$25,100</td></tr>
+<tr><th scope="row">50K</th><td data-key="最大回撤">$1,500</td><td data-key="Mini 或 Micro">2 或 20</td><td data-key="合格日淨利至少">$250</td><td data-key="底線最高值">$50,100</td></tr>
+<tr><th scope="row">100K</th><td data-key="最大回撤">$3,000</td><td data-key="Mini 或 Micro">4 或 40</td><td data-key="合格日淨利至少">$500</td><td data-key="底線最高值">$100,100</td></tr>
+<tr><th scope="row">150K</th><td data-key="最大回撤">$4,500</td><td data-key="Mini 或 Micro">5 或 50</td><td data-key="合格日淨利至少">$750</td><td data-key="底線最高值">$150,100</td></tr>
+</tbody></table>
+<p>回撤距離是起始額的 3%。沒有獨立日損、一致性或額外緩衝。底線只在日終調整，盤中未平倉損益卻會隨時納入檢查。權益碰到底線就立即關戶，經過 30 天冷卻期後仍須風控決定能否再購考核。</p>
+<p>每期須有 8 個扣費後達標的獲利日，無須連續，出金後天數歸零。最多申請可用獲利的 50%，無固定金額上限，但扣款後不能觸及清算線。50K 最低申請 $250，其他規模的最低金額與 Express Live 分潤比例需查啟用合約。</p>
+<p>同一個 Express Live 帳戶至少連續 4 次成功請款，並累積至少 15 個獲利日，才符合進入 Plus500 與 GFF Brokers 的 Real Live 條件。進入 Express Live 前的請款次數不能在此重複計入。</p>
+<div class="pf-links"><a href="https://faq.futureselite.com/en/articles/19008573-moving-to-live-express-live-then-real-live-on-plus500" target="_blank" rel="noopener noreferrer">轉換路徑 ↗</a> <a href="https://faq.futureselite.com/en/articles/18571067-express-live-rules-and-faqs" target="_blank" rel="noopener noreferrer">Express 規則 ↗</a></div>
+<h3>第二站，Real Live</h3>
+<p>實盤帳戶的起始損益從 $0 算起。以 50K 為例，初始底線是負 $2,000。若歷來最高日終餘額達 $1,300，底線升至負 $700，最高鎖在 $0。盤中權益觸線即關戶，沒有額外日損。出金後底線不會下移。</p>
+<table class="study"><caption>Real Live 實盤規格，另列 75K 轉換級距</caption><thead><tr><th scope="col">規模</th><th scope="col">初始底線</th><th scope="col">緩衝額</th><th scope="col">合格日獲利至少</th><th scope="col">Mini 或 Micro</th></tr></thead><tbody>
+<tr><th scope="row">25K</th><td data-key="初始底線">−$1,000</td><td data-key="緩衝額">$500</td><td data-key="合格日獲利至少">$75</td><td data-key="Mini 或 Micro">1 或 10</td></tr>
+<tr><th scope="row">50K</th><td data-key="初始底線">−$2,000</td><td data-key="緩衝額">$1,000</td><td data-key="合格日獲利至少">$150</td><td data-key="Mini 或 Micro">2 或 20</td></tr>
+<tr><th scope="row">75K</th><td data-key="初始底線">−$2,500</td><td data-key="緩衝額">$1,250</td><td data-key="合格日獲利至少">$225</td><td data-key="Mini 或 Micro">3 或 30</td></tr>
+<tr><th scope="row">100K</th><td data-key="初始底線">−$3,000</td><td data-key="緩衝額">$1,500</td><td data-key="合格日獲利至少">$300</td><td data-key="Mini 或 Micro">4 或 40</td></tr>
+<tr><th scope="row">150K</th><td data-key="初始底線">−$4,500</td><td data-key="緩衝額">$2,250</td><td data-key="合格日獲利至少">$450</td><td data-key="Mini 或 Micro">5 或 50</td></tr>
+</tbody></table>
+<p>最初賺到的錢先補足緩衝額 Cushion，超過的部分可從第一天起按日申請，最低 $200，分潤 90%。累積 15 個合格獲利日後，緩衝額才會釋出。若因觸線失去帳戶，未釋出的緩衝也會損失。</p>
+<h3>原帳戶剩下的利潤去了哪裡？</h3>
+<p>轉入 Live 時，原模擬分潤帳戶的剩餘獲利會在各自上限內轉入 Reserve，超過上限的部分不會帶過去。25K 上限 $6,000，50K 為 $12,000，75K 為 $14,000，100K 為 $16,000，150K 為 $20,000。</p>
+<p>Reserve 在 Express Live 期間鎖定。在 Real Live 累積 15 個獲利日且總獲利達 $5,000 後才開始解鎖，之後每多賺 $5,000 再解鎖 $2,500。解鎖部分可申請領取或用作保證金。若有多個帳戶，實盤按順序開通，每累積 10 個獲利日可由風控評估下一個。</p>
+<aside class="takeaway"><strong>實盤另有時間與費用要求</strong><p>開戶並收到登入資料後 15 個日曆日內須做第一筆交易，每筆持倉都要附停損單，至少在市場收盤前 15 分鐘平倉。自行負擔交易所行情、平台授權、交易費與轉帳費。部分費用在夜間結算時才扣，餘額太接近底線也可能因此關戶。</p></aside>
+<div class="pf-links"><a href="https://faq.futureselite.com/en/articles/17585527-the-live-trading-program" target="_blank" rel="noopener noreferrer">轉換上限 ↗</a> <a href="https://faq.futureselite.com/en/articles/17585561-live-accounts-loss-floor-cushion-and-reserve" target="_blank" rel="noopener noreferrer">實盤規則 ↗</a> <a href="https://faq.futureselite.com/en/articles/17585620-live-account-rules-and-costs" target="_blank" rel="noopener noreferrer">成本及交易要求 ↗</a></div>
+        <a class="up" href="#intro">回指南首頁 ↑</a></section>
+</div></div></main>
 <footer class="site-footer">
   <div class="wrap">
     <div class="foot">
       <div>
-        <a class="brand display" href="index.html"><img class="brand-logo" src="assets/img/brand-1.png?v=2.9" width="40" height="40" alt="" loading="lazy"><span>哈喵呱<small>HAMEOWGUA</small></span></a>
+        <a class="brand display" href="index.html"><img class="brand-logo" src="assets/img/brand-1.png?v=2.10" width="40" height="40" alt="" loading="lazy"><span>哈喵呱<small>HAMEOWGUA</small></span></a>
         <p>Prop Firm 期貨交易教學，提供一對一指導與影片版課程。用系統化模型與嚴格風控，陪你把交易變成可以複製的流程。</p>
       </div>
       <div>
@@ -237,8 +1302,8 @@
     <div class="copy">© <span class="year">2026</span> 哈喵呱 HAMEOWGUA. 本站所有內容僅供教育與學術探討，不構成任何投資建議、交易點位呼喊或代操保證。金融商品交易具高度風險，可能損失部分或全部本金；歷史出金與回測績效不代表未來收益。</div>
   </div>
 </footer>
-<script src="config.js?v=2.9"></script>
-<script src="assets/site.js?v=2.9"></script>
-<script src="assets/propfirm.js?v=2.9"></script>
+<script src="config.js?v=2.10"></script>
+<script src="assets/site.js?v=2.10"></script>
+<script src="assets/propfirm.js?v=2.10"></script>
 </body>
 </html>
