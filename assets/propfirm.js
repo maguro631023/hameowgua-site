@@ -117,12 +117,14 @@
     ['consistency','一致性試算','輸入每日淨損益，算出最佳日占比，以及距離目標還差多少。'],
     ['withdrawal','出金試算','調整小安的 Flex 申請金額，查看分潤、扣費後收支與剩餘回撤空間。'],
     ['example','50K 回撤圖','從起始、首日收盤到次日盤中，逐步看帳戶淨值和虧損底線。'],
+    ['pf-disclaimer','免責聲明','查看交易風險、模擬試算與實際出金的差別，以及邀請碼合作揭露。'],
     ['discount','邀請碼','複製 Hameowgua，查看三家平台的優惠碼用法與適用限制。']
   ];
   const keywords = {
     consistency:'一致性試算 試算 考核試算 一致性計算',
     withdrawal:'出金試算 試算 請款試算 分潤試算 出金計算',
     example:'回撤圖 日終回撤圖 追蹤回撤圖',
+    'pf-disclaimer':'免責聲明 免責 風險聲明 風險揭露 風險提醒 合作揭露 推薦佣金 免責條款 disclaimer',
     discount:'邀請碼 Hameowgua 折扣碼 優惠碼 推薦碼',
     process:'新手 新手入門 從零開始 入門 教學 PF 什麼是PF PF是什麼 什麼是PropFirm PropFirm是什麼',
     signup:'費用 考試費 報名費 考核費 重考 重置 Reset KYC',

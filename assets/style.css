@@ -254,9 +254,32 @@ html:has(#daily-player[open]){overflow:hidden}
 .faq details p{color:var(--muted);padding:0 0 18px}
 
 /* ---------- disclaimer ---------- */
-.disclaimer{border:1px solid rgba(255,107,107,.35);background:rgba(255,107,107,.06);border-radius:18px;padding:26px 28px}
-.disclaimer h3{color:var(--red);font-size:1.05rem;margin-bottom:10px}
-.disclaimer ol{padding-left:20px;color:#c8d0da;font-size:.93rem;display:grid;gap:6px}
+#disclaimer{padding:0 0 16px;scroll-margin-top:calc(88px + env(safe-area-inset-top,0px))}
+.disclaimer{max-width:960px;margin:auto;border:1px solid #324454;background:var(--ink-2);border-radius:var(--radius);padding:clamp(18px,4vw,44px)}
+.disclaimer .eyebrow{margin-bottom:8px}
+.disclaimer .h2{font-size:clamp(1.35rem,3.8vw,2.05rem);letter-spacing:.01em}
+.risk-intro{color:#dce6f0;margin-bottom:22px;line-height:1.85}
+.disclaimer dl>div{display:grid;grid-template-columns:10.5rem 1fr;gap:18px;border-top:1px solid #2c3a4b;padding:18px 0}
+.disclaimer dt{font-size:1rem;font-weight:700;color:#eff6fb}
+.disclaimer dd{font-size:.96rem;line-height:1.85;color:#c5d1df}
+.disclaimer dd b{color:#a4edcf}
+.risk-sources{display:flex;align-items:center;flex-wrap:wrap;gap:6px 26px;margin-top:6px;padding-top:16px;border-top:1px solid #2c3a4b;font-size:.9rem}
+.risk-sources a{padding:6px 0}
+a.risk-link{color:#90e6c3;text-decoration:underline;text-underline-offset:.24em;text-decoration-thickness:1px}
+a.risk-link:hover,a.risk-link:focus-visible{color:#fff}
+.risk-note{font-size:.9rem;color:#adbbce;line-height:1.8;margin-top:14px}
+.stats-pillars+.risk-note{text-align:center}
+.guide-risk{display:block;margin-top:6px}
+.risk-note a,.guide-risk a,.copy a{display:inline-block}
+@media(max-width:1140px){
+  .reading-disclosure .chat-panel:not(.open)+.chat-fab,.reading-disclosure .bpChatContainer{display:none!important}
+}
+@media(max-width:700px){
+  .disclaimer dl>div{grid-template-columns:1fr;gap:5px;padding:15px 0}
+  .disclaimer .risk-intro{font-size:.96rem;margin-bottom:16px}
+  .stats-pillars+.risk-note{text-align:left}
+  .site-footer .copy{padding-right:52px}
+}
 
 /* ---------- contact ---------- */
 .sns{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
@@ -290,7 +313,8 @@ html:has(#daily-player[open]){overflow:hidden}
 .foot-sns a{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;background:var(--panel);border:1px solid var(--line);transition:.2s}
 .foot-sns a:hover{border-color:var(--frog);color:var(--frog)}
 .foot-sns svg{width:20px;height:20px}
-.copy{color:#5f6c7e;font-size:.8rem;margin-top:30px;border-top:1px solid var(--line);padding-top:20px;line-height:1.7}
+.copy{color:#adbbce;font-size:.89rem;margin-top:30px;border-top:1px solid var(--line);padding-top:20px;line-height:1.8}
+.copy small{display:block;margin-top:8px;font-size:.81rem;color:var(--muted)}
 
 /* ---------- lightbox ---------- */
 .lightbox{position:fixed;inset:0;z-index:200;background:rgba(5,8,12,.92);display:none;align-items:center;justify-content:center;padding:24px}
@@ -490,7 +514,7 @@ button.ver-badge:hover{background:var(--frog);color:#062417}
 .lesson-tile:hover:after{border-color:var(--accent)}
 .lesson-tile:hover img{transform:scale(1.025)}
 .lesson-tag{font-size:.9rem;font-weight:700;letter-spacing:.06em;color:var(--accent)}
-.lesson-tile strong{font-size:clamp(1.45rem,2.55vw,2.16rem);line-height:1.29;letter-spacing:.015em}
+.lesson-tile strong{font-size:clamp(1.45rem,2.55vw,2.17rem);line-height:1.29;letter-spacing:.015em}
 .lesson-play{display:inline-flex;gap:7px;align-items:center;font-size:.91rem;padding:7px 15px 7px 11px;background:#0c131fe6;border:1px solid #ffffff4a;border-radius:40px;font-weight:600}
 .lesson-play svg{color:var(--accent)}
 .lesson-play .mono{font-size:.8rem;padding-left:9px;margin-left:2px;border-left:1px solid #ffffff40;line-height:1.16;color:#d4dfea}
