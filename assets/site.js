@@ -387,11 +387,45 @@
 
   /* ---- Botpress webchat (AI 客服) ---- */
   const BP = CFG.botpress || {};
+  // The mobile PF guide has a dedicated help button outside the reading column.
+  const guideHelp = document.querySelector('#pf-guide .pf-help');
+  function enableGuideHelp(open) {
+    if (!guideHelp) return;
+    guideHelp.hidden = false;
+    guideHelp.onclick = open;
+    document.body.classList.add('pf-help-ready');
+  }
   if (BP.injectUrl && BP.configUrl) {
     loadScript(BP.injectUrl).then(() => {
       const bp = window.botpress;
       // 只修正雲端舊設定中的網域根目錄，保留其他客服設定。
       bp.on('webchat:initialized', () => {
+        if (guideHelp && typeof bp.open === 'function') {
+          bp.on('webchat:opened', () => document.body.classList.add('pf-chat-open'));
+          bp.on('webchat:closed', () => document.body.classList.remove('pf-chat-open'));
+          // Botpress v5 在連線失敗時仍會更新 state，但可能沒有送出 closed 事件。
+          const syncAfterInteraction = event => {
+            if (!document.body.classList.contains('pf-chat-open')) return;
+            if (event.key !== 'Escape' && !event.target.closest?.('.bpChatContainer')) return;
+            window.setTimeout(() => {
+              if (bp.state === 'closed') document.body.classList.remove('pf-chat-open');
+            }, 350);
+          };
+          document.addEventListener('click', syncAfterInteraction, true);
+          document.addEventListener('keydown', event => {
+            if (event.key === 'Escape') syncAfterInteraction(event);
+          }, true);
+          enableGuideHelp(async () => {
+            document.body.classList.add('pf-chat-open');
+            try {
+              await bp.open();
+            } catch {
+              document.body.classList.remove('pf-chat-open');
+              fallbackChat();
+              guideHelp.click();
+            }
+          });
+        }
         const website = bp.configuration?.website;
         if (website?.link === new URL(SITE).origin + '/') {
           bp.config({ configuration: { website: { ...website, link: SITE } } });
@@ -406,6 +440,7 @@
   }
 
   function fallbackChat() {
+    if (document.querySelector('.chat-fab')) return;
     const fab = document.createElement('button');
     fab.className = 'chat-fab'; fab.setAttribute('aria-label', '開啟客服');
     fab.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg>';
@@ -424,5 +459,6 @@
       </div>`;
     document.body.append(panel, fab);
     fab.addEventListener('click', () => panel.classList.toggle('open'));
+    enableGuideHelp(() => fab.click());
   }
 })();
