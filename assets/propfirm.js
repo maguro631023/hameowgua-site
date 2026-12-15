@@ -7,14 +7,30 @@
   ];
   const steps = document.querySelectorAll('.pf-step');
   const point = document.getElementById('pf-point');
-  steps.forEach((button, i) => button.addEventListener('click', () => {
+  function showStep(i) {
     const [x, y, room, explanation] = points[i];
-    steps.forEach(step => step.setAttribute('aria-pressed', String(step === button)));
+    steps.forEach((step, index) => step.setAttribute('aria-pressed', String(index === i)));
     point.setAttribute('cx', x);
     point.setAttribute('cy', y);
     document.getElementById('pf-room').textContent = room;
     document.getElementById('pf-explain').textContent = explanation;
-  }));
+  }
+  steps.forEach((button, i) => button.addEventListener('click', () => showStep(i)));
+  function restartChart() {
+    if (steps[0].getAttribute('aria-pressed') !== 'true') showStep(0);
+  }
+  window.addEventListener('pageshow', event => {
+    if (event.persisted) restartChart();
+  });
+  window.addEventListener('hashchange', () => {
+    if (['', '#intro', '#example'].includes(location.hash)) restartChart();
+  });
+  // Clicking the current fragment again doesn't fire hashchange.
+  document.addEventListener('click', event => {
+    if (event.defaultPrevented || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+    const link = event.target.closest('a[href="#intro"], a[href="#example"]');
+    if (link && link.hash === location.hash) restartChart();
+  });
   document.querySelectorAll('.pf-copy').forEach(button => {
     const box = button.closest('.pf-referral');
     const code = box.querySelector('code');
